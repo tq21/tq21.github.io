@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:34:54Z",
+  "generated_at": "2026-12-18T18:17:12Z",
   "source": "Semantic Scholar Graph API",
   "unauthenticated": false,
   "mode": "bulk",
@@ -18,49 +18,49 @@
   "query_stats": [
     {
       "keyword": "tmle",
-      "fetched_raw_count": 545,
+      "fetched_raw_count": 549,
       "pages_fetched": 1,
-      "estimated_total": 545,
+      "estimated_total": 549,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted maximum likelihood estimation",
-      "fetched_raw_count": 4333,
+      "fetched_raw_count": 4371,
       "pages_fetched": 5,
-      "estimated_total": 4334,
+      "estimated_total": 4371,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted minimum loss based estimation",
-      "fetched_raw_count": 366,
+      "fetched_raw_count": 367,
       "pages_fetched": 1,
-      "estimated_total": 366,
+      "estimated_total": 367,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learner",
-      "fetched_raw_count": 1129,
+      "fetched_raw_count": 1145,
       "pages_fetched": 2,
-      "estimated_total": 1129,
+      "estimated_total": 1145,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learning",
-      "fetched_raw_count": 20735,
+      "fetched_raw_count": 20931,
       "pages_fetched": 21,
-      "estimated_total": 20737,
+      "estimated_total": 20930,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "highly adaptive lasso",
-      "fetched_raw_count": 264,
+      "fetched_raw_count": 265,
       "pages_fetched": 1,
-      "estimated_total": 264,
+      "estimated_total": 265,
       "truncated": false,
       "truncation_reason": null
     }
@@ -70,192 +70,265 @@
   "incomplete": false,
   "sort": "publicationDate:desc",
   "max_results_per_keyword": 0,
-  "fetched_paper_count": 1253,
-  "newly_appended_count": 11,
-  "updated_existing_count": 8,
+  "fetched_paper_count": 1266,
+  "newly_appended_count": 16,
+  "updated_existing_count": 14,
   "existing_blocked_removed": 0,
   "existing_duplicates_removed": 0,
   "newly_added_papers": [
     {
-      "title": "An Effective Brain Tumor Classification by Adaptive Deep Super Learner Model with Trans-Unet with Modified Region Growing Network-Based Tumor Segmentation",
+      "title": "Accelerating Rare Disease Drug Development Through AI-Enabled Statistical Analysis with TMLE",
       "year": 2026,
       "authors": [
-        "E. Pushparaj",
-        "A. Arun"
+        "Hana Lee",
+        "Tian-Yue Zhou",
+        "Wonyul Lee",
+        "S. Gruber",
+        "M. van der Laan"
       ],
-      "publication_date": "2026-11-24",
-      "doi": "10.1142/s021946782850074x",
-      "paper_id": "d1eeab0c6c20bd5102cbd6007451624d38b5ded4"
+      "publication_date": "2026-12-12",
+      "doi": null,
+      "paper_id": "eb352b047b58bb963cb74d25d376a197749aee68"
     },
     {
-      "title": "Childhood involvement with child protection services in Japan and adult health outcomes",
+      "title": "An application of TabPFN on psychotherapeutic routine data: Comparing new developments with existing solutions.",
       "year": 2026,
       "authors": [
-        "Sakurako S. Okuzono",
-        "A. Shchetinina",
-        "Y. Imanishi",
-        "Tomohiro Shinozaki",
-        "T. Tabuchi",
-        "I. Kawachi",
-        "I. Wada",
-        "Natalie Slopen"
+        "N. Jacobs",
+        "C. Meinke",
+        "S. Kunas",
+        "L. Fehm",
+        "K. Hilbert"
       ],
-      "publication_date": "2026-11-25",
-      "doi": "10.1038/s43856-026-02016-4",
-      "paper_id": "eba643a4776c68f3775127641cea158071769564"
+      "publication_date": "2026-12-02",
+      "doi": "10.1080/10503307.2026.2762869",
+      "paper_id": "9e7a9fb3084651c2263182b71f47af0a1d1ed4f9"
     },
     {
-      "title": "Development of gut microbiota signature for colorectal cancer status of patients",
+      "title": "An enhanced multi-stage adaptive weighted stacking ensemble with Bayesian optimisation and comprehensive explainable artificial intelligence for regression-based birth weight prediction in maternal and neonatal Care",
       "year": 2026,
       "authors": [
-        "T. Nguyen",
-        "Thai Thanh Tam Tran",
-        "Javier Cabrera",
-        "D. Amaratunga",
-        "Z. Shkedy"
+        "Amina Brinto",
+        "Md. Siam Ansary",
+        "Mst. Humyarah"
       ],
       "publication_date": "2026-12-01",
-      "doi": "10.3389/fmicb.2026.1771017",
-      "paper_id": "bd8ea65a3222bca78e09c47b49794cf88b3e63b5"
+      "doi": "10.1007/s44564-026-00051-w",
+      "paper_id": "192589e04c248f82b4e95d49412bf7cd25c387e8"
     },
     {
-      "title": "Hyperglycaemia‐Associated Neutrophil Dysregulation Links SIRT1 Suppression to NET‐Mediated Kidney and Vascular Injury",
+      "title": "Application of machine learning approach to investigate the prevalence of stunting among under-five children in Ethiopia: A Case of Amhara and Afar Regions",
       "year": 2026,
       "authors": [
-        "A. Herrero-Cervera",
-        "Chang Pan",
-        "H. Boughanem",
-        "Liang D. Wang",
-        "Raquel Gómez-Bris",
-        "C. Tulotta",
-        "Katharina Schwichtenberg",
-        "A. L. Linard Matos",
-        "V. Zorita",
-        "J. Fuster",
-        "Ángela Sáez",
-        "Hannah Flüter",
-        "Lina M. Vöcking",
-        "Feng Chen",
-        "R. Dalan",
-        "J. Alcalá-Díaz",
-        "J. Torres-Peña",
-        "Sanne Lidewij Maas",
-        "Celia Borja Almarcha",
-        "D. Heider",
-        "J. González-Granado",
-        "J. López-Miranda",
-        "C. Silvestre-Roig",
-        "Siu L. Wong",
-        "R. Chevre",
-        "O. Soehnlein"
-      ],
-      "publication_date": "2026-11-26",
-      "doi": "10.1002/advs.78927",
-      "paper_id": "e9664c72f511947451ec1f896b6144f2dfbd376c"
-    },
-    {
-      "title": "Left behind: Association of prehospital field undertriage and outcomes after injury.",
-      "year": 2026,
-      "authors": [
-        "Liling Lu",
-        "S. Boland",
-        "Tamara Byrd",
-        "E. Truong",
-        "D. Silver",
-        "Joshua B. Brown"
-      ],
-      "publication_date": "2026-09-01",
-      "doi": "10.1016/j.surg.2026.110705",
-      "paper_id": "47f07a4d6a4c8e8315662079c786bb9261f9bffc"
-    },
-    {
-      "title": "Preventive value of long-term waist circumference control within target range for hypertension is superior to BMI",
-      "year": 2026,
-      "authors": [
-        "Jian-Hua Xu",
-        "Bing Yin",
-        "Chang-Hong Xu",
-        "Han-Ping Shi"
+        "Feysel Ahmed",
+        "Muluneh Endalew",
+        "Getachew Wasse"
       ],
       "publication_date": null,
-      "doi": "10.21203/rs.3.rs-9414982/v1",
-      "paper_id": "9b241b502ea164f9cdb4b5f5d4125bd746971d96"
+      "doi": "10.20372/ajec.2025.v5.i1.1582",
+      "paper_id": "7e105236a1d76a9befe5ed7bf38ef5c44b72c823"
     },
     {
-      "title": "Sex-based differences in never-smoking lung cancer across disaggregated Asian American ethnicities.",
+      "title": "Debiased What-If Simulation for Mixed-Type Data Via Copula Mixture Models",
       "year": 2026,
       "authors": [
-        "Avinav Biswas",
-        "B. Kaur",
-        "T. Chervo",
-        "W. Ahn",
-        "Shang-Zi Gao",
-        "Dang Nguyen",
-        "Carissa Villanueva",
-        "S. Tivakaran",
-        "M. Srinivasan",
-        "N. Panyanouvong",
-        "L. Uy",
-        "T. Sumerlin",
-        "N. Rajeshuni",
-        "Robert J. Huang",
-        "N. Kamdar",
-        "O. Yasui",
-        "Gloria S. Kim",
-        "L. Palaniappan",
-        "J. Velotta"
+        "Yu Zhao"
       ],
-      "publication_date": "2026-11-01",
-      "doi": "10.21037/cco-2026-0089",
-      "paper_id": "e21de4d36f0b113be7c969fb7e13a8081bda56b5"
+      "publication_date": "2026-08-01",
+      "doi": "10.1109/prai70962.2026.11808947",
+      "paper_id": "381bd8aabe172503117d178cad41e87266ab1ba7"
     },
     {
-      "title": "Toward genetics-informed control of Border disease in goats: a cross-model machine learning consensus screen for candidate SNPs",
+      "title": "Depression and cognitive asymmetry trajectories in middle-aged and older adults: A multinational cohort study.",
       "year": 2026,
       "authors": [
-        "Y. Yaman",
-        "Burcu Tokgöz",
-        "Semih Yazıcı"
+        "Yu-Hang Cai",
+        "Jun-Wei Xiang",
+        "Chi Ma",
+        "Jia-Xin Zhang",
+        "Yuan-Yin Wang",
+        "Ran Chen"
       ],
-      "publication_date": null,
-      "doi": "10.21203/rs.3.rs-10642811/v1",
-      "paper_id": "eaa0392465a0fba783964c70bb2481f146efd22f"
+      "publication_date": "2026-12-04",
+      "doi": "10.1016/j.exger.2026.113409",
+      "paper_id": "7c5a2bedf0cc256bff9bb53007c93ecde1feca99"
     },
     {
-      "title": "survivalsurrogate: Evaluate a Longitudinal Surrogate with a Censored Outcome",
+      "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
+      "year": 2026,
+      "authors": [
+        "Y. Yang",
+        "J. Head",
+        "S. Park",
+        "A. Callear",
+        "M. Smith",
+        "E.-T. Godonou",
+        "E. Johnson",
+        "A. Monto",
+        "E. Martin"
+      ],
+      "publication_date": "2026-12-05",
+      "doi": "10.64898/2026.12.02.26369513",
+      "paper_id": "fb6a8799ff02feaac8b4a8a59982ba60ffebe0da"
+    },
+    {
+      "title": "Multi-Scale Reservoir-Based SSI Prediction Using a Hydrological Conceptual Model and Enhanced Super Learning with BiLSTM-Transformer Technique",
+      "year": 2026,
+      "authors": [
+        "Wen-Dar Guo",
+        "Wei-Bo Chen",
+        "Chih-Hsin Chang"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1007/s11269-026-04958-9",
+      "paper_id": "24e813b85800fab8ee76c9c28e5ec1a2dd54de9f"
+    },
+    {
+      "title": "Nonparametric estimation of the bivariate survival function under right censoring",
+      "year": 2026,
+      "authors": [
+        "Ashkan Ertefaie",
+        "Yi Li",
+        "M. van der Laan"
+      ],
+      "publication_date": "2026-12-14",
+      "doi": null,
+      "paper_id": "6c096c4074a6b2163c5c5633d97d70da737e7733"
+    },
+    {
+      "title": "Occupational exposome and lung function decline over 20 years in a prospective cohort",
+      "year": 2026,
+      "authors": [
+        "Wen-Xin Wan",
+        "T. Kynde",
+        "L. Portengen",
+        "Anne Mette Lund Würtz",
+        "S. Alif",
+        "B. Leynaert",
+        "A. Malinovschi",
+        "C. Lodge",
+        "C. Svanes",
+        "C. Raherison",
+        "D. Jarvis",
+        "P. Wiebert",
+        "K. Kjellberg",
+        "G. Benke",
+        "H. Kolstad",
+        "H. Bentouhami",
+        "I. Basinas",
+        "I. Urrutia Landa",
+        "J. Garcia-Aymerich",
+        "J. Kirkeleit",
+        "Jesús Martínez-Moratalla Rovira",
+        "J. Zock",
+        "J. Selander",
+        "L. Casas Ruiz",
+        "L. Modig",
+        "L. Palacios-Gómez",
+        "M. Albin",
+        "M. Holm",
+        "P. Demoly",
+        "T. Gíslason",
+        "T. Lytras",
+        "V. Alcaraz-Serrano",
+        "V. Siroux",
+        "S. Peters",
+        "H. Kromhout",
+        "R. Vermeulen",
+        "V. Schlünssen",
+        "A. Pronk"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.envint.2026.110662",
+      "paper_id": "21ef2d7a2c48425d79f766dbd9acde837299dc46"
+    },
+    {
+      "title": "Performance Evaluation of Traditional vs. Ensemble Machine Learning Methods For Yield Estimation",
+      "year": 2026,
+      "authors": [
+        "Shahran Dahlani",
+        "T. Raja",
+        "S. Maq",
+        "S. A. Mir",
+        "M. Pukhta",
+        "F. Naqash",
+        "A. Chandel"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.59467/ijass.2026.22.565",
+      "paper_id": "15c89262a158e25accbda93edb10669163fb8de0"
+    },
+    {
+      "title": "Right‐To‐Left Shunt Does Not Increase White Matter Hyperintensity Load in Young and Middle‐Aged Patients With Tension‐Type Headache",
+      "year": 2026,
+      "authors": [
+        "Li Xiao",
+        "Ya-Xin Lu",
+        "Yue-Fei Guo",
+        "Ling-Jun Zeng",
+        "Jie Sun",
+        "Jie Qin",
+        "Rui Li",
+        "B. Qin",
+        "Ying Jiang"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1002/brb3.71955",
+      "paper_id": "6f17dc34f90eeccdcd314a0d71ce1b6b9142594d"
+    },
+    {
+      "title": "Two-wave transitions in the white blood cell count-to-high-density lipoprotein cholesterol ratio and incident cardiovascular disease among middle-aged and older adults",
+      "year": 2026,
+      "authors": [
+        "Xi He",
+        "Li-Fen He",
+        "Chun Chen",
+        "Dui-Ming Yang",
+        "Hong-Lin Li",
+        "Xi-Tong Yang",
+        "Ying Yang",
+        "Xin-Hua Wu",
+        "Chuan-Wei Zhao"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1038/s41598-026-78968-3",
+      "paper_id": "60968e7cd6d5ff18dfb64a2b4a6b8780ab04c021"
+    },
+    {
+      "title": "نموذج قائم على التعلم الفائق لتنمية بعض مهارات الاستدلال الجبري والاقتصاد المعرفي لدى طلاب المرحلة الثانوية A Model Based on Super Learning for Developing Algebraic Reasoning Skills and Knowledge Economy among Secondary School Student",
+      "year": 2026,
+      "authors": [
+        "مها على محمد حسن"
+      ],
+      "publication_date": "2026-10-01",
+      "doi": "10.21608/armin.2026.544350",
+      "paper_id": "cbbdd3649b55fea38a0ba06a0e5e732cf00bc32a"
+    },
+    {
+      "title": "transportr: Transporting Intervention Effects from One Population to Another",
       "year": 2025,
       "authors": [
-        "D. Agniel",
-        "L. Parast"
+        "Nicholas T. Williams",
+        "K. Rudolph"
       ],
       "publication_date": null,
-      "doi": "10.32614/cran.package.survivalsurrogate",
-      "paper_id": "98fbb4a46810aad68ece768e8df7236814f5854d"
+      "doi": "10.32614/cran.package.transportr",
+      "paper_id": "62ba69a68aa207eefa299e66704088780403087c"
     },
     {
-      "title": "Effects of changes in depressive symptoms on handgrip strength in later life: A four-year longitudinal study in England.",
-      "year": 2021,
+      "title": "Improving propensity score estimators' robustness to model misspecification using super learner.",
+      "year": 2015,
       "authors": [
-        "Takaaki Ikeda",
-        "T. Tsuboya"
+        "R. Pirracchio",
+        "M. Petersen",
+        "M. van der Laan"
       ],
-      "publication_date": "2021-11-01",
-      "doi": "10.1016/j.jad.2021.11.057",
-      "paper_id": "52023eac960171825e5b60606437dfc038e7782b"
-    },
-    {
-      "title": "txshift: Efficient Estimation of the Causal Effects of Stochastic Interventions",
-      "year": 2020,
-      "authors": [
-        "N. Hejazi",
-        "D. Benkeser"
-      ],
-      "publication_date": null,
-      "doi": "10.32614/cran.package.txshift",
-      "paper_id": "c79f3cdee9927a4c46f9fd7fc9fcc2c80771154a"
+      "publication_date": "2015-01-15",
+      "doi": "10.1093/aje/kwu253",
+      "paper_id": "eff18245979a2bbd72b01b8839a127267876ab23"
     }
   ],
-  "paper_count": 1281,
+  "paper_count": 1297,
   "papers": [
     {
       "title": "AI-Enhanced Data-Driven Approach to Model the Mechanical Behavior of Sustainable Geopolymer Concrete",
@@ -698,6 +771,28 @@
       ]
     },
     {
+      "title": "A Targeted Learning Framework for Policy Evaluation with Unobserved Network Interference",
+      "authors": [
+        "Han Yuan",
+        "Sheng Li"
+      ],
+      "abstract": "Estimating causal effects under network interference is a fundamental yet challenging task, especially when the network structure is represented as multiple layers or multiple views. In this paper, we consider a heterogeneous network setting, where the strength of interference may vary across views. We also allow dependence across units, arising both from information transmitted along network ties and from latent traits shared by tied units. We propose a novel framework, the Multi-view Doubly Robust estimator (Mvdr), that conducts doubly robust estimation on heterogeneous networks with latent dependency. Our approach relies on a new identification strategy and integrates it with targeted maximum likelihood estimation (TMLE) for robust causal effect estimation from observational data. Under the stated identification and regularity conditions, the TMLE analyzed here is consistent if either the outcome regression or the exposure mechanism is consistently estimated. It also supports counterfactual inference under hypothetical interventions defined on constructed exposure summaries, using the observed pre-treatment network and proxy views constructed from baseline covariates. Experiments on semi-synthetic and synthetic benchmarks show favorable average performance. In the main policy evaluation, Mvdr achieves the lowest mean error in most settings among the nine baselines we compare, with the clearest gains under stochastic and dynamic policies.1",
+      "year": 2026,
+      "publication_date": null,
+      "paper_id": "4643a4cc635c5913631ec052ffae36cf3fbded9e",
+      "url": "https://www.semanticscholar.org/paper/4643a4cc635c5913631ec052ffae36cf3fbded9e",
+      "venue": "Trans. Mach. Learn. Res.",
+      "doi": null,
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "A Unified Causal Inference Framework for the Desirability of Outcome Ranking Paradigm in Benefit-Risk Evaluation",
       "authors": [
         "Yuan-Ming Feng",
@@ -878,6 +973,31 @@
       ]
     },
     {
+      "title": "Accelerating Rare Disease Drug Development Through AI-Enabled Statistical Analysis with TMLE",
+      "authors": [
+        "Hana Lee",
+        "Tian-Yue Zhou",
+        "Wonyul Lee",
+        "S. Gruber",
+        "M. van der Laan"
+      ],
+      "abstract": "Rare disease clinical trials face formidable challenges: small sample sizes, limited natural history data, heterogeneous disease presentations, and a scarcity of validated clinical endpoints. These factors severely constrain a trial's ability to detect treatment benefits and demand innovative analytical approaches that can maximize the use of existing information from trial data while preserving rigorous inferential validity. The U.S. Food and Drug Administration has long supported the adoption of innovative approaches to accelerate rare disease drug development, including artificial intelligence (AI) and machine learning (ML)-enabled analytical approaches. Here, we provide an overview of these regulatory efforts and examine the utility of an AI/ML-enabled statistical method called targeted maximum likelihood estimation (TMLE), which integrates ensemble ML algorithms into the estimation of causal treatment effects. We evaluate the potential of TMLE to support rare disease trials via simulation studies grounded in a real-world use case. We also discuss the implications of these findings for rare disease drug development programs and outline regulatory considerations for the use of TMLE in regulatory submissions.",
+      "year": 2026,
+      "publication_date": "2026-12-12",
+      "paper_id": "eb352b047b58bb963cb74d25d376a197749aee68",
+      "url": "https://www.semanticscholar.org/paper/eb352b047b58bb963cb74d25d376a197749aee68",
+      "venue": null,
+      "doi": null,
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "Accounting for non-adherence: A re-analysis of the Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results trial",
       "authors": [
         "K. K. Sørensen",
@@ -934,7 +1054,7 @@
         "Desalegn Wogaso",
         "Getachew Semegn",
         "Abdirahman Sheikhadan",
-        "A. Mulugeta",
+        "Abreham Mulugeta",
         "Adamu Hailu",
         "Abdella Kereme"
       ],
@@ -1005,6 +1125,30 @@
       ]
     },
     {
+      "title": "An application of TabPFN on psychotherapeutic routine data: Comparing new developments with existing solutions.",
+      "authors": [
+        "N. Jacobs",
+        "C. Meinke",
+        "S. Kunas",
+        "L. Fehm",
+        "K. Hilbert"
+      ],
+      "abstract": "BACKGROUND In precision psychotherapy, machine-learning methodologies are regularly applied, aiming to achieve optimal predictive results of individual patient's psychotherapy outcomes. While in other disciplines (e.g., MRI image interpretation), neural network-based algorithms proved capable of astonishing performance, they underperform with tabular data. Recently, advancements were proposed to correct for that, by leveraging strengths of neural network-based algorithms, while accounting for challenges of tabular data. Among these are the TabPFN, TabICL, and Deep Super Learner (DSL) algorithms. OBJECTIVE The aim of this study was to evaluate these advancements in the context of psychotherapy outcome prediction and compare their performance to established algorithms. METHOD A routine outpatient dataset (n = 1851 CBT patients) was used in a Monte Carlo Cross Validation framework, evaluating algorithm performance on unseen data. The data underwent different preprocessing steps. Algorithms were compared regarding their normed matthews correlation coefficient (NormMCC). RESULTS TabPFN (NormMCC = 0.570) and DSL (NormMCC = 0.555) achieved descriptively, yet not significantly, superior performance when compared to the best performing established algorithm (Random Forest, NormMCC = 0.554). Contrary to expectations, TabICL performed worse than TabPFN. CONCLUSION While descriptive improvements can be achieved by algorithm selection, an improvement in the data, for example by inclusion of more informative features, is mandatory. The variables that were primarily utilized by the models are discussed for orientation.",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "paper_id": "9e7a9fb3084651c2263182b71f47af0a1d1ed4f9",
+      "url": "https://www.semanticscholar.org/paper/9e7a9fb3084651c2263182b71f47af0a1d1ed4f9",
+      "venue": "Psychotherapy Research",
+      "doi": "10.1080/10503307.2026.2762869",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
       "title": "An Effective Brain Tumor Classification by Adaptive Deep Super Learner Model with Trans-Unet with Modified Region Growing Network-Based Tumor Segmentation",
       "authors": [
         "E. Pushparaj",
@@ -1017,6 +1161,28 @@
       "url": "https://www.semanticscholar.org/paper/d1eeab0c6c20bd5102cbd6007451624d38b5ded4",
       "venue": "International Journal of Image and Graphics",
       "doi": "10.1142/s021946782850074x",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
+      "title": "An enhanced multi-stage adaptive weighted stacking ensemble with Bayesian optimisation and comprehensive explainable artificial intelligence for regression-based birth weight prediction in maternal and neonatal Care",
+      "authors": [
+        "Amina Brinto",
+        "Md. Siam Ansary",
+        "Mst. Humyarah"
+      ],
+      "abstract": "Accurate prediction of neonatal birth weight from routinely collected antenatal data remains difficult. Prior machine learning (ML) studies on this task commonly rely on mean imputation, outlier-sensitive scaling, unconstrained or uniform ensemble weighting, and grid or random hyperparameter search. This paper proposes the Enhanced Multi-Stage Adaptive Weighted Stacking Ensemble (EMAWSE), whose central component is a two-level combiner: out-of-fold predictions of six heterogeneous base learners, generated from the training partition only, are combined both by a convex, non-negative least squares (NNLS) blend and by a non-linear Gradient Boosting meta-learner, and the two outputs are mixed with a coefficient selected on a separate validation partition. Because the final prediction equals the NNLS blend plus a damped non-linear correction, the combiner keeps an explicit, non-negative decomposition into base-learner shares while capturing structure that a linear blend cannot; Breiman’s non-negative stacking and the convex Super Learner are its limiting case, not its novelty. The combiner is embedded in a leakage-controlled pipeline comprising KNN imputation, RobustScaler normalisation, mutual-information feature selection with second-order interaction terms, and Bayesian hyperparameter optimisation (Optuna TPE). The learned NNLS weights are reported explicitly (Gradient Boosting 0.342, Extra Trees 0.278, Random Forest 0.219, MLP 0.112, Bayesian Ridge 0.038, LASSO 0.011) and are interpreted as relative contribution shares within the blend rather than as probabilities. On the public Kaggle Birth Weight dataset (\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$n=101{,}400$$\\end{document}), EMAWSE obtains \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$R^2=0.5284$$\\end{document}, MSE \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$=0.8471$$\\end{document}, MAE \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$=0.7089$$\\end{document}, and RMSE \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$=0.9204$$\\end{document} on the held-out test set, compared with \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$R^2=$$\\end{document} 0.5158 for the strongest baseline tuned under the same Optuna budget (paired bootstrap 95% CI of the difference 0.0082 to 0.0170) and \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$R^2=0.5026$$\\end{document} for the best previously reported result on this dataset. Nested 5-fold cross-validation, with all preprocessing and tuning refitted inside each fold, gives \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$R^2=$$\\end{document} 0.5220 (SD 0.0060). The absolute gain is modest (about 11 g in RMSE relative to the published benchmark), all findings come from a single public dataset, and the model has not been externally validated; EMAWSE is therefore a benchmark contribution and not a clinical decision-support tool. Model-agnostic SHAP and permutation importance computed on EMAWSE itself and SHAP, LIME, permutation, and Gini importance computed on its tree-based base learners give closely agreeing feature rankings, and a supplementary clustering analysis finds no well-separated subgroups, which is consistent with treating birth weight as a continuous outcome. For a complementary five-class task, a tuned LightGBM model attains 94.5% accuracy and a macro-F1 of 0.753 on the held-out test set.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "192589e04c248f82b4e95d49412bf7cd25c387e8",
+      "url": "https://www.semanticscholar.org/paper/192589e04c248f82b4e95d49412bf7cd25c387e8",
+      "venue": "Discover Informatics",
+      "doi": "10.1007/s44564-026-00051-w",
       "matched_keywords": [
         "super learner"
       ],
@@ -1064,6 +1230,28 @@
       "url": "https://www.semanticscholar.org/paper/f123186f0494a6e1d8658ca7d1eeb60afde4ca93",
       "venue": "BMC Medical Informatics and Decision Making",
       "doi": "10.1186/s12911-026-03771-z",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
+      "title": "Application of machine learning approach to investigate the prevalence of stunting among under-five children in Ethiopia: A Case of Amhara and Afar Regions",
+      "authors": [
+        "Feysel Ahmed",
+        "Muluneh Endalew",
+        "Getachew Wasse"
+      ],
+      "abstract": "In Ethiopia stunting is long-term year-round health problem, which makes difficult to end all forms of malnutrition by 2030. However, there has been progress in reducing the stunting level among children. Stunting is a global public health issue that is an essential determinant for the health of children. This research work aims to identify determinants of stunting and design a machine learning model for the prediction of under-five child stunting, which can support the decision-making process. Predicting the correct delivery method has significance in reducing malnutrition, especially the stunting rate by avoiding complications associated with wrong stunting prediction. Random Forest, Logistic Regression and Support Vector Machine classification algorithms are implemented as super learner to develop an under-five child stunting prediction model. Confusion matrix and its derivatives; Accuracy, Precision, Recall and F1-score are used to evaluate the performance of the proposed model. This study clarifies how a predictive model classifies the stunting condition using machine learning approach. The Support Vector Machine model shows the best accuracy with under-five child stunting. The study result shows that the model implemented using Support Vector Machine classification algorithms achieved the best accuracy and recall results of 74.0% and 73.61%, respectively.",
+      "year": 2026,
+      "publication_date": null,
+      "paper_id": "7e105236a1d76a9befe5ed7bf38ef5c44b72c823",
+      "url": "https://www.semanticscholar.org/paper/7e105236a1d76a9befe5ed7bf38ef5c44b72c823",
+      "venue": "Abyssinia Journal of Engineering and Computing",
+      "doi": "10.20372/ajec.2025.v5.i1.1582",
       "matched_keywords": [
         "super learner"
       ],
@@ -2375,6 +2563,25 @@
       ]
     },
     {
+      "title": "Debiased What-If Simulation for Mixed-Type Data Via Copula Mixture Models",
+      "authors": [
+        "Yu Zhao"
+      ],
+      "abstract": "Generative models of mixed-type tabular data are usually asked to do one thing: emit faithful synthetic rows. We show that a mixed-copula mixture model (MCMM), fitted once, supports considerably more. Its closed-form conditional laws provide an exact conditional sampler for what-if simulation and, read from the very same fitted object, the generalized propensity score that debiases the simulated effect through doubly-robust (AIPW/TMLE) estimation. No separate propensity classifier is trained; the generator and the nuisance are one object. We formalize the distinction between exogenous (ceteris paribus) and conditional-shift interventions and characterize when each coincides with a causal effect; we prove a fidelity-to-bias bound showing that generative fidelity enters the effect bias linearly, weighted by the outcome's oscillation; and we show that the model-derived propensity satisfies the product-rate condition for $\\sqrt{n}$-efficient estimation. Every estimate travels with a low-density positivity diagnostic, omitted-variable sensitivity statistics, and a full-pipeline bootstrap. On synthetic ground truth the estimator recovers true effects and reproduces the omitted-variable bias of a hidden confounder exactly; a generator benchmark shows the MCMM matching vine copulas and dominating deep tabular generators (CTGAN, TVAE) while uniquely supplying the closedform conditional the causal layer requires. An end-to-end case study on a large mixed-type survey $(n=10,604)$ illustrates the method: about 62% of a raw association proves to be confounding, leaving a modest, age-concentrated debiased effect $(\\approx 0.6$ points, 95% CI [0.38, 0.85]).",
+      "year": 2026,
+      "publication_date": "2026-08-01",
+      "paper_id": "381bd8aabe172503117d178cad41e87266ab1ba7",
+      "url": "https://www.semanticscholar.org/paper/381bd8aabe172503117d178cad41e87266ab1ba7",
+      "venue": "2026 IEEE 9th International Conference on Pattern Recognition and Artificial Intelligence (PRAI)",
+      "doi": "10.1109/PRAI70962.2026.11808947",
+      "matched_keywords": [
+        "tmle"
+      ],
+      "source_queries": [
+        "tmle"
+      ]
+    },
+    {
       "title": "Decoding the metabolic blockade effect: PFAS inhibition of organic anion transporters impairs VOC clearance and amplifies neurocognitive decline",
       "authors": [
         "L. Liang",
@@ -2453,6 +2660,30 @@
       "url": "https://www.semanticscholar.org/paper/2106420a24961e60bcd8afe99c11ab32f2ecb6e1",
       "venue": "Journal of Periodontal Research",
       "doi": "10.1111/jre.70096",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
+      "title": "Depression and cognitive asymmetry trajectories in middle-aged and older adults: A multinational cohort study.",
+      "authors": [
+        "Yu-Hang Cai",
+        "Jun-Wei Xiang",
+        "Chi Ma",
+        "Jia-Xin Zhang",
+        "Yuan-Yin Wang",
+        "Ran Chen"
+      ],
+      "abstract": "OBJECTIVES To establish a standardized measure of cognitive asymmetry and examine depression-associated trajectories in four cohorts. METHODS In this multinational cohort study, 155,640 participants aged 50 years or older contributed 316,650 person-waves across four harmonized cohorts: CHARLS (China), HRS (US), SHARE (Europe), and ELSA (England). Baseline depressive symptoms (cohort specific thresholds) were the exposure; cognitive asymmetry, the standardized discrepancy between episodic memory and cognitive status z-scores, the outcome. Of these, 72,682 participants (207,425 person-waves) with a follow-up wave entered the analytic sample. Generalized linear mixed models, inverse probability weighting and longitudinal targeted maximum likelihood estimation were used. RESULTS Depression-by-time interactions differed in direction: positive in HRS (β = 0.0296, 95% CI 0.0172 to 0.0419), negative in ELSA (β = -0.0120, -0.0200 to -0.0041), absent in CHARLS (β = -0.0005, -0.0099 to 0.0090) and not robust in SHARE (β = 0.0041; null at Euro-D ≥ 4). In HRS the status score fell faster than memory (β = -0.0403 versus -0.0093), in ELSA memory faster than status (β = -0.0065 versus 0.0055). Education gave the largest gain in fit, the interaction added little to prediction (ΔR2) < 0.0002), and physical activity did not mediate it. CONCLUSIONS The same score reflected different underlying declines, so its sign depends on which domain falls faster and cannot be transported across populations, one reason published associations differ. Education carried the greatest explanatory weight everywhere. Because they do not sharpen individual prediction, phenotype-targeted prevention remains open; the index supplies its measurement groundwork.",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "paper_id": "7c5a2bedf0cc256bff9bb53007c93ecde1feca99",
+      "url": "https://www.semanticscholar.org/paper/7c5a2bedf0cc256bff9bb53007c93ecde1feca99",
+      "venue": "Experimental Gerontology",
+      "doi": "10.1016/j.exger.2026.113409",
       "matched_keywords": [
         "targeted maximum likelihood estimation"
       ],
@@ -3064,6 +3295,35 @@
       "url": "https://www.semanticscholar.org/paper/4263697c83373715598fcdb38feec4d5bb6a1165",
       "venue": "Neurology International",
       "doi": "10.3390/neurolint18110207",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
+      "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
+      "authors": [
+        "Y. Yang",
+        "J. Head",
+        "S. Park",
+        "A. Callear",
+        "M. Smith",
+        "E.-T. Godonou",
+        "E. Johnson",
+        "A. Monto",
+        "E. Martin"
+      ],
+      "abstract": "Background: Estimating COVID-19 vaccine effectiveness (VE) against mild and moderate infection after repeated vaccination and prior SARS-CoV-2 infections during Omicron waves is challenging, given heterogeneous immune histories and time-varying confounding. Methods: We analyzed data from a prospective household cohort in Michigan with active surveillance for symptomatic SARS-CoV-2 infection. Participants were followed for 180 and 300 days after vaccine rollout from 2022-23 through 2025-26. We estimated overall and annual VE using Cox regression, weighted marginal structural models (MSM), g-formula, and targeted maximum likelihood estimation (TMLE) with linear and ensemble learning models. Results: Across all periods, crude and baseline-adjusted 180-day VE estimates were 20.5% (95% CI: -4.0-39.3) and 23.6% (-0.4-41.9), respectively. After accounting for prior vaccination and infection histories, 180-day VE was 21.8% (95% CI: -3.6-41.1) using Cox, 25.2% (0.01-44.0) using MSM, 20.7% (1.7-37.6) using the g-formula, and 26.7% (8.7-41.1) and 35.3% (21.7-46.6) using linear and ensemble learning TMLE, respectively. Corresponding 300-day estimates were 20.7% (-1.6-38.1), 24.7% (3.3-41.4), 19.4% (-4.4-37.8), 21.3% (-2.5-39.6), 18.1% (-1.7-35.3), 24.1% (8.0-37.4), and 31.4% (19.1-41.8). Annual VE estimates varied across vaccination periods, and overall VE were lower at 300 days. Ensemble learning TMLE yielding the highest overall estimates. Conclusions: COVID-19 vaccination was associated with overall protection against symptomatic SARS-CoV-2 infection, with variation across vaccination periods. Accounting for time-varying prior vaccination and infection histories is important when estimating COVID-19 VE.",
+      "year": 2026,
+      "publication_date": "2026-12-05",
+      "paper_id": "fb6a8799ff02feaac8b4a8a59982ba60ffebe0da",
+      "url": "https://www.semanticscholar.org/paper/fb6a8799ff02feaac8b4a8a59982ba60ffebe0da",
+      "venue": "medRxiv",
+      "doi": "10.64898/2026.12.02.26369513",
       "matched_keywords": [
         "targeted maximum likelihood estimation",
         "tmle"
@@ -3940,22 +4200,22 @@
       ]
     },
     {
-      "title": "Improving the Efficiency of Subgroup Analysis in Randomized Controlled Trials with TMLE",
+      "title": "Improving the efficiency of subgroup analysis in randomized controlled trials with TMLE",
       "authors": [
         "Sky Qiu",
-        "Nerissa Nance",
+        "N. Nance",
         "Rachael V. Phillips",
         "J. Tarp",
         "Maya L. Petersen",
-        "M. J. van der Laan"
+        "M. van der Laan"
       ],
-      "abstract": "Subgroup analyses within randomized controlled trials are often underpowered due to limited sample sizes. We address this challenge by leveraging trial participants outside the subgroup of interest to augment estimation within the subgroup. Specifically, we study two Targeted Maximum Likelihood Estimators (TMLEs) that borrow information from non-subgroup participants within the same trial: a TMLE with pooled regression (TMLE-PR) and an Adaptive Targeted Maximum Likelihood Estimator (A-TMLE). Both estimators enable information sharing without relying on any external real-world data, thereby capitalizing on key strengths of the trial: most importantly, the protection against bias afforded by the randomized treatment, but also harmonized data collection, and consistent treatment and outcome definitions. The general strategy proposed here directly advances the priorities of key regulatory agencies, including the FDA, by improving the precision of subgroup-specific treatment effect estimates without introducing external sources of bias, thereby facilitating rigorous inference to support equitable labeling, access, and post-market evaluation. In a case study based on analysis of data from a cardiovascular outcome trial (LEADER, NCT01179048), we estimate the risk reduction of major adverse cardiac events (MACE) under liraglutide treatment among Black and Asian subgroups -- each comprising less than 10\\% of the trial population -- using the proposed estimators that borrow information from the remainder of the trial. Using A-TMLE, in particular, we find estimated absolute MACE risk reductions of 1.6, 1.5, and 1.5 percentage points among Asian participants and 2.1, 2.0, and 2.1 percentage points among Black participants at 365, 540, and 730 days, respectively, with 95\\% confidence intervals excluding the null at each time point.",
+      "abstract": "Abstract Subgroup analyses within randomized controlled trials are often underpowered due to limited sample sizes. We address this challenge by leveraging trial participants outside the subgroup of interest to augment estimation within the subgroup. Specifically, we study two Targeted Maximum Likelihood Estimators (TMLEs) that borrow information from non-subgroup participants within the same trial: a TMLE with pooled regression (TMLE-PR) and an Adaptive Targeted Maximum Likelihood Estimator (A-TMLE). Both estimators enable information sharing without relying on any external real-world data, thereby capitalizing on key strengths of the trial: most importantly, the protection against bias afforded by the randomized treatment, but also harmonized data collection, and consistent treatment and outcome definitions. The general strategy proposed here directly advances the priorities of key regulatory agencies, including the FDA, by improving the precision of subgroup-specific treatment effect estimates without introducing external sources of bias, thereby facilitating rigorous inference to support equitable labeling, access, and post-market evaluation. Our simulation study suggests that both TMLE-PR and A-TMLE improve efficiency for estimation of subgroup effects in finite samples, compared to both conventional unadjusted estimator and semi-parametrically efficient subgroup-only estimators. In a case study based on analysis of data from a cardiovascular outcome trial (LEADER, NCT01179048), we estimate the risk reduction of major adverse cardiac events (MACE) under liraglutide treatment among Black and Asian subgroups – each comprising less than 10 % of the trial population – using the proposed estimators that borrow information from the remainder of the trial. Using A-TMLE, in particular, we find estimated absolute MACE risk reductions of 1.6, 1.5, and 1.5 percentage points among Asian participants and 2.1, 2.0, and 2.1 percentage points among Black participants at 365, 540, and 730 days, respectively, with 95 % confidence intervals excluding the null at each time point. These results highlight TMLE-PR and A-TMLE as practical approaches for enhancing the efficiency and precision of subgroup-specific evidence generation using only data collected within the same trial.",
       "year": 2026,
       "publication_date": "2026-05-14",
       "paper_id": "68b87b0322cd71546c41997d541b5365c52d68e0",
       "url": "https://www.semanticscholar.org/paper/68b87b0322cd71546c41997d541b5365c52d68e0",
-      "venue": null,
-      "doi": null,
+      "venue": "The International Journal of Biostatistics",
+      "doi": "10.1515/ijb-2026-0085",
       "matched_keywords": [
         "tmle"
       ],
@@ -4151,13 +4411,13 @@
       "title": "Long-term dynamic effect of body mass index on adverse cardiovascular outcomes with targeted maximum likelihood estimation method: result from the KNOW-CKD study",
       "authors": [
         "Y. Oh",
-        "Jayoun Kim",
-        "Su-Ah Sung",
-        "S. Kim",
-        "Y. Kim",
+        "J. Kim",
+        "Suah Sung",
+        "Soo-Wan Kim",
+        "Yeong-Hoon Kim",
         "Kook-Hwan Oh",
         "W. Chung",
-        "Young Yul Hyun",
+        "Y. Hyun",
         "Ji-Yong Jung"
       ],
       "abstract": "The relationship between body mass index (BMI) and cardiovascular outcomes in chronic kidney disease (CKD) remains controversial. While the obesity paradox has been observed in this population, the impact of longitudinal BMI patterns over time is not well established. In this study, we investigated the association between BMI trajectories and the risk of cardiovascular events (CVEs) using data from 1061 patients enrolled in the Korean Cohort Study for Outcome in Patients With Chronic Kidney Disease (KNOW-CKD). BMI was categorized as high (≥ 23 kg/m2) or low (< 23 kg/m2), and assessed at three time points over a 7-year period. We applied targeted maximum likelihood estimation (TMLE) and marginal structural models (MSMs) to adjust for time-varying covariates, including estimated glomerular filtration rate, blood pressure, hemoglobin, albumin, and C-reactive protein, as well as baseline demographic and clinical characteristics. Patients with persistently high BMI had a significantly reduced risk of CVEs (relative risk 0.279; 95% CI 0.143–0.546; P < 0.001) compared to those with consistently low BMI. Transient increases or decreases in BMI did not show the same benefit. Our findings suggest that sustained high BMI may be protective against cardiovascular events in patients with CKD, challenging current weight management recommendations and supporting individualized approaches based on long-term risk profiles. Supplementary Information The online version contains supplementary material available at 10.1038/s41598-026-45135-7.",
@@ -4394,6 +4654,28 @@
       ]
     },
     {
+      "title": "Multi-Scale Reservoir-Based SSI Prediction Using a Hydrological Conceptual Model and Enhanced Super Learning with BiLSTM-Transformer Technique",
+      "authors": [
+        "Wen-Dar Guo",
+        "Wei-Bo Chen",
+        "Chih-Hsin Chang"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "24e813b85800fab8ee76c9c28e5ec1a2dd54de9f",
+      "url": "https://www.semanticscholar.org/paper/24e813b85800fab8ee76c9c28e5ec1a2dd54de9f",
+      "venue": "Water resources management",
+      "doi": "10.1007/s11269-026-04958-9",
+      "matched_keywords": [
+        "super learning"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
       "title": "Multifidelity Computer Model Emulation Via Diffusion Model Steering and Targeted Maximum Likelihood",
       "authors": [
         "Jongmin Mun"
@@ -4412,6 +4694,85 @@
       "source_queries": [
         "targeted maximum likelihood estimation",
         "tmle"
+      ]
+    },
+    {
+      "title": "Nonparametric estimation of the bivariate survival function under right censoring",
+      "authors": [
+        "Ashkan Ertefaie",
+        "Yi Li",
+        "M. van der Laan"
+      ],
+      "abstract": "Bivariate right-censored data arise when two potentially censored event times are observed on the same unit, as in paired-organ studies. The nonparametric maximum likelihood estimator of the joint survival function is generally inconsistent in this setting, because the self-consistency equation asks that the mass of a singly censored observation be redistributed along a half-line on which complete observations occur with probability zero. We estimate the two half-line conditional survival functions externally, represent them through conditional hazards fitted by the highly adaptive lasso, and define our estimator as the root of the resulting modified self-consistency equation. A one-step targeted maximum likelihood update along a multivariate universal least favourable submodel removes the regularization bias of the cross-validated initial fit. We derive the canonical gradients of the two plug-in terms and, through an implicit function theorem for the self-consistency operator, show that the estimator is uniformly consistent and that the scaled process converges weakly to a tight mean-zero Gaussian process. We use a fold-based jackknife to construct pointwise confidence intervals without explicitly evaluating the estimator's influence function. Simulations and an analysis of the Diabetic Retinopathy Study illustrate the proposal.",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "paper_id": "6c096c4074a6b2163c5c5633d97d70da737e7733",
+      "url": "https://www.semanticscholar.org/paper/6c096c4074a6b2163c5c5633d97d70da737e7733",
+      "venue": null,
+      "doi": null,
+      "matched_keywords": [
+        "highly adaptive lasso"
+      ],
+      "source_queries": [
+        "highly adaptive lasso",
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
+      "title": "Occupational exposome and lung function decline over 20 years in a prospective cohort",
+      "authors": [
+        "Wen-Xin Wan",
+        "T. Kynde",
+        "L. Portengen",
+        "Anne Mette Lund Würtz",
+        "S. Alif",
+        "B. Leynaert",
+        "A. Malinovschi",
+        "C. Lodge",
+        "C. Svanes",
+        "C. Raherison",
+        "D. Jarvis",
+        "P. Wiebert",
+        "K. Kjellberg",
+        "G. Benke",
+        "H. Kolstad",
+        "H. Bentouhami",
+        "I. Basinas",
+        "I. Urrutia Landa",
+        "J. Garcia-Aymerich",
+        "J. Kirkeleit",
+        "Jesús Martínez-Moratalla Rovira",
+        "J. Zock",
+        "J. Selander",
+        "L. Casas Ruiz",
+        "L. Modig",
+        "L. Palacios-Gómez",
+        "M. Albin",
+        "M. Holm",
+        "P. Demoly",
+        "T. Gíslason",
+        "T. Lytras",
+        "V. Alcaraz-Serrano",
+        "V. Siroux",
+        "S. Peters",
+        "H. Kromhout",
+        "R. Vermeulen",
+        "V. Schlünssen",
+        "A. Pronk"
+      ],
+      "abstract": "While individual occupational exposures are linked to accelerated lung function decline, the collective impact of the workplace exposures remains less understood. This study used an exposome approach to explore these complex, multi-exposure associations. We analysed data from the European Community Respiratory Health Survey (ECRHS I-III) (n = 5,306), a prospective multicentre cohort with over 20 years of follow-up. Participants’ job records were linked to multiple job-exposure matrices, covering 49 exposures classified into 12 groups. We applied the Super Learner algorithm to model the multi-exposure relationships and interpretable machine-learning techniques to prioritise key exposure groups. G-computation was subsequently used to estimate model-based average causal effects (ACEs) under hypothetical co-exposure scenarios. Models accounted for study centre, age, sex, smoking, education, early-life factors, home environment, and urban exposures. Correlation analyses revealed clustering of exposures within groups, with exposure co–occurrence being more frequent among manual occupations. Results identified “Ergonomic Exposures”, “Physical Exposures”, “Gaseous Substances and Fumes”, and “Particulates and Fibrous Dusts” as top ranked predictors of longitudinal excess FEV 1 decline, but not of decline in FVC or the FEV 1 /FVC ratio. Estimated ACEs suggested potential exposure-dependent associations between these groups (excluding “Ergonomic Exposures”) and accelerated FEV 1 decline. All exposure-dependent associations were weaker for FVC and FEV 1 /FVC ratio. We applied exposome analytical models to explore the complex, multifactorial associations and highlighted several exposure groups as potentially important predictive markers of accelerated longitudinal lung function decline. This analysis illustrates the value of advanced exposome analytics for prioritising occupational exposures relevant to respiratory health.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "21ef2d7a2c48425d79f766dbd9acde837299dc46",
+      "url": "https://www.semanticscholar.org/paper/21ef2d7a2c48425d79f766dbd9acde837299dc46",
+      "venue": "Environment International",
+      "doi": "10.1016/j.envint.2026.110662",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
       ]
     },
     {
@@ -4571,7 +4932,7 @@
       "authors": [
         "Amadou Barrow",
         "B. Abatan",
-        "T. A. Omotosho",
+        "Tobiloba Oyejide Alex Omotosho",
         "A. Adebayo",
         "E. Sanyang",
         "Paul Bass"
@@ -4590,6 +4951,32 @@
       "source_queries": [
         "targeted maximum likelihood estimation",
         "tmle"
+      ]
+    },
+    {
+      "title": "Performance Evaluation of Traditional vs. Ensemble Machine Learning Methods For Yield Estimation",
+      "authors": [
+        "Shahran Dahlani",
+        "T. Raja",
+        "S. Maq",
+        "S. A. Mir",
+        "M. Pukhta",
+        "F. Naqash",
+        "A. Chandel"
+      ],
+      "abstract": "Accurate estimation of orchard yield is critical for agricultural planning. This study evaluates three enhanced survey estimators - a Generalized Ratio-Exponential estimator, a Penalized Regression estimator, and a Composite Machine Learning-Weighted estimator - in the context of Gala Red Lum apple tree yields. Using auxiliary measurements (trunk circumference area, tree height, canopy area, and volume) from a full census of 272 trees, we drew repeated probabilityproportional-to-size (PPS) samples of 80 trees. Each estimator includes one or two tunable parameters, which we optimized via four methods: traditional analytical selection, Bayesian (SMBO) optimization, gradient-based optimization (L-BFGS- B), and cross-validated Super Learner ensembles. Performance of Traditional and Ensembled machine learning methods was assessed by bias, mean squared error (MSE), mean absolute percentage error (MAPE), and relative efficiency (RE) compared to the PPS sample mean. The results show that all enhanced estimators reduced bias and variance relative to the naive sample mean. The Bayesian-optimized Penalized Regression estimator achieved the lowest MSE (0.0058) and highest relative efficiency (RE) (2.39). These findings demonstrate that integrating modern hyperparameter tuning into classical estimation frameworks substantially improves yield estimation accuracy under complex sampling.. KEYWORDS :Survey sampling, Hyperparameter optimization, Bayesian optimization, Super Learner, Machine learning.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "15c89262a158e25accbda93edb10669163fb8de0",
+      "url": "https://www.semanticscholar.org/paper/15c89262a158e25accbda93edb10669163fb8de0",
+      "venue": "International journal of agricultural and statistical sciences",
+      "doi": "10.59467/ijass.2026.22.565",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
       ]
     },
     {
@@ -5223,6 +5610,35 @@
       ],
       "source_queries": [
         "targeted maximum likelihood estimation"
+      ]
+    },
+    {
+      "title": "Right‐To‐Left Shunt Does Not Increase White Matter Hyperintensity Load in Young and Middle‐Aged Patients With Tension‐Type Headache",
+      "authors": [
+        "Li Xiao",
+        "Ya-Xin Lu",
+        "Yue-Fei Guo",
+        "Ling-Jun Zeng",
+        "Jie Sun",
+        "Jie Qin",
+        "Rui Li",
+        "B. Qin",
+        "Ying Jiang"
+      ],
+      "abstract": "ABSTRACT Background Concurrent cerebral white matter hyperintensities (WMHs) and right‐to‐left shunt (RLS) are common in young and middle‐aged patients with tension‐type headache (TTH). Whether RLS independently affects WMH burden in these TTH patients still remains unclear. We therefore investigated the correlations of WMH load with RLS status, subtype, and severity to guide individualized management of TTH patients. Methods This retrospective single‐center study enrolled 464 young and middle‐aged (18–60 years) outpatients with ICHD‐3‐defined definite TTH between 2021 and 2025. All patients received contrast‐enhanced transcranial Doppler (cTCD), 3.0T brain MRI, and MRA. WMH burden was semi‐quantified by the modified Scheltens scale. Doubly robust targeted maximum likelihood estimation (TMLE) was used to assess the independent RLS‐WMH association after full confounder adjustment. Results After adjustment for demographic, vascular, and metabolic factors, TMLE showed no significant difference in WMH load between RLS‐positive and negative TTH patients (p = 0.879). No dose‐response effect was found for RLS severity, and neither permanent nor latent RLS correlated with higher WMH load. Age was the only independent risk factor for WMH burden. WMHs mainly located in anterior‐circulation frontoparietal subcortical white matter. Conclusions RLS status, subtype, and severity are not independent contributors to WMH burden in young and middle‐aged TTH patients.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "6f17dc34f90eeccdcd314a0d71ce1b6b9142594d",
+      "url": "https://www.semanticscholar.org/paper/6f17dc34f90eeccdcd314a0d71ce1b6b9142594d",
+      "venue": "Brain and Behavior",
+      "doi": "10.1002/brb3.71955",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
       ]
     },
     {
@@ -6420,6 +6836,33 @@
       ]
     },
     {
+      "title": "Two-wave transitions in the white blood cell count-to-high-density lipoprotein cholesterol ratio and incident cardiovascular disease among middle-aged and older adults",
+      "authors": [
+        "Xi He",
+        "Li-Fen He",
+        "Chun Chen",
+        "Dui-Ming Yang",
+        "Hong-Lin Li",
+        "Xi-Tong Yang",
+        "Ying Yang",
+        "Xin-Hua Wu",
+        "Chuan-Wei Zhao"
+      ],
+      "abstract": "Whether changes in the white blood cell count-to-high-density lipoprotein cholesterol (WBC/HDL-C) ratio are associated with subsequent cardiovascular disease (CVD) remains uncertain. We included 4,688 China Health and Retirement Longitudinal Study participants aged ≥ 45 years who were CVD-free at the 2015 landmark and had WBC/HDL-C measurements in 2011 and 2015. Wave-specific medians defined four relative-state transitions: sustained favorable (Low→Low), worsening (Low→High), improving (High→Low), and sustained adverse (High→High). Longitudinal targeted maximum likelihood estimation assessed standardized risks and prespecified contrasts; missing covariates were multiply imputed. During follow-up, 565 participants developed CVD. Model 3 standardized risks were 9.94%, 13.65%, 10.42%, and 13.85% for sustained favorable, worsening, improving, and sustained adverse status, respectively. Compared with sustained favorable status, sustained adverse and worsening status were associated with higher CVD risk (odds ratio [OR] 1.46, 95% confidence interval [CI] 1.19–1.79; and OR 1.43, 95% CI 1.12–1.84, respectively). Improvement was associated with lower risk than sustained adverse status (OR 0.72, 95% CI 0.56–0.94). Internal cross-validation did not show improved discrimination or Brier score when the 2011 measurement was added to the 2015 ratio. These observational associations do not establish causality; external validation is needed before clinical use.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "60968e7cd6d5ff18dfb64a2b4a6b8780ab04c021",
+      "url": "https://www.semanticscholar.org/paper/60968e7cd6d5ff18dfb64a2b4a6b8780ab04c021",
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-78968-3",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
       "title": "Tying Maximum Likelihood Estimation for Dependent Data",
       "authors": [
         "Masamune Iwasawa",
@@ -6671,6 +7114,26 @@
       "doi": "10.1109/ICDSAAI69492.2026.11505151",
       "matched_keywords": [
         "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
+      "title": "نموذج قائم على التعلم الفائق لتنمية بعض مهارات الاستدلال الجبري والاقتصاد المعرفي لدى طلاب المرحلة الثانوية A Model Based on Super Learning for Developing Algebraic Reasoning Skills and Knowledge Economy among Secondary School Student",
+      "authors": [
+        "مها على محمد حسن"
+      ],
+      "abstract": "هدف البحث إلى التعرف على فاعلية النموذج القائم على التعلم الفائق في تنمية بعض مهارات الاستدلال الجبري واقتصاد المعرفة لدى طلاب الصف الأول الثانوي ، وتكونت مجموعة البحث من مجموعتين إحداهما تجريبية والأخرى ضابطة ، وتضمنت مواد البحث دليل للمعلم وكتيب للطالب مصوغان وفقًا للنموذج القائم على التعلم الفائق ، وتم تطبيق أدوات البحث قبليًا( اختبار الاستدلال الجبري– اختبار اقتصاد المعرفة)، ثم التدريس لطلاب المجموعة التجريبية وفقًا للنموذج بينما تم التدريس للمجموعة الضابطة بالطريقة المعتادة، وبعد ذلك تم تطبيق أدوات البحث بعديًا ، وتوصلت نتائج البحث إلى : وجود فروق ذات دلالة إحصائية بين متوسطي درجات طلاب المجموعتين التجريبية والضابطة على كلًا من اختبار الاستدلال الجبري واختبار اقتصاد المعرفة لصالح المجموعة التجريبية ، وقدم البحث مجموعة من التوصيات تتمثل في إعادة تنظيم محتوى الرياضيات في ضوء مبادئ التعلم الفائق بما يتيح للمتعلمين بناء معارفهم وتوظيفها في مواقف حياتية، بالإضافة إلي استخدام أساليب وأدوات تقويم متنوعة بحيث لا تقتصر على قياس الجوانب المعرفية فقط لدى المتعلم بل تشمل قياس مهارات الاستدلال الجبري واقتصاد المعرفة. The research aimed to identify the effectiveness of a model based on super learning for developing algebraic reasoning skills and knowledge economy among First-year secondary school students. The research sample consisted of two groups: an experimental group and a control group. The research materials included a teacher’s guide and a student’s booklet, both designed in accordance with the model based on super learning. The research tools (the algebraic reasoning test and the knowledge economy test) were administered as pre-tests. The experimental group was then taught according to the model, while the control group was taught using the conventional method. Subsequently, the research tools were administered as post-tests. The research findings revealed that: There were statistically significant differences between the mean scores of the experimental and control groups on both the algebraic reasoning test and the knowledge economy test, in favor of the experimental group. The study provided a set of recommendations, which can be summarized as follows: Reorganizing mathematics content in light of the principles of super-learning to enable learners to construct their knowledge and apply it in real-life situations. In addition, employing a variety of assessment methods and tools that go beyond measuring learners’ cognitive aspects to include assessing their algebraic reasoning skills and knowledge economy skills.",
+      "year": 2026,
+      "publication_date": "2026-10-01",
+      "paper_id": "cbbdd3649b55fea38a0ba06a0e5e732cf00bc32a",
+      "url": "https://www.semanticscholar.org/paper/cbbdd3649b55fea38a0ba06a0e5e732cf00bc32a",
+      "venue": "مجلة تربویات الریاضیات",
+      "doi": "10.21608/armin.2026.544350",
+      "matched_keywords": [
+        "super learning"
       ],
       "source_queries": [
         "super learner",
@@ -7173,28 +7636,6 @@
       "source_queries": [
         "super learner",
         "super learning"
-      ]
-    },
-    {
-      "title": "A Targeted Learning Framework for Policy Evaluation with Unobserved Network Interference",
-      "authors": [
-        "Han Yuan",
-        "Sheng Li"
-      ],
-      "abstract": "Estimating causal effects under network interference is a fundamental yet challenging task, especially when the network structure is represented as multiple layers or multiple views. In this paper, we consider a heterogeneous network setting, where the strength of interference may vary across views. We also allow dependence across units, arising both from information transmitted along network ties and from latent traits shared by tied units. We propose a novel framework, the Multi-view Doubly Robust estimator (Mvdr), that conducts doubly robust estimation on heterogeneous networks with latent dependency. Our approach relies on a new identification strategy and integrates it with targeted maximum likelihood estimation (TMLE) for robust causal effect estimation from observational data. Under the stated identification and regularity conditions, the TMLE analyzed here is consistent if either the outcome regression or the exposure mechanism is consistently estimated. It also supports counterfactual inference under hypothetical interventions defined on constructed exposure summaries, using the observed pre-treatment network and proxy views constructed from baseline covariates. Experiments on semi-synthetic and synthetic benchmarks show favorable average performance. In the main policy evaluation, Mvdr achieves the lowest mean error in most settings among the nine baselines we compare, with the clearest gains under stochastic and dynamic policies.1",
-      "year": 2025,
-      "publication_date": null,
-      "paper_id": "4643a4cc635c5913631ec052ffae36cf3fbded9e",
-      "url": "https://www.semanticscholar.org/paper/4643a4cc635c5913631ec052ffae36cf3fbded9e",
-      "venue": "Transactions on machine learning research",
-      "doi": null,
-      "matched_keywords": [
-        "targeted maximum likelihood estimation",
-        "tmle"
-      ],
-      "source_queries": [
-        "targeted maximum likelihood estimation",
-        "tmle"
       ]
     },
     {
@@ -10403,7 +10844,7 @@
         "Xiao-Long Hu",
         "Shi-Fei Ye",
         "Da-Yong Qi",
-        "Suya Li",
+        "Su-Ya Li",
         "Xiao-Yu Tang",
         "Yi-Bin Fang"
       ],
@@ -11364,6 +11805,26 @@
       ],
       "source_queries": [
         "targeted minimum loss based estimation"
+      ]
+    },
+    {
+      "title": "transportr: Transporting Intervention Effects from One Population to Another",
+      "authors": [
+        "Nicholas T. Williams",
+        "K. Rudolph"
+      ],
+      "abstract": "Doubly-robust, non-parametric estimators for the transported average treatment effect from Rudolph, Williams, Stuart, and Diaz (2023) <doi:10.48550/arXiv.2304.00117> and the intent-to-treatment average treatment effect from Rudolph and van der Laan (2017) <doi:10.1111/rssb.12213>. Estimators are fit using cross-fitting and nuisance parameters are estimated using the Super Learner algorithm.",
+      "year": 2025,
+      "publication_date": null,
+      "paper_id": "62ba69a68aa207eefa299e66704088780403087c",
+      "url": "https://www.semanticscholar.org/paper/62ba69a68aa207eefa299e66704088780403087c",
+      "venue": "CRAN: Contributed Packages",
+      "doi": "10.32614/cran.package.transportr",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner"
       ]
     },
     {
@@ -15487,7 +15948,7 @@
       "authors": [
         "Y. Oh",
         "K. Oh",
-        "Wookyung Chung",
+        "Woo-Kyung Chung",
         "Ji-Yong Jung"
       ],
       "abstract": "Proteinuria is a risk factor for the progression of chronic kidney disease (CKD), but its causal inference may be challenging due to time varying exposure and confounding, the changing its degree, and loss to follow up. A total of 1,223 patients enrolled as part of The Korean Cohort Study for Outcome in Patients With Chronic Kidney Disease (KNOW-CKD) were analyzed at 3 observational points (baseline, 3-year; early, and 7-year; late) at which spot urine protein creatinine ratio (UPCR) was measured. We used longitudinal targeted minimum loss-based estimation (TMLE) and marginal structural models (MSM) to estimate the cumulative incidence of adverse kidney outcomes (eGFR halving and kidney failure requiring replacement therapy) of dynamic exposure to high proteinuria (UPCR≥1g/g) comparing counterfactuals (UPCR<1g/g) adjusted for time varying confounding (systolic blood pressure, estimated glomerular filtration rate, and renin-angiotensin-aldosterone blockers) and baseline covariates (age, sex, diabetes, cardiovascular disease, and smoking). Patients with sustained high proteinuria throughout 7-year follow-up had significant higher risk of renal events than those with counterfactuals (relative risk [RR], 3.120; 95% confidence interval, 2.150-4.528; P < 0.001). The RR were 0.168 (0.055-0.517; P = 0.002) and 0.613 (0.337-1.114; P = 0.108) for early and late proteinuria reduction comparing sustained high proteinuria, respectively. In MSM, hazard ratio (HR) of accumulative high proteinuria frequency were 1.612 (1.463-1.844; P <0.001) up to 3 years and 1.102 (0.877-1.387; P = 0.404) up to 7 years, respectively. In CKD patients, sustained higher proteinuria is the main risk factor during the entire observation period. However, considering dynamic exposure, proteinuria reduction from the beginning has a protective effect on renal progression, but the effect weakens as the observation period becomes longer.",
@@ -16347,7 +16808,7 @@
         "B. Bunting",
         "J. Caldas-de-Almeida",
         "G. Cardoso",
-        "Stephanie Chardoul",
+        "Stephanie A. Chardoul",
         "P. de Jonge",
         "O. Gureje",
         "J. Haro",
@@ -16355,9 +16816,9 @@
         "E. Karam",
         "N. Kawakami",
         "A. Kiejna",
-        "V. Kovess-Masfety",
-        "Sing Lee",
-        "J. McGrath",
+        "V. Kovess-Masféty",
+        "S. Lee",
+        "J. Mcgrath",
         "J. Moskalewicz",
         "F. Navarro-Mateu",
         "C. Rapsey",
@@ -16920,7 +17381,7 @@
         "Ya-Ling Zhao",
         "L. Pei",
         "Hong Yan",
-        "Fangyao Chen"
+        "Fang-Yao Chen"
       ],
       "abstract": "BACKGROUND Social contact has demonstrated associations with cognitive function, while the literature on the effect of specific social relationship subdomains on cognitive function is limited. This study aimed to examine the causal effects of specific types/amounts of social contact on cognitive function among middle-aged and elderly Chinese. METHODS A total of 38,883 middle-aged and elderly adults from the China Health and Retirement Longitudinal Study were involved. Social contact in this study included interaction with families, taking care of grandchildren, interaction with friends, and participation in three types of social activities. We performed the linear mixed-effects model analysis with propensity score approach and the longitudinal targeted maximum likelihood-based estimation analysis after adjusting for potential covariates and confounders. RESULTS Interaction with families, caring for grandchildren, interaction with friends and participation in social activities were all associated with cognitive z-scores. Participants who interacted with families \"2-3 times a week\" and \"once a week\" versus \"almost every day\" had higher cognitive z-scores. Those who interacted with friends and participated in social activities \"almost every week\" versus \"almost daily\" had higher cognitive z-scores. LIMITATIONS The assessment of cognition was biased against people with poor education due to elements of language and mathematical testing, and against those with visual impairment. CONCLUSIONS Social contact was associated with better cognitive function among middle-aged and elderly Chinese. Social contact \"1-3 times a week\" was optimal for cognitive function. More social contact in middle-aged and elderly Chinese led to less cognitive decline in later life than in their inactive peers.",
       "year": 2023,
@@ -18544,7 +19005,7 @@
       "authors": [
         "S. Kanjilal",
         "Hyewon Jeong",
-        "Yidan Ma",
+        "Yi-Dan Ma",
         "Alex H. Wei",
         "Kexin Yang",
         "D. Sontag"
@@ -19739,7 +20200,7 @@
         "Xin Wang",
         "K. Bao",
         "Pin-Wen Zhu",
-        "Jinming Zhu",
+        "Jin-Ming Zhu",
         "Zhao-Qing Wang",
         "Xing-Bin Zhao",
         "Q. Tao",
@@ -20546,8 +21007,8 @@
         "Xin Wang",
         "K. Bakulski",
         "B. Mukherjee",
-        "Howard Hu",
-        "S. Park"
+        "H. Hu",
+        "Sung-Kyun Park"
       ],
       "abstract": "Chronic lead (Pb) exposure causes long term health effects. While recent exposure can be assessed by measuring blood lead (half-life 30 days), chronic exposures can be assessed by measuring lead in bone (half-life of many years to decades). Bone lead measurements, in turn, have been measured non-invasively in large population-based studies using x-ray fluorescence techniques, but the method remains limited due to technical availability, expense, and the need for licensing radioactive materials used by the instruments. Thus, we developed prediction models for bone lead concentrations using a flexible machine learning approach–Super Learner, which combines the predictions from a set of machine learning algorithms for better prediction performance. The study population included 695 men in the Normative Aging Study, aged 48 years and older, whose bone (patella and tibia) lead concentrations were directly measured using K-shell-X-ray fluorescence. Ten predictors (blood lead, age, education, job type, weight, height, body mass index, waist circumference, cumulative cigarette smoking (pack-year), and smoking status) were selected for patella lead and 11 (the same 10 predictors plus serum phosphorus) for tibia lead using the Boruta algorithm. We implemented Super Learner to predict bone lead concentrations by calculating a weighted combination of predictions from 8 algorithms. In the nested cross-validation, the correlation coefficients between measured and predicted bone lead concentrations were 0.58 for patella lead and 0.52 for tibia lead, which has improved the correlations obtained in previously-published linear regression-based prediction models. We evaluated the applicability of these prediction models to the National Health and Nutrition Examination Survey for the associations between predicted bone lead concentrations and blood pressure, and positive associations were observed. These bone lead prediction models provide reasonable accuracy and can be used to evaluate health effects of cumulative lead exposure in studies where bone lead is not measured.",
       "year": 2022,
@@ -28273,7 +28734,7 @@
     {
       "title": "Construction of environmental risk score beyond standard linear models using machine learning methods: application to metal mixtures, oxidative stress and cardiovascular disease in NHANES",
       "authors": [
-        "S. Park",
+        "Sung-Kyun Park",
         "Zhangchen Zhao",
         "B. Mukherjee"
       ],
@@ -29594,6 +30055,28 @@
       ]
     },
     {
+      "title": "Improving propensity score estimators' robustness to model misspecification using super learner.",
+      "authors": [
+        "R. Pirracchio",
+        "M. Petersen",
+        "M. van der Laan"
+      ],
+      "abstract": "",
+      "year": 2015,
+      "publication_date": "2015-01-15",
+      "paper_id": "eff18245979a2bbd72b01b8839a127267876ab23",
+      "url": "https://www.semanticscholar.org/paper/eff18245979a2bbd72b01b8839a127267876ab23",
+      "venue": "American Journal of Epidemiology",
+      "doi": "10.1093/aje/kwu253",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
       "title": "Increasing Sample Size in Prospective Birth Cohorts: Back-Extrapolating Prenatal Levels of Persistent Organic Pollutants in Newly Enrolled Children",
       "authors": [
         "M. Verner",
@@ -30683,8 +31166,8 @@
     {
       "title": "Targeted Maximum Likelihood Estimation for Dynamic Treatment Regimes in Sequentially Randomized Controlled Trials",
       "authors": [
-        "P. Chaffee",
-        "M. J. van der Laan"
+        "Paul H. Chaffee",
+        "M. van der Laan"
       ],
       "abstract": "Abstract Sequential Randomized Controlled Trials (SRCTs) are rapidly becoming essential tools in the search for optimized treatment regimes in ongoing treatment settings. Analyzing data for multiple time-point treatments with a view toward optimal treatment regimes is of interest in many types of afflictions: HIV infection, Attention Deficit Hyperactivity Disorder in children, leukemia, prostate cancer, renal failure, and many others. Methods for analyzing data from SRCTs exist but they are either inefficient or suffer from the drawbacks of estimating equation methodology. We describe an estimation procedure, targeted maximum likelihood estimation (TMLE), which has been fully developed and implemented in point treatment settings, including time to event outcomes, binary outcomes and continuous outcomes. Here we develop and implement TMLE in the SRCT setting. As in the former settings, the TMLE procedure is targeted toward a pre-specified parameter of the distribution of the observed data, and thereby achieves important bias reduction in estimation of that parameter. As with the so-called Augmented Inverse Probability of Censoring Weight (A-IPCW) estimator, TMLE is double-robust and locally efficient. We report simulation results corresponding to two data-generating distributions from a longitudinal data structure.",
       "year": 2012,
