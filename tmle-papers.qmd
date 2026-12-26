@@ -7,17 +7,17 @@ Auto-updated list of TMLE-related papers tracked from Semantic Scholar queries.
 
 _Note: this list is not complete and may include irrelevant articles; it will be refined over time._
 
-Last refreshed: 2026-12-18T18:17:12Z
+Last refreshed: 2026-12-25T19:21:14Z
 
 Keywords queried: tmle, targeted maximum likelihood estimation, targeted minimum loss based estimation, super learner, super learning, highly adaptive lasso
 
-Total tracked papers: **1297**
+Total tracked papers: **1309**
 
 <!-- monthly-chart:start -->
 
 ## Yearly Papers Trend
 
-Number of papers per year from **2006** to **2025** (coverage: **1013/1297** papers with year metadata in range).
+Number of papers per year from **2006** to **2025** (coverage: **1015/1309** papers with year metadata in range).
 
 ```{=html}
 <style>
@@ -42,8 +42,8 @@ Number of papers per year from **2006** to **2025** (coverage: **1013/1297** pap
 <text x="48" y="19.00" text-anchor="end">193</text>
 <line x1="56" y1="16" x2="56" y2="236" stroke="#374151" stroke-width="1.2"/>
 <line x1="56" y1="236" x2="702" y2="236" stroke="#374151" stroke-width="1.2"/>
-<polygon points="56.00,236.00 56.00,234.86 90.00,236.00 124.00,233.72 158.00,224.60 192.00,228.02 226.00,213.20 260.00,217.76 294.00,222.32 328.00,216.62 362.00,216.62 396.00,205.22 430.00,193.82 464.00,168.75 498.00,175.59 532.00,158.49 566.00,118.59 600.00,112.89 634.00,102.63 668.00,69.58 702.00,16.00 702.00,236.00" fill="#93c5fd" opacity="0.26"/>
-<polyline points="56.00,234.86 90.00,236.00 124.00,233.72 158.00,224.60 192.00,228.02 226.00,213.20 260.00,217.76 294.00,222.32 328.00,216.62 362.00,216.62 396.00,205.22 430.00,193.82 464.00,168.75 498.00,175.59 532.00,158.49 566.00,118.59 600.00,112.89 634.00,102.63 668.00,69.58 702.00,16.00" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="56.00,236.00 56.00,234.86 90.00,236.00 124.00,233.72 158.00,224.60 192.00,228.02 226.00,213.20 260.00,217.76 294.00,222.32 328.00,216.62 362.00,216.62 396.00,205.22 430.00,193.82 464.00,168.75 498.00,175.59 532.00,158.49 566.00,118.59 600.00,112.89 634.00,100.35 668.00,69.58 702.00,16.00 702.00,236.00" fill="#93c5fd" opacity="0.26"/>
+<polyline points="56.00,234.86 90.00,236.00 124.00,233.72 158.00,224.60 192.00,228.02 226.00,213.20 260.00,217.76 294.00,222.32 328.00,216.62 362.00,216.62 396.00,205.22 430.00,193.82 464.00,168.75 498.00,175.59 532.00,158.49 566.00,118.59 600.00,112.89 634.00,100.35 668.00,69.58 702.00,16.00" fill="none" stroke="#1d4ed8" stroke-width="2"/>
 <circle cx="56.00" cy="234.86" r="2.2" fill="#1d4ed8"><title>2006: 1 papers</title></circle>
 <circle cx="90.00" cy="236.00" r="2.2" fill="#1d4ed8"><title>2007: 0 papers</title></circle>
 <circle cx="124.00" cy="233.72" r="2.2" fill="#1d4ed8"><title>2008: 2 papers</title></circle>
@@ -61,7 +61,7 @@ Number of papers per year from **2006** to **2025** (coverage: **1013/1297** pap
 <circle cx="532.00" cy="158.49" r="2.2" fill="#1d4ed8"><title>2020: 68 papers</title></circle>
 <circle cx="566.00" cy="118.59" r="2.2" fill="#1d4ed8"><title>2021: 103 papers</title></circle>
 <circle cx="600.00" cy="112.89" r="2.2" fill="#1d4ed8"><title>2022: 108 papers</title></circle>
-<circle cx="634.00" cy="102.63" r="2.2" fill="#1d4ed8"><title>2023: 117 papers</title></circle>
+<circle cx="634.00" cy="100.35" r="2.2" fill="#1d4ed8"><title>2023: 119 papers</title></circle>
 <circle cx="668.00" cy="69.58" r="2.2" fill="#1d4ed8"><title>2024: 146 papers</title></circle>
 <circle cx="702.00" cy="16.00" r="2.2" fill="#1d4ed8"><title>2025: 193 papers</title></circle>
 <line x1="56.00" y1="236" x2="56.00" y2="240" stroke="#374151" stroke-width="1"/>
@@ -116,7 +116,7 @@ Number of papers per year from **2006** to **2025** (coverage: **1013/1297** pap
 
 ## Contributor Ranking
 
-Bars show contributors with at least 2 papers, sorted left to right by paper count. Total shown: **1003**.
+Bars show contributors with at least 2 papers, sorted left to right by paper count. Total shown: **1012**.
 
 ```{=html}
 <style>
@@ -150,9 +150,9 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Christian Torp-Pedersen: 15 papers"><div class="contrib-count"><span>15</span></div><div class="contrib-bar" style="height:17.89px"></div><div class="contrib-label"><span>Christian Torp-Pedersen</span></div></div>
     <div class="contrib-item" title="G. Chamie: 15 papers"><div class="contrib-count"><span>15</span></div><div class="contrib-bar" style="height:17.89px"></div><div class="contrib-label"><span>G. Chamie</span></div></div>
     <div class="contrib-item" title="J. Kabami: 15 papers"><div class="contrib-count"><span>15</span></div><div class="contrib-bar" style="height:17.89px"></div><div class="contrib-label"><span>J. Kabami</span></div></div>
+    <div class="contrib-item" title="N. Hejazi: 15 papers"><div class="contrib-count"><span>15</span></div><div class="contrib-bar" style="height:17.89px"></div><div class="contrib-label"><span>N. Hejazi</span></div></div>
     <div class="contrib-item" title="Diane V. Havlir: 14 papers"><div class="contrib-count"><span>14</span></div><div class="contrib-bar" style="height:16.70px"></div><div class="contrib-label"><span>Diane V. Havlir</span></div></div>
     <div class="contrib-item" title="Helene Charlotte Wiese Rytgaard: 14 papers"><div class="contrib-count"><span>14</span></div><div class="contrib-bar" style="height:16.70px"></div><div class="contrib-label"><span>Helene Charlotte Wiese Rytgaard</span></div></div>
-    <div class="contrib-item" title="N. Hejazi: 14 papers"><div class="contrib-count"><span>14</span></div><div class="contrib-bar" style="height:16.70px"></div><div class="contrib-label"><span>N. Hejazi</span></div></div>
     <div class="contrib-item" title="Eric C. Polley: 13 papers"><div class="contrib-count"><span>13</span></div><div class="contrib-bar" style="height:15.50px"></div><div class="contrib-label"><span>Eric C. Polley</span></div></div>
     <div class="contrib-item" title="J. Ayieko: 13 papers"><div class="contrib-count"><span>13</span></div><div class="contrib-bar" style="height:15.50px"></div><div class="contrib-label"><span>J. Ayieko</span></div></div>
     <div class="contrib-item" title="Joshua Schwab: 13 papers"><div class="contrib-count"><span>13</span></div><div class="contrib-bar" style="height:15.50px"></div><div class="contrib-label"><span>Joshua Schwab</span></div></div>
@@ -184,12 +184,12 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Peter B. Gilbert: 9 papers"><div class="contrib-count"><span>9</span></div><div class="contrib-bar" style="height:10.73px"></div><div class="contrib-label"><span>Peter B. Gilbert</span></div></div>
     <div class="contrib-item" title="Rena C. Patel: 9 papers"><div class="contrib-count"><span>9</span></div><div class="contrib-bar" style="height:10.73px"></div><div class="contrib-label"><span>Rena C. Patel</span></div></div>
     <div class="contrib-item" title="Sky Qiu: 9 papers"><div class="contrib-count"><span>9</span></div><div class="contrib-bar" style="height:10.73px"></div><div class="contrib-label"><span>Sky Qiu</span></div></div>
+    <div class="contrib-item" title="Brian D. Williamson: 8 papers"><div class="contrib-count"><span>8</span></div><div class="contrib-bar" style="height:9.54px"></div><div class="contrib-label"><span>Brian D. Williamson</span></div></div>
     <div class="contrib-item" title="Cheng Ju: 8 papers"><div class="contrib-count"><span>8</span></div><div class="contrib-bar" style="height:9.54px"></div><div class="contrib-label"><span>Cheng Ju</span></div></div>
     <div class="contrib-item" title="Joshua R. Nugent: 8 papers"><div class="contrib-count"><span>8</span></div><div class="contrib-bar" style="height:9.54px"></div><div class="contrib-label"><span>Joshua R. Nugent</span></div></div>
     <div class="contrib-item" title="P. Yazdanfard: 8 papers"><div class="contrib-count"><span>8</span></div><div class="contrib-bar" style="height:9.54px"></div><div class="contrib-label"><span>P. Yazdanfard</span></div></div>
     <div class="contrib-item" title="Alexander Luedtke: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Alexander Luedtke</span></div></div>
-    <div class="contrib-item" title="Brian D. Williamson: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Brian D. Williamson</span></div></div>
-    <div class="contrib-item" title="Eric Hurwitz: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Eric Hurwitz</span></div></div>
+    <div class="contrib-item" title="Eric G. Hurwitz: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Eric G. Hurwitz</span></div></div>
     <div class="contrib-item" title="Junming Shi: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Junming Shi</span></div></div>
     <div class="contrib-item" title="K. K. Sørensen: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>K. K. Sørensen</span></div></div>
     <div class="contrib-item" title="Karla Diaz-Ordaz: 7 papers"><div class="contrib-count"><span>7</span></div><div class="contrib-bar" style="height:8.35px"></div><div class="contrib-label"><span>Karla Diaz-Ordaz</span></div></div>
@@ -255,9 +255,10 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Wen-Xin Zhang: 5 papers"><div class="contrib-count"><span>5</span></div><div class="contrib-bar" style="height:5.96px"></div><div class="contrib-label"><span>Wen-Xin Zhang</span></div></div>
     <div class="contrib-item" title="Yohann Foucher: 5 papers"><div class="contrib-count"><span>5</span></div><div class="contrib-bar" style="height:5.96px"></div><div class="contrib-label"><span>Yohann Foucher</span></div></div>
     <div class="contrib-item" title="Yunwen Ji: 5 papers"><div class="contrib-count"><span>5</span></div><div class="contrib-bar" style="height:5.96px"></div><div class="contrib-label"><span>Yunwen Ji</span></div></div>
+    <div class="contrib-item" title="A. Almasi-Hashiani: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>A. Almasi-Hashiani</span></div></div>
+    <div class="contrib-item" title="A. Latouche: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>A. Latouche</span></div></div>
     <div class="contrib-item" title="A. Walkey: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>A. Walkey</span></div></div>
     <div class="contrib-item" title="Alan S. Go: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>Alan S. Go</span></div></div>
-    <div class="contrib-item" title="Amir Almasi-Hashiani: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>Amir Almasi-Hashiani</span></div></div>
     <div class="contrib-item" title="Anica C. Law: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>Anica C. Law</span></div></div>
     <div class="contrib-item" title="B. Zareini: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>B. Zareini</span></div></div>
     <div class="contrib-item" title="Carina Marquez: 4 papers"><div class="contrib-count"><span>4</span></div><div class="contrib-bar" style="height:4.77px"></div><div class="contrib-label"><span>Carina Marquez</span></div></div>
@@ -323,7 +324,6 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="A. Kamat: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Kamat</span></div></div>
     <div class="contrib-item" title="A. Khamseh: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Khamseh</span></div></div>
     <div class="contrib-item" title="A. Krych: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Krych</span></div></div>
-    <div class="contrib-item" title="A. Latouche: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Latouche</span></div></div>
     <div class="contrib-item" title="A. Lin: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Lin</span></div></div>
     <div class="contrib-item" title="A. Polewko-Klim: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Polewko-Klim</span></div></div>
     <div class="contrib-item" title="A. Rosellini: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Rosellini</span></div></div>
@@ -390,6 +390,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Frank Eriksson: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Frank Eriksson</span></div></div>
     <div class="contrib-item" title="Fu-Zhong Xue: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Fu-Zhong Xue</span></div></div>
     <div class="contrib-item" title="Georgia D. Tomaras: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Georgia D. Tomaras</span></div></div>
+    <div class="contrib-item" title="Guan-Bo Wang: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Guan-Bo Wang</span></div></div>
     <div class="contrib-item" title="Gustavo G Nascimento: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Gustavo G Nascimento</span></div></div>
     <div class="contrib-item" title="H. C. Christensen: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. C. Christensen</span></div></div>
     <div class="contrib-item" title="H. D&#x27;Couto: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. D&#x27;Couto</span></div></div>
@@ -475,6 +476,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Nadir Sella: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nadir Sella</span></div></div>
     <div class="contrib-item" title="Neal D. Shore: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Neal D. Shore</span></div></div>
     <div class="contrib-item" title="Nicholas P. Jewell: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nicholas P. Jewell</span></div></div>
+    <div class="contrib-item" title="Nur Hani Hani Zainal: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nur Hani Hani Zainal</span></div></div>
     <div class="contrib-item" title="Parth K. Modi: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Parth K. Modi</span></div></div>
     <div class="contrib-item" title="Patrick J. Heagerty: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Patrick J. Heagerty</span></div></div>
     <div class="contrib-item" title="Peter Ssebutinde: 3 papers"><div class="contrib-count"><span>3</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Peter Ssebutinde</span></div></div>
@@ -549,6 +551,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="A. Boyd: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Boyd</span></div></div>
     <div class="contrib-item" title="A. Chokkalingam: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Chokkalingam</span></div></div>
     <div class="contrib-item" title="A. Delong: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Delong</span></div></div>
+    <div class="contrib-item" title="A. El Sony: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. El Sony</span></div></div>
     <div class="contrib-item" title="A. Elduma: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Elduma</span></div></div>
     <div class="contrib-item" title="A. Ercumen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Ercumen</span></div></div>
     <div class="contrib-item" title="A. Govind: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Govind</span></div></div>
@@ -558,7 +561,6 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="A. Kheir: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Kheir</span></div></div>
     <div class="contrib-item" title="A. L. Wong: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. L. Wong</span></div></div>
     <div class="contrib-item" title="A. Langousis: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Langousis</span></div></div>
-    <div class="contrib-item" title="A. MacMahon: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. MacMahon</span></div></div>
     <div class="contrib-item" title="A. Mira: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Mira</span></div></div>
     <div class="contrib-item" title="A. Moltó: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Moltó</span></div></div>
     <div class="contrib-item" title="A. Møller: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Møller</span></div></div>
@@ -569,10 +571,10 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="A. Rivera: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Rivera</span></div></div>
     <div class="contrib-item" title="A. Yang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Yang</span></div></div>
     <div class="contrib-item" title="A. Zonderman: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Zonderman</span></div></div>
-    <div class="contrib-item" title="A. Çalık: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>A. Çalık</span></div></div>
     <div class="contrib-item" title="Abel Fekadu Dadi: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Abel Fekadu Dadi</span></div></div>
     <div class="contrib-item" title="Abigail R. Cartus: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Abigail R. Cartus</span></div></div>
     <div class="contrib-item" title="Adam M. Whalen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Adam M. Whalen</span></div></div>
+    <div class="contrib-item" title="Agus Warseno Dan Ratih K: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Agus Warseno Dan Ratih K</span></div></div>
     <div class="contrib-item" title="Ai-Bin Qu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ai-Bin Qu</span></div></div>
     <div class="contrib-item" title="Akio Shimizu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Akio Shimizu</span></div></div>
     <div class="contrib-item" title="Alaa O. Khadidos: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Alaa O. Khadidos</span></div></div>
@@ -594,6 +596,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Anna R. Kahkoska: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Anna R. Kahkoska</span></div></div>
     <div class="contrib-item" title="Anteneh Mengist Dessie: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Anteneh Mengist Dessie</span></div></div>
     <div class="contrib-item" title="Anum Zehra: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Anum Zehra</span></div></div>
+    <div class="contrib-item" title="Aoife MacMahon: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Aoife MacMahon</span></div></div>
     <div class="contrib-item" title="Arturo Juárez-Flores: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Arturo Juárez-Flores</span></div></div>
     <div class="contrib-item" title="Arusha Patil: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Arusha Patil</span></div></div>
     <div class="contrib-item" title="Avinav Biswas: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Avinav Biswas</span></div></div>
@@ -601,13 +604,13 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Ayoosh Pareek: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ayoosh Pareek</span></div></div>
     <div class="contrib-item" title="B. Beer: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>B. Beer</span></div></div>
     <div class="contrib-item" title="B. Beesiga: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>B. Beesiga</span></div></div>
+    <div class="contrib-item" title="B. Chrea: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>B. Chrea</span></div></div>
     <div class="contrib-item" title="B. Gallego: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>B. Gallego</span></div></div>
     <div class="contrib-item" title="B. Kaur: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>B. Kaur</span></div></div>
     <div class="contrib-item" title="Babafemi O. Taiwo: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Babafemi O. Taiwo</span></div></div>
     <div class="contrib-item" title="Bing-Xiao Li: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Bing-Xiao Li</span></div></div>
     <div class="contrib-item" title="Bo-Ya Li: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Bo-Ya Li</span></div></div>
     <div class="contrib-item" title="Bomi Park: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Bomi Park</span></div></div>
-    <div class="contrib-item" title="Bopha Chrea: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Bopha Chrea</span></div></div>
     <div class="contrib-item" title="Bruce A. Levy: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Bruce A. Levy</span></div></div>
     <div class="contrib-item" title="C. Achenbach: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>C. Achenbach</span></div></div>
     <div class="contrib-item" title="C. Chute: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>C. Chute</span></div></div>
@@ -639,6 +642,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Claudia Börnhorst: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Claudia Börnhorst</span></div></div>
     <div class="contrib-item" title="Cosmas Zyambo: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Cosmas Zyambo</span></div></div>
     <div class="contrib-item" title="Cristian C. Serrano-Mayorga: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Cristian C. Serrano-Mayorga</span></div></div>
+    <div class="contrib-item" title="Cui-Li Wang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Cui-Li Wang</span></div></div>
     <div class="contrib-item" title="D. Azrael: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>D. Azrael</span></div></div>
     <div class="contrib-item" title="D. Barouch: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>D. Barouch</span></div></div>
     <div class="contrib-item" title="D. Black: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>D. Black</span></div></div>
@@ -718,13 +722,13 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Gilberte Martine-Edith: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Gilberte Martine-Edith</span></div></div>
     <div class="contrib-item" title="Gilmer Valdes: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Gilmer Valdes</span></div></div>
     <div class="contrib-item" title="Gloria S. Kim: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Gloria S. Kim</span></div></div>
-    <div class="contrib-item" title="Guan-Bo Wang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Guan-Bo Wang</span></div></div>
     <div class="contrib-item" title="Guangye He: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Guangye He</span></div></div>
     <div class="contrib-item" title="H. Bonneau-Chloup: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Bonneau-Chloup</span></div></div>
     <div class="contrib-item" title="H. Byrne: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Byrne</span></div></div>
     <div class="contrib-item" title="H. Gelderblom: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Gelderblom</span></div></div>
     <div class="contrib-item" title="H. Hikichi: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Hikichi</span></div></div>
     <div class="contrib-item" title="H. Jutesten: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Jutesten</span></div></div>
+    <div class="contrib-item" title="H. Leslie: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Leslie</span></div></div>
     <div class="contrib-item" title="H. Yonis: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>H. Yonis</span></div></div>
     <div class="contrib-item" title="Hadeel El-Muzaini: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Hadeel El-Muzaini</span></div></div>
     <div class="contrib-item" title="Hamdan Mustafa Hamdan Ali: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Hamdan Mustafa Hamdan Ali</span></div></div>
@@ -733,6 +737,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Hao-Bing Huang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Hao-Bing Huang</span></div></div>
     <div class="contrib-item" title="Hao-Yu Zhang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Hao-Yu Zhang</span></div></div>
     <div class="contrib-item" title="Haodong Li: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Haodong Li</span></div></div>
+    <div class="contrib-item" title="He-Jing Chen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>He-Jing Chen</span></div></div>
     <div class="contrib-item" title="Heather L. Cook: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Heather L. Cook</span></div></div>
     <div class="contrib-item" title="Helen Sunday: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Helen Sunday</span></div></div>
     <div class="contrib-item" title="Hemalkumar B Mehta: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Hemalkumar B Mehta</span></div></div>
@@ -762,6 +767,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="J. Erlen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Erlen</span></div></div>
     <div class="contrib-item" title="J. Frey: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Frey</span></div></div>
     <div class="contrib-item" title="J. Hogan: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Hogan</span></div></div>
+    <div class="contrib-item" title="J. Koopmeiners: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Koopmeiners</span></div></div>
     <div class="contrib-item" title="J. Krivinko: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Krivinko</span></div></div>
     <div class="contrib-item" title="J. Qi: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Qi</span></div></div>
     <div class="contrib-item" title="J. Sefton-Green: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>J. Sefton-Green</span></div></div>
@@ -787,6 +793,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Jennifer Park: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jennifer Park</span></div></div>
     <div class="contrib-item" title="Jenny Häggström: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jenny Häggström</span></div></div>
     <div class="contrib-item" title="Ji-su Park: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ji-su Park</span></div></div>
+    <div class="contrib-item" title="Jia-Qi Yu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jia-Qi Yu</span></div></div>
     <div class="contrib-item" title="Jia-Yi Ji: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jia-Yi Ji</span></div></div>
     <div class="contrib-item" title="Jia-Yuan Wu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jia-Yuan Wu</span></div></div>
     <div class="contrib-item" title="Jian-Hao Xu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jian-Hao Xu</span></div></div>
@@ -805,7 +812,6 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Jonathan Valabhji: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jonathan Valabhji</span></div></div>
     <div class="contrib-item" title="Jordi Diaz: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Jordi Diaz</span></div></div>
     <div class="contrib-item" title="Josep Gómez: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Josep Gómez</span></div></div>
-    <div class="contrib-item" title="Joseph S. Koopmeiners: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Joseph S. Koopmeiners</span></div></div>
     <div class="contrib-item" title="Judith E. Bosmans: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Judith E. Bosmans</span></div></div>
     <div class="contrib-item" title="Julia H. Arnsten: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Julia H. Arnsten</span></div></div>
     <div class="contrib-item" title="Julia K. Kofler: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Julia K. Kofler</span></div></div>
@@ -872,7 +878,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Lu Wang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Lu Wang</span></div></div>
     <div class="contrib-item" title="Lue-Yen Tucker: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Lue-Yen Tucker</span></div></div>
     <div class="contrib-item" title="Lukas Andereggen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Lukas Andereggen</span></div></div>
-    <div class="contrib-item" title="M. A. Adam: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. A. Adam</span></div></div>
+    <div class="contrib-item" title="M. A. M. Adam: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. A. M. Adam</span></div></div>
     <div class="contrib-item" title="M. Beydoun: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Beydoun</span></div></div>
     <div class="contrib-item" title="M. Bokoch: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Bokoch</span></div></div>
     <div class="contrib-item" title="M. Brooks: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Brooks</span></div></div>
@@ -891,7 +897,6 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="M. Moukheiber: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Moukheiber</span></div></div>
     <div class="contrib-item" title="M. Popović: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Popović</span></div></div>
     <div class="contrib-item" title="M. Puligandla: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Puligandla</span></div></div>
-    <div class="contrib-item" title="M. Reilly: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Reilly</span></div></div>
     <div class="contrib-item" title="M. Rutegård: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Rutegård</span></div></div>
     <div class="contrib-item" title="M. Sobieszczyk: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Sobieszczyk</span></div></div>
     <div class="contrib-item" title="M. Srinivasan: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>M. Srinivasan</span></div></div>
@@ -916,6 +921,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Matthew Harris: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Matthew Harris</span></div></div>
     <div class="contrib-item" title="Matthew J. Miller: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Matthew J. Miller</span></div></div>
     <div class="contrib-item" title="Max M. Aung: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Max M. Aung</span></div></div>
+    <div class="contrib-item" title="Megan Reilly: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Megan Reilly</span></div></div>
     <div class="contrib-item" title="Melanie C. Bacon: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Melanie C. Bacon</span></div></div>
     <div class="contrib-item" title="Melissa A. Haendel: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Melissa A. Haendel</span></div></div>
     <div class="contrib-item" title="Meng-Lan Pang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Meng-Lan Pang</span></div></div>
@@ -923,6 +929,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Michael G. Hudgens: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Michael G. Hudgens</span></div></div>
     <div class="contrib-item" title="Milena M. Maule: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Milena M. Maule</span></div></div>
     <div class="contrib-item" title="Milind Deo: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Milind Deo</span></div></div>
+    <div class="contrib-item" title="Min Li: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Min Li</span></div></div>
     <div class="contrib-item" title="Mingxun Wang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Mingxun Wang</span></div></div>
     <div class="contrib-item" title="Mohammed Saied Aly: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Mohammed Saied Aly</span></div></div>
     <div class="contrib-item" title="Momenul Haque Mondol: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Momenul Haque Mondol</span></div></div>
@@ -947,7 +954,6 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Nicole Sutter: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nicole Sutter</span></div></div>
     <div class="contrib-item" title="Noelia Pimentel: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Noelia Pimentel</span></div></div>
     <div class="contrib-item" title="Nuno Sepúlveda: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nuno Sepúlveda</span></div></div>
-    <div class="contrib-item" title="Nur Hani Hani Zainal: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Nur Hani Hani Zainal</span></div></div>
     <div class="contrib-item" title="O. Hyrien: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>O. Hyrien</span></div></div>
     <div class="contrib-item" title="O. Yasui: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>O. Yasui</span></div></div>
     <div class="contrib-item" title="Olivier Bouaziz: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Olivier Bouaziz</span></div></div>
@@ -1021,6 +1027,7 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Saad M. Darwish: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Saad M. Darwish</span></div></div>
     <div class="contrib-item" title="Saad M. Ibrahim: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Saad M. Ibrahim</span></div></div>
     <div class="contrib-item" title="Saeed Akhtar: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Saeed Akhtar</span></div></div>
+    <div class="contrib-item" title="Salvador V. Balkus: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Salvador V. Balkus</span></div></div>
     <div class="contrib-item" title="Sandesh Risal: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Sandesh Risal</span></div></div>
     <div class="contrib-item" title="Sara Hallström: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Sara Hallström</span></div></div>
     <div class="contrib-item" title="Sarah E. Forrest: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Sarah E. Forrest</span></div></div>
@@ -1103,18 +1110,20 @@ Bars show contributors with at least 2 papers, sorted left to right by paper cou
     <div class="contrib-item" title="Xiao-Man Zhang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Xiao-Man Zhang</span></div></div>
     <div class="contrib-item" title="Xiao-Ru Sun: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Xiao-Ru Sun</span></div></div>
     <div class="contrib-item" title="Xinlei Chen: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Xinlei Chen</span></div></div>
+    <div class="contrib-item" title="Xue Wang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Xue Wang</span></div></div>
     <div class="contrib-item" title="Y. Crider: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Y. Crider</span></div></div>
     <div class="contrib-item" title="Y. Interian: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Y. Interian</span></div></div>
     <div class="contrib-item" title="Y. Ji: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Y. Ji</span></div></div>
     <div class="contrib-item" title="Y. Lotan: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Y. Lotan</span></div></div>
     <div class="contrib-item" title="Y. Natkunam: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Y. Natkunam</span></div></div>
     <div class="contrib-item" title="Ya-Fei Hu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ya-Fei Hu</span></div></div>
+    <div class="contrib-item" title="Ya-Ning Feng: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ya-Ning Feng</span></div></div>
     <div class="contrib-item" title="Ya-Xin Lu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ya-Xin Lu</span></div></div>
     <div class="contrib-item" title="Yana Yarmolich: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yana Yarmolich</span></div></div>
-    <div class="contrib-item" title="Yaning Feng: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yaning Feng</span></div></div>
     <div class="contrib-item" title="Yi-Dan Ma: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yi-Dan Ma</span></div></div>
     <div class="contrib-item" title="Yi-Hong Deng: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yi-Hong Deng</span></div></div>
     <div class="contrib-item" title="Yi-Hung Liu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yi-Hung Liu</span></div></div>
+    <div class="contrib-item" title="Yi-Xiong Hao: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yi-Xiong Hao</span></div></div>
     <div class="contrib-item" title="Yifan Hu: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Yifan Hu</span></div></div>
     <div class="contrib-item" title="Ying Ding: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ying Ding</span></div></div>
     <div class="contrib-item" title="Ying Huang: 2 papers"><div class="contrib-count"><span>2</span></div><div class="contrib-bar" style="height:4.00px"></div><div class="contrib-label"><span>Ying Huang</span></div></div>
@@ -1179,7 +1188,73 @@ The growing environmental burden of ordinary portland cement has accelerated the
 </details>
 
 <details class="paper-year">
-  <summary><strong>2026 (272 papers)</strong></summary>
+  <summary><strong>2026 (282 papers)</strong></summary>
+
+<details class="paper-item">
+  <summary><strong>2026-12-22 — Quickly approximating a learning algorithm while preserving its statistical rate</strong></summary>
+
+<p>
+<strong>Authors</strong>: Salvador V. Balkus, N. Hejazi<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-22<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/e2bd2be4399e44eb48988e47c724cc69c9dda639">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: highly adaptive lasso
+</p>
+<p><strong>Abstract</strong>:<br>
+In many statistical problems, especially in semi-parametric estimation for missing data and causal inference, estimators of nuisance parameters are required to converge in loss-based dissimilarity to the true underlying function at a&quot;fast&quot;rate. Non-parametric estimators possessing favorable convergence rates may be constructed using a tensor product model or some other form with an extremely large number of parameters. As such, they are often too computationally intensive to fit on modern datasets, even those with a moderate number of variables or observations. In this work, we describe a random approximation strategy that can reduce the time complexity of fitting such learning algorithms while preserving their desirable fast convergence rate guarantees. This strategy works by optimizing over a random subset of parameters asymptotically equivalent to the full set. We analyze finite-sample error bounds and identify asymptotically negligible parameter updates for a random sequence of risk minimizers over a growing subset of the parameters of a full model. As a case study of our approach, we develop RandomHAL, a fast approximation to the computationally demanding Highly Adaptive Lasso (HAL) estimator. We demonstrate its efficacy for statistical learning and causal inference problems through simulation experiments. The approximation methods we describe are relevant for adapting statistical learning procedures based on tensor products, such as tensor product splines, wavelets, and series regression, to datasets of the size commonly encountered in contemporary studies in the biomedical and health sciences.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-19 — A super learner approach reveals shared and distinct serum metabolic signatures for the diagnosis of gastric and colorectal cancer</strong></summary>
+
+<p>
+<strong>Authors</strong>: Ming-Yi Yuan, Ren-Hao Hu, Yi-Xiong Hao, Wen-Qi Hong, Xiao-Hua Jiang, Shun Zhang<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-19<br>
+<strong>Venue</strong>: Medical Oncology<br>
+<strong>DOI</strong>: 10.1007/s12032-026-03607-w<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/9113ce322d31606438f0229657bcefa626f71d40">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: super learner
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract unavailable from Semantic Scholar.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-15 — From Asymptotics to Small Samples in External Control Studies: The Role of Regularization</strong></summary>
+
+<p>
+<strong>Authors</strong>: G. Bermann, Sophie Sun, R. Izem<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-15<br>
+<strong>Venue</strong>: Statistics in Biopharmaceutical Research<br>
+<strong>DOI</strong>: 10.1080/19466315.2026.2779825<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/eea043a7a0edfa4925fc01c61f0ec4857cce9d0a">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: targeted maximum likelihood estimation, tmle
+</p>
+<p><strong>Abstract</strong>:<br>
+External controls can address important evidence gaps for single-arm trials in small populations, including rare diseases and pediatric settings, where randomization is infeasible. In practice, these analyses require combining data from different sources and adjusting for confounding, which is challenging when sample sizes are limited and the number of candidate covariates is large. To help with variable selection, we investigated machine learning methods and regularizing learners and we compared the performance of these methods using simulations. Specifically, we compared debiased machine learning (DML), targeted maximum likelihood estimation (TMLE), augmented inverse probability weighting (AIPW), G-computation, PS weighting (PSW), and an oracle benchmark. The simulation scenarios varied the treatment effect, the sample size, and the covariate overlap between data sources. Across simulation scenarios, AIPW and G-computation generally achieved the lowest RMSE whereas TMLE tended to provide coverage closer to the nominal level. Performance of all methods deteriorated as overlap decreased, underscoring the need to prioritize clinically important confounders, diagnose support, and distinguish point-estimation accuracy from interval calibration.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-15 — Estimating Effects of Time-Varying Special Education Regimes Using Targeted Maximum Likelihood</strong></summary>
+
+<p>
+<strong>Authors</strong>: B. Keller, Lindsey Liu, Ying-Qi Huan<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-15<br>
+<strong>Venue</strong>: Zeitschrift für Psychologie<br>
+<strong>DOI</strong>: 10.1027/2151-2604/a000645<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/2f4be84273ebb6ca3bca86fe6a6f69ac56d32e2f">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: targeted maximum likelihood estimation, tmle
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract: Longitudinal treatments are common in social science research but are often reduced to ever-versus-never exposure indicators that obscure their time-varying nature. This study shows how causal questions can be clarified by defining treatments through explicit intervention regimes rather than collapsed summaries. We introduce this framework by linking the longitudinal setting to single-time-point causal inference and extending it to time-varying exposures, sequential identification assumptions, and estimation using targeted maximum likelihood estimation (TMLE). We also address practical challenges, including missing data and positivity violations. Using data from the Early Childhood Longitudinal Study, Kindergarten Class of 1998–1999 (ECLS-K), we examine the effect of special education participation on 5th-grade mathematics achievement. Comparing static and dynamic regimes, we find meaningful differences: always-treated versus never-treated contrasts yield the largest negative estimates, while rule-based dynamic regimes produce substantially smaller effects. These results highlight the importance of well-defined interventions for interpreting longitudinal treatment effects.
+</p>
+</details>
 
 <details class="paper-item">
   <summary><strong>2026-12-14 — Nonparametric estimation of the bivariate survival function under right censoring</strong></summary>
@@ -1280,6 +1355,23 @@ Whether changes in the white blood cell count-to-high-density lipoprotein choles
 </details>
 
 <details class="paper-item">
+  <summary><strong>2026-12-01 — Sustained digital exclusion and risk of incident frailty among middle-aged and older adults: A multicohort longitudinal study.</strong></summary>
+
+<p>
+<strong>Authors</strong>: Xue Wang, H. Si, Jia-Qi Yu, Wendie Zhou, Min Li, He-Jing Chen, Cui-Li Wang<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-01<br>
+<strong>Venue</strong>: International Journal of Nursing Studies<br>
+<strong>DOI</strong>: 10.1016/j.ijnurstu.2026.105782<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/6ba9c5eb12438045e6e47be65f90eca3b04b0772">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: targeted maximum likelihood estimation
+</p>
+<p><strong>Abstract</strong>:<br>
+BACKGROUND Digital exclusion is increasingly recognised as part of the social environment of ageing, but its relevance to frailty under sustained exposure patterns remains unclear. OBJECTIVE We aimed to estimate counterfactual risks of incident frailty under sustained avoidance of digital exclusion versus sustained digital exclusion in multinational ageing cohorts. METHODS We used harmonised longitudinal data from the China Health and Retirement Longitudinal Study, the Health and Retirement Study, and the Survey of Health, Ageing and Retirement in Europe. Adults aged 50 years and older who were non-frail at baseline were eligible. Digital exclusion was assessed at each wave using cohort-specific measures of internet non-use, and incident frailty was defined using a 30-item frailty index. We emulated a target trial comparing sustained avoidance of digital exclusion with sustained digital exclusion. Longitudinal targeted maximum likelihood estimation was used to estimate counterfactual cumulative risks, risk differences, and risk ratios, accounting for time-varying covariates and censoring. Cohort-specific estimates were pooled using random-effects meta-analysis. Heterogeneity in estimated benefit was examined using causal forest analysis, and deficit-level temporal patterns were explored using item-specific and cross-lagged network analyses. RESULTS The analytical sample included 63,646 participants: 10,041 from the Chinese cohort, 10,922 from the United States cohort, and 42,683 from the European cohort. Estimated cumulative risks under sustained avoidance of digital exclusion versus sustained digital exclusion were 13.83% (95% confidence interval 10.70-16.96) versus 30.38% (29.39-31.36) in the Chinese cohort, 48.75% (46.35-51.14) versus 57.84% (55.72-59.96) in the United States cohort, and 20.26% (18.79-21.73) versus 27.02% (25.58-28.47) in the European cohort. Corresponding risk ratios were 0.46 (95% confidence interval 0.36-0.57), 0.84 (0.79-0.89), and 0.75 (0.69-0.82), respectively. Results were broadly consistent across sensitivity analyses. Causal forest analysis suggested larger predicted absolute risk reductions among older adults and those with baseline pre-frailty. Deficit-level analyses showed that digital exclusion was associated with incident cognitive, functional, mood, and mobility deficits; cross-lagged networks showed the most consistent temporal link from cognitive deficit to subsequent digital exclusion. CONCLUSION Across three international ageing cohorts, sustained avoidance of digital exclusion was associated with lower estimated risk of incident frailty than sustained digital exclusion. These findings do not establish that promoting internet use prevents frailty but justify future real-world evaluations of clearly defined digital-support interventions.
+</p>
+</details>
+
+<details class="paper-item">
   <summary><strong>2026-12-01 — Right‐To‐Left Shunt Does Not Increase White Matter Hyperintensity Load in Young and Middle‐Aged Patients With Tension‐Type Headache</strong></summary>
 
 <p>
@@ -1293,6 +1385,23 @@ Whether changes in the white blood cell count-to-high-density lipoprotein choles
 </p>
 <p><strong>Abstract</strong>:<br>
 ABSTRACT Background Concurrent cerebral white matter hyperintensities (WMHs) and right‐to‐left shunt (RLS) are common in young and middle‐aged patients with tension‐type headache (TTH). Whether RLS independently affects WMH burden in these TTH patients still remains unclear. We therefore investigated the correlations of WMH load with RLS status, subtype, and severity to guide individualized management of TTH patients. Methods This retrospective single‐center study enrolled 464 young and middle‐aged (18–60 years) outpatients with ICHD‐3‐defined definite TTH between 2021 and 2025. All patients received contrast‐enhanced transcranial Doppler (cTCD), 3.0T brain MRI, and MRA. WMH burden was semi‐quantified by the modified Scheltens scale. Doubly robust targeted maximum likelihood estimation (TMLE) was used to assess the independent RLS‐WMH association after full confounder adjustment. Results After adjustment for demographic, vascular, and metabolic factors, TMLE showed no significant difference in WMH load between RLS‐positive and negative TTH patients (p = 0.879). No dose‐response effect was found for RLS severity, and neither permanent nor latent RLS correlated with higher WMH load. Age was the only independent risk factor for WMH burden. WMHs mainly located in anterior‐circulation frontoparietal subcortical white matter. Conclusions RLS status, subtype, and severity are not independent contributors to WMH burden in young and middle‐aged TTH patients.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-01 — Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.</strong></summary>
+
+<p>
+<strong>Authors</strong>: Nur Hani Hani Zainal, S. Noble, Joshua E. Curtiss<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-01<br>
+<strong>Venue</strong>: Journal of Affective Disorders<br>
+<strong>DOI</strong>: 10.1016/j.jad.2026.122894<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/c55c1057c334fe1bd11fb319d5e9426ce5b4a779">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: super learner
+</p>
+<p><strong>Abstract</strong>:<br>
+BACKGROUND Resting frontal alpha asymmetry has been posited as a depression risk marker for three decades, but large longitudinal evaluations among community-dwelling adults are scarce, and previous null findings rarely distinguished insufficient power from a true absence of an effect. METHOD Community-dwelling adults (N = 319) completed an electroencephalography (EEG) protocol at baseline. They completed the Center for Epidemiologic Studies-Depression scale (CESD) at baseline and after approximately 12 years (n = 178). Following preregistration, false discovery rate-corrected cluster-robust regressions, equivalence tests, Bayes factors, and sensitivity analyses evaluated logF4 - logF3 alpha-1 asymmetry and alpha peak frequency. Super Learner ensemble machine learning served as a benchmark. RESULTS Neither EEG index was linked with CES-D scores concurrently or prospectively (standardized coefficients -0.083 to 0.094, all ps ≥ 0.203). Bayes factor prioritized the covariate-only model in three of the four analyses (BF₀₁ = 3.11-3.97). Equivalence tests using the preregistered smallest effect size of interest (r = 0.10) were not significant; thus, the outcomes were categorized as inconclusive. Associations were not larger for the reverse-coded 4-item CES-D positive affect domain. The ensemble accounted for 18.9% of the 12-year variance with baseline CES-D and 0.4% without it; EEG contributed minimally beyond existing severity. LIMITATIONS Study limitations included a single EEG session, prospective dropout, absence of diagnostic-onset measurement, and a midlife-to-older-adult U.S.-based sample. CONCLUSIONS Resting frontal alpha asymmetry and alpha peak frequency did not independently predict 12-year depression severity beyond baseline depressive symptoms, and thus are not yet a scalable instrument for depression risk stratification.
 </p>
 </details>
 
@@ -1331,6 +1440,23 @@ While individual occupational exposures are linked to accelerated lung function 
 </details>
 
 <details class="paper-item">
+  <summary><strong>2026-12-01 — Navigating Transgender Women to HIV Prevention: The Manas Por Manas Randomized Trial in Brazil</strong></summary>
+
+<p>
+<strong>Authors</strong>: S. Lippman, José Luis Gomez, A. Mocello, G. Saggese, H. Leslie, K. Bassichetto, T. Neilands, M. A. de Sousa Mascena Veras, J. Sevelius<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-01<br>
+<strong>Venue</strong>: Journal of the International AIDS Society<br>
+<strong>DOI</strong>: 10.1002/jia2.70232<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/360c8a8e7916543cd7070d8c994530707fe413fe">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: targeted maximum likelihood estimation
+</p>
+<p><strong>Abstract</strong>:<br>
+ABSTRACT Introduction Globally, transgender (“trans”) women experience high HIV incidence due to social and economic marginalization and intersectional stigma, the confluence of social systems of oppression that reinforce social inequalities and stigmas. HIV testing and pre‐exposure prophylaxis (PrEP) uptake among trans women are often significantly lower than other groups. We developed Manas por Manas, a gender‐affirming group empowerment and peer navigation intervention to address intersectional stigma and improve HIV prevention engagement among trans women in Brazil. Methods We assessed intervention efficacy among 392 participants not living with HIV who were randomly assigned to either intervention (198) or the wait‐list control (194) in São Paulo, Brazil, between November 2020 and June 2022. Primary outcomes include HIV testing (clinic‐based and self‐testing) and PrEP initiation; both measured over 12 months at 3‐month intervals through July 2023. We utilized generalized estimating equations to assess intervention impact using intention‐to‐treat (ITT) analysis and estimate per‐protocol (PP) effects. We explored impacts by sub‐groups among those reporting sex work, unstable housing and social support. We conducted sensitivity analyses using targeted maximum likelihood estimation. Results ITT analyses revealed no increases in HIV testing among intervention participants compared to wait‐list control (adjusted odds ratio [AOR] 0.91; 95%CI: 0.69−1.19). PrEP initiation was higher among intervention participants, though not statistically significant (AOR 1.61; 95%CI: 0.92−2.81, p = 0.096). PP results indicated that HIV testing was significantly higher among those who participated compared to those who did not (AOR 1.44; 95%CI: 1.04−1.98); PP results for PrEP initiation showed no impact. Sub‐group analyses demonstrated that participants reporting sex work had higher odds of PrEP initiation in the intervention arm as compared to control (AOR 2.26; 95%CI: 0.95−5.37). Sensitivity analyses supported the main findings for both outcomes. Conclusions Intervention effects were modest; however, findings indicate that gender‐affirming peer navigation can support HIV prevention among the most structurally vulnerable trans women. Intervention delivery was disrupted by the COVID‐19 pandemic, likely attenuating impacts by limiting in‐person engagement and access to HIV self‐testing kits. Tailoring interventions to address structural vulnerabilities may optimize benefits for this population. Trial Registration NCT03081559; Clinicaltrials.gov
+</p>
+</details>
+
+<details class="paper-item">
   <summary><strong>2026-12-01 — Multi-Scale Reservoir-Based SSI Prediction Using a Hydrological Conceptual Model and Enhanced Super Learning with BiLSTM-Transformer Technique</strong></summary>
 
 <p>
@@ -1341,6 +1467,23 @@ While individual occupational exposures are linked to accelerated lung function 
 <strong>DOI</strong>: 10.1007/s11269-026-04958-9<br>
 <strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/24e813b85800fab8ee76c9c28e5ec1a2dd54de9f">Semantic Scholar</a><br>
 <strong>Matched Keywords</strong>: super learning
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract unavailable from Semantic Scholar.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-01 — MSR69 GALLBLADDER EVENTS FOLLOWING INITIATION OF GLP-1 RECEPTOR AGONISTS VERSUS LIFESTYLE INTERVENTION FOR OBESITY: A CLAIMS-BASED COMPARATIVE ANALYSIS USING TARGETED MAXIMUM LIKELIHOOD ESTIMATION</strong></summary>
+
+<p>
+<strong>Authors</strong>: Ryan Ross, M. Jerry, K. Evans, R. Fowler, L. Palmer<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-01<br>
+<strong>Venue</strong>: Value in Health<br>
+<strong>DOI</strong>: 10.1016/j.jval.2026.09.2287<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/c0e5727a7fe7d9420e791f51b5390a5cc9a2c474">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: targeted maximum likelihood estimation
 </p>
 <p><strong>Abstract</strong>:<br>
 Abstract unavailable from Semantic Scholar.
@@ -1378,6 +1521,23 @@ Colorectal cancer (CRC) is a leading cause of cancer-related mortality globally 
 </p>
 <p><strong>Abstract</strong>:<br>
 Accurate prediction of neonatal birth weight from routinely collected antenatal data remains difficult. Prior machine learning (ML) studies on this task commonly rely on mean imputation, outlier-sensitive scaling, unconstrained or uniform ensemble weighting, and grid or random hyperparameter search. This paper proposes the Enhanced Multi-Stage Adaptive Weighted Stacking Ensemble (EMAWSE), whose central component is a two-level combiner: out-of-fold predictions of six heterogeneous base learners, generated from the training partition only, are combined both by a convex, non-negative least squares (NNLS) blend and by a non-linear Gradient Boosting meta-learner, and the two outputs are mixed with a coefficient selected on a separate validation partition. Because the final prediction equals the NNLS blend plus a damped non-linear correction, the combiner keeps an explicit, non-negative decomposition into base-learner shares while capturing structure that a linear blend cannot; Breiman’s non-negative stacking and the convex Super Learner are its limiting case, not its novelty. The combiner is embedded in a leakage-controlled pipeline comprising KNN imputation, RobustScaler normalisation, mutual-information feature selection with second-order interaction terms, and Bayesian hyperparameter optimisation (Optuna TPE). The learned NNLS weights are reported explicitly (Gradient Boosting 0.342, Extra Trees 0.278, Random Forest 0.219, MLP 0.112, Bayesian Ridge 0.038, LASSO 0.011) and are interpreted as relative contribution shares within the blend rather than as probabilities. On the public Kaggle Birth Weight dataset (\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$n=101{,}400$$\end{document}), EMAWSE obtains \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$R^2=0.5284$$\end{document}, MSE \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$=0.8471$$\end{document}, MAE \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$=0.7089$$\end{document}, and RMSE \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$=0.9204$$\end{document} on the held-out test set, compared with \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$R^2=$$\end{document} 0.5158 for the strongest baseline tuned under the same Optuna budget (paired bootstrap 95% CI of the difference 0.0082 to 0.0170) and \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$R^2=0.5026$$\end{document} for the best previously reported result on this dataset. Nested 5-fold cross-validation, with all preprocessing and tuning refitted inside each fold, gives \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$R^2=$$\end{document} 0.5220 (SD 0.0060). The absolute gain is modest (about 11 g in RMSE relative to the published benchmark), all findings come from a single public dataset, and the model has not been externally validated; EMAWSE is therefore a benchmark contribution and not a clinical decision-support tool. Model-agnostic SHAP and permutation importance computed on EMAWSE itself and SHAP, LIME, permutation, and Gini importance computed on its tree-based base learners give closely agreeing feature rankings, and a supplementary clustering analysis finds no well-separated subgroups, which is consistent with treating birth weight as a continuous outcome. For a complementary five-class task, a tuned LightGBM model attains 94.5% accuracy and a macro-F1 of 0.753 on the held-out test set.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-12-01 — Adaptive Leakage-Aware Super Learning Framework for Explainable and Cost-Sensitive Banking Fraud Detection</strong></summary>
+
+<p>
+<strong>Authors</strong>: S. Abu Ghazalah, Esraa Hassan, Mahmoud Y. Shams, T. Abd-El-Hafeez, M. Alouane, M. Elsabagh<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-12-01<br>
+<strong>Venue</strong>: Journal of Engineering Research<br>
+<strong>DOI</strong>: 10.1016/j.jer.2026.12.035<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/ca0884a4660887ac1796b842d4b0f25beb81308b">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: super learning
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract unavailable from Semantic Scholar.
 </p>
 </details>
 
@@ -1774,6 +1934,23 @@ INTRODUCTION Early defibrillation is critical for survival after out-of-hospital
 </p>
 <p><strong>Abstract</strong>:<br>
 Background : Postoperative colorectal cancer follow - up remains largely stage - based despite substantial heterogeneity in tumour biology, patient fitness and recovery. We evaluated whether modern machine - learning survival methods could transform routinely collected reg istry data into clinically interpretable predictions of major postoperative outcomes. Methods : We analysed the Cabrini Monash Colorectal Neoplasia Database using an integrated “Beyond Cox” framework. Weighted Cox models provided an interpretable benchmark, while Survival Super Learner ensembles and mlr3 survival learners — including random survival forest and XG Boost Cox— were trained and tested for overall survival (OS), cancer - specific survival (CSS) and progression - free survival (PFS). Locked - test performance was assessed using 5 - year discrimination, Brier score, calibration, decision-curve analysis and model - interpretability summaries.
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2026-11-01 — Application of model-agnostic variable importance with pathway-level aggregation to assess the cross-cohort transportability of omics-derived prognostic signals in cervical cancer</strong></summary>
+
+<p>
+<strong>Authors</strong>: S. Cyrille, B. Williamson, L. Lecompte, I. Biéche, N. Servant, X. Paolettí, A. Latouche<br>
+<strong>Year</strong>: 2026<br>
+<strong>Publication Date</strong>: 2026-11-01<br>
+<strong>Venue</strong>: Briefings in Bioinformatics<br>
+<strong>DOI</strong>: 10.1093/bib/bbag689<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/37b9dd4a9c747cca873835a8246aa836b5b6b7fd">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: super learner
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract Reliable prognostic biomarkers remain scarce in cervical cancer, and the transportability of molecular prognostic signals across independent cohorts is rarely assessed formally. We applied an integrated analytical framework combining pathway-level aggregation, intrinsic model-agnostic variable importance measures (VIMs), and cross-cohort comparisons to evaluate omics-based prognostic signals in Bio-RAIDs (NCT02428842) and The Cancer Genome Atlas (TCGA)-cervical squamous cell carcinoma and endocervical adenocarcinoma (CESC). Somatic mutations, copy-number alterations, and gene-expression data were aggregated into DNA- and RNA-based pathways. Their incremental prognostic contribution to progression-free survival beyond clinicobiological factors including age, International Federation of Gynecology and Obstetrics (FIGO) stage, and human papillomavirus (HPV status, was quantified using VIMs based on the 24-month time-dependent area under the ROC curve (AUC). Nuisance functions were estimated through global survival stacking using a Super Learner ensemble. Cross-cohort consistency was assessed by jointly comparing pathway-specific VIM estimates, overall pathway rankings, and overlap among the 10 highest-ranked pathways. The analysis included 234 Bio-RAIDs and 228 TCGA-CESC patients. Clinicobiological models showed modest discrimination in both cohorts, with 24-month AUCs of 0.54 and 0.56, respectively. Pathway-level VIM estimates indicated limited incremental prognostic value (range, 0–0.197). Signals were generally stronger in Bio-RAIDs, where signaling and immune-related pathways were frequently prioritized, but were attenuated or absent in TCGA-CESC. Ranking concordance was weak for both DNA- and RNA-based pathways. Molecular pathways provided limited and cohort-dependent incremental prognostic information beyond clinicobiological factors. The most consistent finding across cohorts was the weak overall molecular contribution, whereas no individual pathway demonstrated convincing transportable prognostic importance. This application illustrates how model-agnostic VIMs can be used to formally evaluate the cross-cohort consistency of prognostic signals in high-dimensional, right-censored data.
 </p>
 </details>
 
@@ -2467,10 +2644,10 @@ Longitudinal clinical data are increasingly available, offering opportunities to
 </details>
 
 <details class="paper-item">
-  <summary><strong>2026-09-04 — Estimating the effect of very low nicotine content cigarettes on abstinence by menthol status using novel statistical methods: A reanalysis of a randomized trial in an experimental marketplace with alternative nicotine systems.</strong></summary>
+  <summary><strong>2026-09-04 — Estimating the effect of very low nicotine content cigarettes on abstinence by menthol status using novel statistical methods: A reanalysis of a randomized trial in an experimental marketplace with alternative nicotine systems</strong></summary>
 
 <p>
-<strong>Authors</strong>: Jack M. Wolf, Rachel L. Denlinger-Apte, Eric C. Donny, Dorothy K. Hatsukami, David M. Vock, Joseph S. Koopmeiners<br>
+<strong>Authors</strong>: Jack M. Wolf, R. Denlinger-Apte, Eric C. Donny, D. Hatsukami, D. Vock, J. Koopmeiners<br>
 <strong>Year</strong>: 2026<br>
 <strong>Publication Date</strong>: 2026-09-04<br>
 <strong>Venue</strong>: Nicotine &amp; Tobacco Research<br>
@@ -2479,7 +2656,7 @@ Longitudinal clinical data are increasingly available, offering opportunities to
 <strong>Matched Keywords</strong>: super learner
 </p>
 <p><strong>Abstract</strong>:<br>
-INTRODUCTION Very low nicotine content (VLNC) cigarettes have been proposed to reduce cigarette consumption. However, previous studies were not adequately powered to analyze the effects of VLNC cigarettes on abstinence, especially within subpopulations (e.g., people who smoke (PWS) menthol cigarettes). Here, we developed and applied two statistical approaches to address these power limitations in analyses stratified by menthol status. METHODS Using data from a recent randomized trial of VLNC cigarettes available within an experimental marketplace with alternative nicotine delivery systems (ANDS), we estimated the treatment effect on abstinence stratified by menthol status. Two novel methods leveraged secondary endpoints (total nicotine equivalents, NNAL) to improve efficiency: the multiple endpoint multisource exchangeability model (ME-MEM) and the super learner structural equation model (SL-SEM). RESULTS Among 206 PWS menthol cigarettes, VLNC cigarettes were estimated to increase the probability of abstinence by 11.3 percentage points (95% credible interval: 4.7-19.6) using the ME-MEM and 18.4 percentage points using the SL-SEM (95% confidence interval: 7.7-27.0), increasing precision by 46% and 12%, respectively. For 232 PWS non-menthol cigarettes, the ME-MEM estimated an increase of 10.2 percentage points (95% credible interval: 2.3-17.3) and the SL-SEM estimated an increase of 8.1 percentage points (95% confidence interval: -1.0-13.2), increasing precision by 35% and 99%, respectively. CONCLUSIONS In the presence of ANDS, randomization to VLNC cigarettes increases the probability of abstinence for PWS menthol cigarettes and may increase the probability of abstinence for PWS non-menthol cigarettes. Methods that leverage secondary endpoints may improve precision when conventional methods are underpowered.
+Introduction: Very low nicotine content (VLNC) cigarettes have been proposed to reduce cigarette consumption. However, previous studies were not adequately powered to analyze the effects of VLNC cigarettes on abstinence, especially within subpopulations (e.g., people who smoke (PWS) menthol cigarettes). Here, we developed and applied two statistical approaches to address these power limitations in analyses stratified by menthol status. Methods: Using data from a recent randomized trial of VLNC cigarettes available within an experimental marketplace with alternative nicotine delivery systems (ANDS), we estimated the treatment effect on abstinence stratified by menthol status. Two novel methods leveraged secondary endpoints (total nicotine equivalents, NNAL) to improve efficiency: the multiple endpoint multisource exchangeability model (ME-MEM) and the super learner structural equation model (SL-SEM). Results: Among 206 PWS menthol cigarettes, VLNC cigarettes were estimated to increase the probability of abstinence by 11.3 percentage points (95% credible interval: 4.7–19.6) using the ME-MEM and 18.4 percentage points using the SL-SEM (95% confidence interval: 7.7–27.0), increasing precision by 46% and 12%, respectively. For 232 PWS non-menthol cigarettes, the ME-MEM estimated an increase of 10.2 percentage points (95% credible interval: 2.3–17.3) and the SL-SEM estimated an increase of 8.1 percentage points (95% confidence interval: −1.0–13.2), increasing precision by 35% and 99%, respectively. Conclusions: In the presence of ANDS, randomization to VLNC cigarettes increases the probability of abstinence for PWS menthol cigarettes and may increase the probability of abstinence for PWS non-menthol cigarettes. Methods that leverage secondary endpoints may improve precision when conventional methods are underpowered.
 </p>
 </details>
 
@@ -3342,7 +3519,7 @@ Abstract unavailable from Semantic Scholar.
   <summary><strong>2026-07-09 — SSRI prescription during acute COVID-19 and risk of Long COVID symptoms and conditions among patients with depression</strong></summary>
 
 <p>
-<strong>Authors</strong>: Z. Butzin-Dozier, Yun-Wen Ji, Lin-Chiun Wang, Manav Kumar, A. Anzalone, Eric Hurwitz, Ariana Budhihartanto, R. C. Patel, A. Hubbard, J. Halpern<br>
+<strong>Authors</strong>: Z. Butzin-Dozier, Yun-Wen Ji, Lin-Chiun Wang, Manav Kumar, A. Anzalone, Eric G. Hurwitz, Ariana Budhihartanto, R. C. Patel, A. Hubbard, J. Halpern<br>
 <strong>Year</strong>: 2026<br>
 <strong>Publication Date</strong>: 2026-07-09<br>
 <strong>Venue</strong>: medRxiv<br>
@@ -3553,7 +3730,7 @@ Abstract This study proposes a tying maximum likelihood estimation (TMLE) method
   <summary><strong>2026-06-30 — The Effect of Lifelong Learning Participation on Adaptive Problem-Solving Skills among Early-Career Adults: Application of a Super Learner-Based Propensity Score Matching</strong></summary>
 
 <p>
-<strong>Authors</strong>: Hyekyung Jung, Minju Park, Su-Jin Lee<br>
+<strong>Authors</strong>: Hyekyung Jung, Min-Ju Park, Su-Jin Lee<br>
 <strong>Year</strong>: 2026<br>
 <strong>Publication Date</strong>: 2026-06-30<br>
 <strong>Venue</strong>: Korean Society for Educational Evaluation<br>
@@ -4744,17 +4921,17 @@ AIM To (i) evaluate the association between posterior masticatory unit (PMU) los
 </details>
 
 <details class="paper-item">
-  <summary><strong>2026-03-18 — Highly Adaptive Empirical Risk Minimization with Principal Components</strong></summary>
+  <summary><strong>2026-03-18 — Highly adaptive empirical risk minimization with principal components</strong></summary>
 
 <p>
-<strong>Authors</strong>: Carlos Garc&#x27;ia Meixide, Mingxun Wang, Alejandro Schuler, M. J. van der Laan<br>
+<strong>Authors</strong>: Carlos García Meixide, Mingxun Wang, Alejandro Schuler, M. van der Laan<br>
 <strong>Year</strong>: 2026<br>
 <strong>Publication Date</strong>: 2026-03-18<br>
 <strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/c015b4c7eaebc0ee2f6572755d1757cc0e6618fd">Semantic Scholar</a><br>
 <strong>Matched Keywords</strong>: highly adaptive lasso
 </p>
 <p><strong>Abstract</strong>:<br>
-The Highly Adaptive Lasso (HAL) delivers unprecedented guarantees in nonparametric minimum loss estimation under minimal smoothness assumptions, such as dimension-free minimax optimal rates. However, the practical use of HAL has been severely limited by its exponentially growing computationally prohibitive indicator basis expansion in moderate to high dimensions. Existing screening strategies drastically reduce this dimension but lack any theoretical justification. We introduce the Principal Component Highly Adaptive (PC-HA) family of estimators, which for the first time provide a principled and theoretically valid dimension reduction. We establish formal results on the score equations solved by these PC-HA estimators, allowing to transfer plug-in efficiency and pointwise asymptotic normality results from HAL to these PC-HA estimators, under comparable complexity control.
+With $n$ observations and $d$ covariates, the highly adaptive lasso (HAL) constrains the $\ell_1$ norm of $n(2^d-1)$ indicator coefficients. We ask how many leading principal components preserve the convergence rate of least squares over a sectional variation ball. For bounded outcomes, a design density bounded above and away from zero, and regression functions with bounded section densities, a bound on the first discarded singular value ensures squared $L^2$ error $O_P(n^{-2/3}(\log n)^{4(d-1)/3})$ for principal component ridge regression (PC-HAR) and a generalized lasso (PC-HAGL). In one dimension, $\lceil n^{1/3}\rceil$ components suffice. Principal component lasso (PC-HAL) attains $O_P(n^{-2/3}(\log n)^2)$ when the regression function&#x27;s derivative divided by the design density has bounded variation. A single jump can make PC-HAR inconsistent at radius $M/\sqrt n$ even at full rank. We give conditions for efficient plug-in estimation of smooth functionals and pointwise asymptotic normality of principal component least squares in one dimension. In simulations with one or two covariates and 250-2000 observations, median speedups of PC-HAR and PC-HAL over HAL ranged from 29.5-fold to 167-fold (about 1.5 to 2.2 orders of magnitude). PC runtimes include basis construction and validation.
 </p>
 </details>
 
@@ -5811,7 +5988,7 @@ Proper prediction of gold prices is essential as a risk management tool, portfol
   <summary><strong>2025-12-01 — Volunteering and Cardiovascular Biomarkers: A Machine-Learning Causal Approach in Health and Retirement Study</strong></summary>
 
 <p>
-<strong>Authors</strong>: Seoyoun Kim, K. Shiba, Cal J. Halvorsen<br>
+<strong>Authors</strong>: Seo-Youn Kim, K. Shiba, Cal J. Halvorsen<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-12-01<br>
 <strong>Venue</strong>: Innovation in aging<br>
@@ -6870,7 +7047,7 @@ Background Our study represents the first effort in the Eastern Mediterranean Re
   <summary><strong>2025-09-08 — Using Policy Learning to Inform Health Insurance Targeting: A Case Study of Indonesia.</strong></summary>
 
 <p>
-<strong>Authors</strong>: Vishalie Shah, Andrew M Jones, I. Malenica, Taufik Hidayat, N. Kreif<br>
+<strong>Authors</strong>: Vishalie Shah, Andrew M. Jones, I. Malenica, Taufik Hidayat, N. Kreif<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-09-08<br>
 <strong>Venue</strong>: Health Economics<br>
@@ -7168,7 +7345,7 @@ ABSTRACT Adjustment for “super” or “prognostic” composite covariates has
   <summary><strong>2025-07-31 — Maximizing oil recovery in sandstone reservoirs through optimized ASP injection using the super learner algorithm</strong></summary>
 
 <p>
-<strong>Authors</strong>: D. Putra, Mohd Zaidi Jaafar, Ku Muhd Na&#x27;im Khalif, Apri Siswanto, Ichsan A. Lukman, A. Kurniawan<br>
+<strong>Authors</strong>: D. Putra, Mohd Zaidi Jaafar, Ku Muhd Na&#x27;im Khalif, Apri Siswanto, Ichsan A. Lukman, Ahmad Kurniawan<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-07-31<br>
 <strong>Venue</strong>: Communications in Science and Technology<br>
@@ -7925,7 +8102,7 @@ Residual confounding presents a persistent challenge in observational studies, p
   <summary><strong>2025-05-01 — Estimating the longitudinal causal effect of insufficient sleep on depressive symptoms: Evidence from the CHARLS study.</strong></summary>
 
 <p>
-<strong>Authors</strong>: Yaning Feng, Zhiyuan Yang, Xiao-Bo Lai, Liangying Yin<br>
+<strong>Authors</strong>: Ya-Ning Feng, Zhiyuan Yang, Xiao-Bo Lai, Liangying Yin<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-05-01<br>
 <strong>Venue</strong>: Journal of Affective Disorders<br>
@@ -8344,7 +8521,7 @@ Cardiovascular disease (CVD) is closely associated with Insulin Resistance (IR).
   <summary><strong>2025-03-07 — Ensemble-learning approach improves fracture prediction using genomic and phenotypic data</strong></summary>
 
 <p>
-<strong>Authors</strong>: Qing Wu, Jongyun Jung<br>
+<strong>Authors</strong>: Qing Wu, Jong-Yun Jung<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-03-07<br>
 <strong>Venue</strong>: Osteoporosis International<br>
@@ -8599,7 +8776,7 @@ Abstract Summary Polygenic risk scores (PRSs) hold promise for early disease dia
   <summary><strong>2025-02-01 — Improving Vapor Pressure Prediction Through Integration of Multiple Molecular Representations: A Super Learner Approach</strong></summary>
 
 <p>
-<strong>Authors</strong>: Ji Hyun Nam, Seul Lee, Seongil Jo, Jaeoh Kim, Jooyeon Lee, Jahyun Koo, Byounghwak Lee, Keunhong Jeong, Donghyeon Yu<br>
+<strong>Authors</strong>: Ji Hyun Nam, Seul Lee, Seongil Jo, Jaeoh Kim, Jooyeon Lee, Ja-Hyun Koo, Byounghwak Lee, Keunhong Jeong, Donghyeon Yu<br>
 <strong>Year</strong>: 2025<br>
 <strong>Publication Date</strong>: 2025-02-01<br>
 <strong>Venue</strong>: Journal of Chemometrics<br>
@@ -9131,7 +9308,7 @@ BACKGROUND Forecasts of future demand is foundational for effective resource all
   <summary><strong>2024-12-02 — Correction: The Targeted Maximum Likelihood estimation to estimate the causal effects of the previous tuberculosis treatment in Multidrug-resistant tuberculosis in Sudan</strong></summary>
 
 <p>
-<strong>Authors</strong>: A. Elduma, K. Holakouie-Naieni, Amir Almasi-Hashiani, A. Rahimi Foroushani, Hamdan Mustafa Hamdan Ali, M. Adam, A. El Sony, M. Mansournia<br>
+<strong>Authors</strong>: A. Elduma, K. Holakouie-Naieni, A. Almasi-Hashiani, A. Rahimi Foroushani, Hamdan Mustafa Hamdan Ali, M. A. M. Adam, A. El Sony, M. Mansournia<br>
 <strong>Year</strong>: 2024<br>
 <strong>Publication Date</strong>: 2024-12-02<br>
 <strong>Venue</strong>: PLoS ONE<br>
@@ -10579,7 +10756,7 @@ The vulnerability of the power grid to severe weather events is a critical issue
   <summary><strong>2024-05-01 — Environmental risk score of multiple pollutants for kidney damage among residents in vulnerable areas by occupational chemical exposure in Korea</strong></summary>
 
 <p>
-<strong>Authors</strong>: Hyun A. Jang, Kyung-Hwa Choi, Min-Cho Yong, Dahee Han, Y. Hong<br>
+<strong>Authors</strong>: Hyun A. Jang, Kyung-Hwa Choi, Min-Cho Yong, Da-Hee Han, Young-Seoub Hong<br>
 <strong>Year</strong>: 2024<br>
 <strong>Publication Date</strong>: 2024-05-01<br>
 <strong>Venue</strong>: Environmental science and pollution research international<br>
@@ -11405,7 +11582,7 @@ The green concretes industry benefits from utilizing gel to replace parts of the
 </details>
 
 <details class="paper-year">
-  <summary><strong>2023 (117 papers)</strong></summary>
+  <summary><strong>2023 (119 papers)</strong></summary>
 
 <details class="paper-item">
   <summary><strong>2023-12-31 — Prediction of PM2.5 using Super Learner Ensemble</strong></summary>
@@ -13168,7 +13345,7 @@ Background: COVID-19 would kill fewer people if health programs can predict who 
   <summary><strong>2023-01-17 — The Targeted Maximum Likelihood estimation to estimate the causal effects of the previous tuberculosis treatment in Multidrug-resistant tuberculosis in Sudan</strong></summary>
 
 <p>
-<strong>Authors</strong>: A. Elduma, K. Holakouie-Naieni, A. Almasi-Hashiani, A. Rahimi Foroushani, Hamdan Mustafa Hamdan Ali, M. A. Adam, A. Elsony, Mohammad Ali Mansournia<br>
+<strong>Authors</strong>: A. Elduma, K. Holakouie-Naieni, A. Almasi-Hashiani, A. Rahimi Foroushani, Hamdan Mustafa Hamdan Ali, M. A. M. Adam, A. El Sony, Mohammad Ali Mansournia<br>
 <strong>Year</strong>: 2023<br>
 <strong>Publication Date</strong>: 2023-01-17<br>
 <strong>Venue</strong>: PLoS ONE<br>
@@ -13300,6 +13477,21 @@ Abstract unavailable from Semantic Scholar.
 </details>
 
 <details class="paper-item">
+  <summary><strong>2023 — Review 1: &quot;Antibiotic Prescribing in Remote Versus Face-to-Face Consultations for Acute Respiratory Infections in English Primary Care: An Observational Study Using TMLE&quot;</strong></summary>
+
+<p>
+<strong>Authors</strong>: Guan-Bo Wang<br>
+<strong>Year</strong>: 2023<br>
+<strong>DOI</strong>: 10.1162/2e3983f5.12751734<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/c35c52bb674053cfba57abe928487b7675cf2686">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: tmle
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract unavailable from Semantic Scholar.
+</p>
+</details>
+
+<details class="paper-item">
   <summary><strong>2023 — Prediction of Health Status of Battery Using Super Learner Algorithm</strong></summary>
 
 <p>
@@ -13376,6 +13568,22 @@ There are millions of people suffering from thyroid disease all over the world. 
 </p>
 <p><strong>Abstract</strong>:<br>
 BIOMETRIC METHODOLOGY DISCUSSION PAPERS Instrumental variable estimation of the causal hazard ratio ...................................... Linbo Wang , Eric Tchetgen Tchetgen , Torben Martinussen , and Stijn Vansteelandt 539 Discussion ............................................................................................................................................................................... Brigham Russell Frandsen 551 Discussion ............................................................................................................................ Benjamin R. Baer , Robert L. Strawderman , and Ashkan Ertefaie 554 Discussion ..................................................................................................................... A. James O&#x27;Malley , Pablo Martínez-Camblor , and Todd A. MacKenzie 559 Rejoinder ...................................................................................................... Linbo Wang , Eric Tchetgen Tchetgen , Torben Martinussen , and Stijn Vansteelandt 564 Instrumented difference-in-differences ........................................................................... Ting Ye , Ashkan Ertefaie , James Flory , Sean Hennessy , and Dylan S. Small 569 Discussion ................................................................................................................................... Jad Beyhum , Jean-Pierre Florens , and Ingrid Van Keilegom 582 Discussion ................................................................................................................................................................................................ Zhiqiang Tan 587 Discussion ........................................................................................................................................................................................... Hyunseung Kang 592 Discussion ............................................................................................................................................................................................ Karla DiazOrdaz 597 Rejoinder ............................................................................................................... Ting Ye , Ashkan Ertefaie , James Flory , Sean Hennessy , and Dylan S. Small 601 A novel Bayesian functional spatial partitioning method with application to prostate cancer lesion detection using MRI ...................................................................... ............................................................................................................. Maria Masotti , Lin Zhang , Ethan Leng , Gregory J. Metzger , and Joseph S. Koopmeiners 604 Bayesian spatiotemporal modeling on complex-valued fMRI signals via kernel convolutions ............. Cheng-Han Yu , Raquel Prado , Hernando Ombao , and Daniel Rowe 616 Bayesian inference for stationary points in Gaussian process regression models for event-related potentials analysis .......................................................................................................... Cheng-Han Yu , Meng Li , Colin Noe , Simon Fischer-Baum , and Marina Vannucci 629 Bayes optimal informer sets for early-stage drug discovery .......................................................... Peng Yu , Spencer Ericksen , Anthony Gitter , and Michael A. Newton 642 Bayesian interaction selection model for multimodal neuroimaging data analysis ...................................................................... Yize Zhao , Ben Wu , and Jian Kang 655 Bayesian sample size determination using commensurate priors to leverage preexperimental data ....................... Haiyan Zheng , Thomas Jaki , and James M.S. Wason 669 Robust Bayesian variable selection for gene–environment interactions ........................................... Jie Ren , Fei Zhou , Xiaoxi Li , Shuangge Ma , Yu Jiang , and Cen Wu 684 Semiparametric additive time-varying coeffi cients model for longitudinal data with censored time origin ................................................................................................................... Yanqing Sun , Qiong Shou , Peter B. Gilbert , Fei Heng , and Xiyuan Qian 695 Neural networks for clustered and longitudinal data using mixed effects models ........................................ Francesca Mandel , Riddhi Pratim Ghosh , and Ian Barnett 711 Functional data analysis for longitudinal data with informative observation times ............................................................... Caleb Weaver , Luo Xiao , and Wenbin Lu 722 A time-heterogeneous D-vine copula model for unbalanced and unequally spaced longitudinal data ................. Md Erfanul Hoque , Elif F. Acar , and Mahmoud Torabi 734 Multikink quantile regression for longitudinal data with application to progesterone data analysis ......... Chuang Wan , Wei Zhong , Wenyang Zhang , and Changliang Zou 747 Model-based clustering of high-dimensional longitudinal data via regularization ........................................................................... Luoying Yang and Tong Tong Wu 761 Coherent modeling of longitudinal causal effects on binary outcomes ..................................... Linbo Wang , Xiang Meng , Thomas S. Richardson , and James M. Robins 775 Robust approach to combining multiple markers to improve surrogacy .................................................. Xuan Wang , Layla Parast , Larry Han , Lu Tian , and Tianxi Cai 788 Testing for heterogeneity in the utility of a surrogate marker ................................................................................................ Layla Parast , Tianxi Cai , and Lu Tian 799 Selective prediction-set models with coverage rate guarantees .................................................................. Jean Feng , Arjun Sondhi , Jessica Perry , and Noah Simon 811 A joint fairness model with applications to risk predictions for underrepresented populations ....................................................................................................... Hyungrok Do , Shinjini Nandi , Preston Putzel , Padhraic Smyth , and Judy Zhong 826 Cross-trait prediction accuracy of summary statistics in genome-wide association studies ................................................... Bingxin Zhao , Fei Zou , and Hongtu Zhu 841 Estimating cell type composition using isoform expression one gene at a time .. Hillary M. Heiling , Douglas R. Wilson , Naim U. Rashid , Wei Sun , and Joseph G. Ibrahim 854 Multisource single-cell data integration by MAW barycenter for Gaussian mixture models ..................................................... Lin Lin , Wei Shi , Jianbo Ye , and Jia Li 866 Feature screening with latent responses ............................................................................................... Congran Yu , Wenwen Guo , Xinyuan Song , and Hengjian Cui 878 An eigenvalue ratio approach to inferring population structure from whole genome sequencing data .............................. Yuyang Xu , Zhonghua Liu , and Jianfeng Yao 891 Ultra-high dimensional variable selection for doubly robust causal inference ............................................ Dingke Tang , Dehan Kong , Wenliang Pan , and Linbo Wang 903 Joint gene network construction by single-cell RNA sequencing data .............................................................. Meichen Dong , Yiping He , Yuchao Jiang , and Fei Zou 915 Screening methods for linear errors-in-variables models in high dimensions .................................. Linh H. Nghiem , Francis K.C. Hui , Samuel Müller , and A.H. Welsh 926 Clustering high-dimensional data via feature selection ......................................................................................... Tianqi Liu , Yu Lu , Biqing Zhu , and Hongyu Zhao 940 A general framework of nonparametric feature selection in high-dimensional data .......................................................... Hang Yu , Yuanjia Wang , and Donglin Zeng 951 Random projection ensemble classifi cation with high-dimensional time series ............................................................................... Fuli Zhang and Kung-Sik Chan 964 Estimation of the odds ratio in a proportional odds model with censored time-lagged outcome in a randomized clinical trial ........................................................................................................................... Anastasios A. Tsiatis , Marie Davidian , and Shannon T. Holloway 975 Variable selection in regression-based estimation of dynamic treatment regimes ................... Zeyu Bian , Erica E. M. Moodie , Susan M. Shortreed , and Sahir Bhatnagar 988 Nonparametric and semiparametric estimation with sequentially truncated survival data ..................................... Rebecca A. Betensky , Jing Qian , and Jingyao Hou 1000 Nonparametric estimation of the causal effect of a stochastic threshold-based intervention ........................... Lars van der Laan , Wenbo Zhang , and Peter B. Gilbert 1014 Nonparametric inverse-probability-weighted estimators based on the highly adaptive lasso ....................... Ashkan Ertefaie , Nima S. Hejazi , and Mark J. van der Laan 1029 Posttreatment confounding in causal mediation studies: A cutting-edge problem and a novel solution via sensitivity analysis ............................................................... ............................................................................................................................................................................. Guanglei Hong , Fan Yang , and Xu Qin 1042 TABLE OF CONTENTS VOLUME 79 • NUMBER 2 • JUNE 2023
+</p>
+</details>
+
+<details class="paper-item">
+  <summary><strong>2023 — A Framework on Combining the Symptoms With Dissimilar Features to Predict Multiple Diseases Using Machine Learning Algorithms</strong></summary>
+
+<p>
+<strong>Authors</strong>: S. Gantayat, Chaitanya Suru<br>
+<strong>Year</strong>: 2023<br>
+<strong>Venue</strong>: Research Square<br>
+<strong>DOI</strong>: 10.21203/rs.3.rs-3461899/v1<br>
+<strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/021755625255b206c959c27fb349fae762145954">Semantic Scholar</a><br>
+<strong>Matched Keywords</strong>: super learner
+</p>
+<p><strong>Abstract</strong>:<br>
+Abstract Health plays a vital role in the well-being of individuals. However, due to busy schedules, people often neglect regular health checkups. Engaging in weekly or monthly health checkups is crucial for leading a longer and healthier life. Contemporary food habits, lifestyle choices, pollution, and other factors contribute to various health issues. Unfortunately, many individuals remain unaware of numerous diseases, unknowingly spreading them due to their negligence. A striking example is the COVID-19 pandemic, where people struggle to differentiate between COVID-19 symptoms and those of other illnesses. In such circumstances, technology emerges as a key player. Machine Learning, a field focused on computer algorithms that learn from past experiences, has gained widespread usage and proven to be highly effective in healthcare. This project aims to develop a model that leverages various Machine Learning Algorithms by training a combination of classifiers to create super learners and meta learners. A user-friendly Graphical User Interface (GUI) will be designed to collect symptoms from the user. By utilizing Machine Learning algorithms such as Support Vector Machines (SVM), decision trees, logistic regression, Naive Bayes, and boosting algorithms like AdaBoost and XGBoost, the model will predict the disease based on the symptoms provided by the user. This prediction will assist the user in identifying the potential illness they may be experiencing. As the saying goes, &quot;Prevention is better than cure,&quot; and this project emphasizes the significance of early disease detection. It provides a detailed explanation of how the model identifies diseases based on different symptoms using various algorithms. Armed with this information, individuals can promptly contact the appropriate healthcare professionals and take proactive steps to maintain their well-being and overall health.
 </p>
 </details>
 
@@ -16019,7 +16227,7 @@ OBJECTIVE To determine the respective associations of premorbid glucagon-like pe
   <summary><strong>2021-06-04 — Modified Lapidus vs Scarf Osteotomy Outcomes for Treatment of Hallux Valgus Deformity</strong></summary>
 
 <p>
-<strong>Authors</strong>: M. Reilly, Matthew S. Conti, Jonathan D. Day, A. MacMahon, Bopha Chrea, Kristin C. Caolo, Nicholas Williams, M. Drakos, Scott J. Ellis<br>
+<strong>Authors</strong>: Megan Reilly, Matthew S. Conti, Jonathan D. Day, Aoife MacMahon, B. Chrea, Kristin C. Caolo, Nicholas Williams, M. Drakos, Scott J. Ellis<br>
 <strong>Year</strong>: 2021<br>
 <strong>Publication Date</strong>: 2021-06-04<br>
 <strong>Venue</strong>: Foot &amp; ankle international<br>
@@ -17076,7 +17284,7 @@ Background: Helminth infections can modulate immunity to Mycobacterium tuberculo
   <summary><strong>2020-10-01 — Correcting the Hallux Valgus Deformity: A Comparison Between Modified Lapidus Procedure and Scarf Osteotomy</strong></summary>
 
 <p>
-<strong>Authors</strong>: M. Reilly, Jonathan D. Day, A. MacMahon, Kristin C. Caolo, Bopha Chrea, Nicholas Williams, M. Drakos, Scott J. Ellis<br>
+<strong>Authors</strong>: Megan Reilly, Jonathan D. Day, Aoife MacMahon, Kristin C. Caolo, B. Chrea, Nicholas Williams, M. Drakos, Scott J. Ellis<br>
 <strong>Year</strong>: 2020<br>
 <strong>Publication Date</strong>: 2020-10-01<br>
 <strong>Venue</strong>: Foot &amp; Ankle Orthopaedics<br>
@@ -18798,7 +19006,7 @@ While machine learning (ML) methods have received a lot of attention in recent y
   <summary><strong>2019-02-01 — Variable segmentation and ensemble classifiers for predicting dairy cow behaviour</strong></summary>
 
 <p>
-<strong>Authors</strong>: Manod Williams, W. P. James, M. Rose<br>
+<strong>Authors</strong>: Manod Williams, Wiliam P. James, M. Rose<br>
 <strong>Year</strong>: 2019<br>
 <strong>Publication Date</strong>: 2019-02-01<br>
 <strong>Venue</strong>: Biosystems Engineering<br>
@@ -22031,7 +22239,7 @@ In randomized trials, investigators typically rely upon an unadjusted estimate o
   <summary><strong>2011-07-01 — Super Learning : Praktik belajar Mengajar yang serba efektif dan mencerdaskan</strong></summary>
 
 <p>
-<strong>Authors</strong>: A. k<br>
+<strong>Authors</strong>: Agus Warseno Dan Ratih K<br>
 <strong>Year</strong>: 2011<br>
 <strong>Publication Date</strong>: 2011-07-01<br>
 <strong>Link</strong>: <a href="https://www.semanticscholar.org/paper/d7491ece2fa0b2914ef79b3fa5d941ee44297532">Semantic Scholar</a><br>

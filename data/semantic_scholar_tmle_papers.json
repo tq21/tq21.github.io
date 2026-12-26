@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:12Z",
+  "generated_at": "2026-12-25T19:21:14Z",
   "source": "Semantic Scholar Graph API",
   "unauthenticated": false,
   "mode": "bulk",
@@ -18,49 +18,49 @@
   "query_stats": [
     {
       "keyword": "tmle",
-      "fetched_raw_count": 549,
+      "fetched_raw_count": 553,
       "pages_fetched": 1,
-      "estimated_total": 549,
+      "estimated_total": 553,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted maximum likelihood estimation",
-      "fetched_raw_count": 4371,
+      "fetched_raw_count": 4403,
       "pages_fetched": 5,
-      "estimated_total": 4371,
+      "estimated_total": 4402,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted minimum loss based estimation",
-      "fetched_raw_count": 367,
+      "fetched_raw_count": 369,
       "pages_fetched": 1,
-      "estimated_total": 367,
+      "estimated_total": 369,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learner",
-      "fetched_raw_count": 1145,
+      "fetched_raw_count": 1158,
       "pages_fetched": 2,
-      "estimated_total": 1145,
+      "estimated_total": 1158,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learning",
-      "fetched_raw_count": 20931,
-      "pages_fetched": 21,
-      "estimated_total": 20930,
+      "fetched_raw_count": 21089,
+      "pages_fetched": 22,
+      "estimated_total": 21089,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "highly adaptive lasso",
-      "fetched_raw_count": 265,
+      "fetched_raw_count": 268,
       "pages_fetched": 1,
-      "estimated_total": 265,
+      "estimated_total": 268,
       "truncated": false,
       "truncation_reason": null
     }
@@ -70,265 +70,176 @@
   "incomplete": false,
   "sort": "publicationDate:desc",
   "max_results_per_keyword": 0,
-  "fetched_paper_count": 1266,
-  "newly_appended_count": 16,
-  "updated_existing_count": 14,
+  "fetched_paper_count": 1278,
+  "newly_appended_count": 12,
+  "updated_existing_count": 17,
   "existing_blocked_removed": 0,
   "existing_duplicates_removed": 0,
   "newly_added_papers": [
     {
-      "title": "Accelerating Rare Disease Drug Development Through AI-Enabled Statistical Analysis with TMLE",
+      "title": "A super learner approach reveals shared and distinct serum metabolic signatures for the diagnosis of gastric and colorectal cancer",
       "year": 2026,
       "authors": [
-        "Hana Lee",
-        "Tian-Yue Zhou",
-        "Wonyul Lee",
-        "S. Gruber",
-        "M. van der Laan"
+        "Ming-Yi Yuan",
+        "Ren-Hao Hu",
+        "Yi-Xiong Hao",
+        "Wen-Qi Hong",
+        "Xiao-Hua Jiang",
+        "Shun Zhang"
       ],
-      "publication_date": "2026-12-12",
-      "doi": null,
-      "paper_id": "eb352b047b58bb963cb74d25d376a197749aee68"
+      "publication_date": "2026-12-19",
+      "doi": "10.1007/s12032-026-03607-w",
+      "paper_id": "9113ce322d31606438f0229657bcefa626f71d40"
     },
     {
-      "title": "An application of TabPFN on psychotherapeutic routine data: Comparing new developments with existing solutions.",
+      "title": "Adaptive Leakage-Aware Super Learning Framework for Explainable and Cost-Sensitive Banking Fraud Detection",
       "year": 2026,
       "authors": [
-        "N. Jacobs",
-        "C. Meinke",
-        "S. Kunas",
-        "L. Fehm",
-        "K. Hilbert"
-      ],
-      "publication_date": "2026-12-02",
-      "doi": "10.1080/10503307.2026.2762869",
-      "paper_id": "9e7a9fb3084651c2263182b71f47af0a1d1ed4f9"
-    },
-    {
-      "title": "An enhanced multi-stage adaptive weighted stacking ensemble with Bayesian optimisation and comprehensive explainable artificial intelligence for regression-based birth weight prediction in maternal and neonatal Care",
-      "year": 2026,
-      "authors": [
-        "Amina Brinto",
-        "Md. Siam Ansary",
-        "Mst. Humyarah"
+        "S. Abu Ghazalah",
+        "Esraa Hassan",
+        "Mahmoud Y. Shams",
+        "T. Abd-El-Hafeez",
+        "M. Alouane",
+        "M. Elsabagh"
       ],
       "publication_date": "2026-12-01",
-      "doi": "10.1007/s44564-026-00051-w",
-      "paper_id": "192589e04c248f82b4e95d49412bf7cd25c387e8"
+      "doi": "10.1016/j.jer.2026.12.035",
+      "paper_id": "ca0884a4660887ac1796b842d4b0f25beb81308b"
     },
     {
-      "title": "Application of machine learning approach to investigate the prevalence of stunting among under-five children in Ethiopia: A Case of Amhara and Afar Regions",
+      "title": "Application of model-agnostic variable importance with pathway-level aggregation to assess the cross-cohort transportability of omics-derived prognostic signals in cervical cancer",
       "year": 2026,
       "authors": [
-        "Feysel Ahmed",
-        "Muluneh Endalew",
-        "Getachew Wasse"
+        "S. Cyrille",
+        "B. Williamson",
+        "L. Lecompte",
+        "I. Biéche",
+        "N. Servant",
+        "X. Paolettí",
+        "A. Latouche"
+      ],
+      "publication_date": "2026-11-01",
+      "doi": "10.1093/bib/bbag689",
+      "paper_id": "37b9dd4a9c747cca873835a8246aa836b5b6b7fd"
+    },
+    {
+      "title": "Estimating Effects of Time-Varying Special Education Regimes Using Targeted Maximum Likelihood",
+      "year": 2026,
+      "authors": [
+        "B. Keller",
+        "Lindsey Liu",
+        "Ying-Qi Huan"
+      ],
+      "publication_date": "2026-12-15",
+      "doi": "10.1027/2151-2604/a000645",
+      "paper_id": "2f4be84273ebb6ca3bca86fe6a6f69ac56d32e2f"
+    },
+    {
+      "title": "From Asymptotics to Small Samples in External Control Studies: The Role of Regularization",
+      "year": 2026,
+      "authors": [
+        "G. Bermann",
+        "Sophie Sun",
+        "R. Izem"
+      ],
+      "publication_date": "2026-12-15",
+      "doi": "10.1080/19466315.2026.2779825",
+      "paper_id": "eea043a7a0edfa4925fc01c61f0ec4857cce9d0a"
+    },
+    {
+      "title": "MSR69 GALLBLADDER EVENTS FOLLOWING INITIATION OF GLP-1 RECEPTOR AGONISTS VERSUS LIFESTYLE INTERVENTION FOR OBESITY: A CLAIMS-BASED COMPARATIVE ANALYSIS USING TARGETED MAXIMUM LIKELIHOOD ESTIMATION",
+      "year": 2026,
+      "authors": [
+        "Ryan Ross",
+        "M. Jerry",
+        "K. Evans",
+        "R. Fowler",
+        "L. Palmer"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.jval.2026.09.2287",
+      "paper_id": "c0e5727a7fe7d9420e791f51b5390a5cc9a2c474"
+    },
+    {
+      "title": "Navigating Transgender Women to HIV Prevention: The Manas Por Manas Randomized Trial in Brazil",
+      "year": 2026,
+      "authors": [
+        "S. Lippman",
+        "José Luis Gomez",
+        "A. Mocello",
+        "G. Saggese",
+        "H. Leslie",
+        "K. Bassichetto",
+        "T. Neilands",
+        "M. A. de Sousa Mascena Veras",
+        "J. Sevelius"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1002/jia2.70232",
+      "paper_id": "360c8a8e7916543cd7070d8c994530707fe413fe"
+    },
+    {
+      "title": "Quickly approximating a learning algorithm while preserving its statistical rate",
+      "year": 2026,
+      "authors": [
+        "Salvador V. Balkus",
+        "N. Hejazi"
+      ],
+      "publication_date": "2026-12-22",
+      "doi": null,
+      "paper_id": "e2bd2be4399e44eb48988e47c724cc69c9dda639"
+    },
+    {
+      "title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.",
+      "year": 2026,
+      "authors": [
+        "Nur Hani Hani Zainal",
+        "S. Noble",
+        "Joshua E. Curtiss"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.jad.2026.122894",
+      "paper_id": "c55c1057c334fe1bd11fb319d5e9426ce5b4a779"
+    },
+    {
+      "title": "Sustained digital exclusion and risk of incident frailty among middle-aged and older adults: A multicohort longitudinal study.",
+      "year": 2026,
+      "authors": [
+        "Xue Wang",
+        "H. Si",
+        "Jia-Qi Yu",
+        "Wendie Zhou",
+        "Min Li",
+        "He-Jing Chen",
+        "Cui-Li Wang"
+      ],
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.ijnurstu.2026.105782",
+      "paper_id": "6ba9c5eb12438045e6e47be65f90eca3b04b0772"
+    },
+    {
+      "title": "A Framework on Combining the Symptoms With Dissimilar Features to Predict Multiple Diseases Using Machine Learning Algorithms",
+      "year": 2023,
+      "authors": [
+        "S. Gantayat",
+        "Chaitanya Suru"
       ],
       "publication_date": null,
-      "doi": "10.20372/ajec.2025.v5.i1.1582",
-      "paper_id": "7e105236a1d76a9befe5ed7bf38ef5c44b72c823"
+      "doi": "10.21203/rs.3.rs-3461899/v1",
+      "paper_id": "021755625255b206c959c27fb349fae762145954"
     },
     {
-      "title": "Debiased What-If Simulation for Mixed-Type Data Via Copula Mixture Models",
-      "year": 2026,
+      "title": "Review 1: \"Antibiotic Prescribing in Remote Versus Face-to-Face Consultations for Acute Respiratory Infections in English Primary Care: An Observational Study Using TMLE\"",
+      "year": 2023,
       "authors": [
-        "Yu Zhao"
-      ],
-      "publication_date": "2026-08-01",
-      "doi": "10.1109/prai70962.2026.11808947",
-      "paper_id": "381bd8aabe172503117d178cad41e87266ab1ba7"
-    },
-    {
-      "title": "Depression and cognitive asymmetry trajectories in middle-aged and older adults: A multinational cohort study.",
-      "year": 2026,
-      "authors": [
-        "Yu-Hang Cai",
-        "Jun-Wei Xiang",
-        "Chi Ma",
-        "Jia-Xin Zhang",
-        "Yuan-Yin Wang",
-        "Ran Chen"
-      ],
-      "publication_date": "2026-12-04",
-      "doi": "10.1016/j.exger.2026.113409",
-      "paper_id": "7c5a2bedf0cc256bff9bb53007c93ecde1feca99"
-    },
-    {
-      "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
-      "year": 2026,
-      "authors": [
-        "Y. Yang",
-        "J. Head",
-        "S. Park",
-        "A. Callear",
-        "M. Smith",
-        "E.-T. Godonou",
-        "E. Johnson",
-        "A. Monto",
-        "E. Martin"
-      ],
-      "publication_date": "2026-12-05",
-      "doi": "10.64898/2026.12.02.26369513",
-      "paper_id": "fb6a8799ff02feaac8b4a8a59982ba60ffebe0da"
-    },
-    {
-      "title": "Multi-Scale Reservoir-Based SSI Prediction Using a Hydrological Conceptual Model and Enhanced Super Learning with BiLSTM-Transformer Technique",
-      "year": 2026,
-      "authors": [
-        "Wen-Dar Guo",
-        "Wei-Bo Chen",
-        "Chih-Hsin Chang"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1007/s11269-026-04958-9",
-      "paper_id": "24e813b85800fab8ee76c9c28e5ec1a2dd54de9f"
-    },
-    {
-      "title": "Nonparametric estimation of the bivariate survival function under right censoring",
-      "year": 2026,
-      "authors": [
-        "Ashkan Ertefaie",
-        "Yi Li",
-        "M. van der Laan"
-      ],
-      "publication_date": "2026-12-14",
-      "doi": null,
-      "paper_id": "6c096c4074a6b2163c5c5633d97d70da737e7733"
-    },
-    {
-      "title": "Occupational exposome and lung function decline over 20 years in a prospective cohort",
-      "year": 2026,
-      "authors": [
-        "Wen-Xin Wan",
-        "T. Kynde",
-        "L. Portengen",
-        "Anne Mette Lund Würtz",
-        "S. Alif",
-        "B. Leynaert",
-        "A. Malinovschi",
-        "C. Lodge",
-        "C. Svanes",
-        "C. Raherison",
-        "D. Jarvis",
-        "P. Wiebert",
-        "K. Kjellberg",
-        "G. Benke",
-        "H. Kolstad",
-        "H. Bentouhami",
-        "I. Basinas",
-        "I. Urrutia Landa",
-        "J. Garcia-Aymerich",
-        "J. Kirkeleit",
-        "Jesús Martínez-Moratalla Rovira",
-        "J. Zock",
-        "J. Selander",
-        "L. Casas Ruiz",
-        "L. Modig",
-        "L. Palacios-Gómez",
-        "M. Albin",
-        "M. Holm",
-        "P. Demoly",
-        "T. Gíslason",
-        "T. Lytras",
-        "V. Alcaraz-Serrano",
-        "V. Siroux",
-        "S. Peters",
-        "H. Kromhout",
-        "R. Vermeulen",
-        "V. Schlünssen",
-        "A. Pronk"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1016/j.envint.2026.110662",
-      "paper_id": "21ef2d7a2c48425d79f766dbd9acde837299dc46"
-    },
-    {
-      "title": "Performance Evaluation of Traditional vs. Ensemble Machine Learning Methods For Yield Estimation",
-      "year": 2026,
-      "authors": [
-        "Shahran Dahlani",
-        "T. Raja",
-        "S. Maq",
-        "S. A. Mir",
-        "M. Pukhta",
-        "F. Naqash",
-        "A. Chandel"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.59467/ijass.2026.22.565",
-      "paper_id": "15c89262a158e25accbda93edb10669163fb8de0"
-    },
-    {
-      "title": "Right‐To‐Left Shunt Does Not Increase White Matter Hyperintensity Load in Young and Middle‐Aged Patients With Tension‐Type Headache",
-      "year": 2026,
-      "authors": [
-        "Li Xiao",
-        "Ya-Xin Lu",
-        "Yue-Fei Guo",
-        "Ling-Jun Zeng",
-        "Jie Sun",
-        "Jie Qin",
-        "Rui Li",
-        "B. Qin",
-        "Ying Jiang"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1002/brb3.71955",
-      "paper_id": "6f17dc34f90eeccdcd314a0d71ce1b6b9142594d"
-    },
-    {
-      "title": "Two-wave transitions in the white blood cell count-to-high-density lipoprotein cholesterol ratio and incident cardiovascular disease among middle-aged and older adults",
-      "year": 2026,
-      "authors": [
-        "Xi He",
-        "Li-Fen He",
-        "Chun Chen",
-        "Dui-Ming Yang",
-        "Hong-Lin Li",
-        "Xi-Tong Yang",
-        "Ying Yang",
-        "Xin-Hua Wu",
-        "Chuan-Wei Zhao"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1038/s41598-026-78968-3",
-      "paper_id": "60968e7cd6d5ff18dfb64a2b4a6b8780ab04c021"
-    },
-    {
-      "title": "نموذج قائم على التعلم الفائق لتنمية بعض مهارات الاستدلال الجبري والاقتصاد المعرفي لدى طلاب المرحلة الثانوية A Model Based on Super Learning for Developing Algebraic Reasoning Skills and Knowledge Economy among Secondary School Student",
-      "year": 2026,
-      "authors": [
-        "مها على محمد حسن"
-      ],
-      "publication_date": "2026-10-01",
-      "doi": "10.21608/armin.2026.544350",
-      "paper_id": "cbbdd3649b55fea38a0ba06a0e5e732cf00bc32a"
-    },
-    {
-      "title": "transportr: Transporting Intervention Effects from One Population to Another",
-      "year": 2025,
-      "authors": [
-        "Nicholas T. Williams",
-        "K. Rudolph"
+        "Guan-Bo Wang"
       ],
       "publication_date": null,
-      "doi": "10.32614/cran.package.transportr",
-      "paper_id": "62ba69a68aa207eefa299e66704088780403087c"
-    },
-    {
-      "title": "Improving propensity score estimators' robustness to model misspecification using super learner.",
-      "year": 2015,
-      "authors": [
-        "R. Pirracchio",
-        "M. Petersen",
-        "M. van der Laan"
-      ],
-      "publication_date": "2015-01-15",
-      "doi": "10.1093/aje/kwu253",
-      "paper_id": "eff18245979a2bbd72b01b8839a127267876ab23"
+      "doi": "10.1162/2e3983f5.12751734",
+      "paper_id": "c35c52bb674053cfba57abe928487b7675cf2686"
     }
   ],
-  "paper_count": 1297,
+  "paper_count": 1309,
   "papers": [
     {
       "title": "AI-Enhanced Data-Driven Approach to Model the Mechanical Behavior of Sustainable Geopolymer Concrete",
@@ -726,6 +637,31 @@
       ]
     },
     {
+      "title": "A super learner approach reveals shared and distinct serum metabolic signatures for the diagnosis of gastric and colorectal cancer",
+      "authors": [
+        "Ming-Yi Yuan",
+        "Ren-Hao Hu",
+        "Yi-Xiong Hao",
+        "Wen-Qi Hong",
+        "Xiao-Hua Jiang",
+        "Shun Zhang"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "publication_date": "2026-12-19",
+      "paper_id": "9113ce322d31606438f0229657bcefa626f71d40",
+      "url": "https://www.semanticscholar.org/paper/9113ce322d31606438f0229657bcefa626f71d40",
+      "venue": "Medical Oncology",
+      "doi": "10.1007/s12032-026-03607-w",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
       "title": "A super learner ensemble machine learning model with SHAP-based explanations for pneumonia detection based on routine hematological markers",
       "authors": [
         "Jian-Hao Xu",
@@ -1025,6 +961,30 @@
       ]
     },
     {
+      "title": "Adaptive Leakage-Aware Super Learning Framework for Explainable and Cost-Sensitive Banking Fraud Detection",
+      "authors": [
+        "S. Abu Ghazalah",
+        "Esraa Hassan",
+        "Mahmoud Y. Shams",
+        "T. Abd-El-Hafeez",
+        "M. Alouane",
+        "M. Elsabagh"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "ca0884a4660887ac1796b842d4b0f25beb81308b",
+      "url": "https://www.semanticscholar.org/paper/ca0884a4660887ac1796b842d4b0f25beb81308b",
+      "venue": "Journal of Engineering Research",
+      "doi": "10.1016/j.jer.2026.12.035",
+      "matched_keywords": [
+        "super learning"
+      ],
+      "source_queries": [
+        "super learning"
+      ]
+    },
+    {
       "title": "Adaptive Targeted Maximum Likelihood Estimation of the Mean Potential Outcome under a Treatment Rule",
       "authors": [
         "Yi-Chen Xu",
@@ -1280,6 +1240,31 @@
       "source_queries": [
         "super learner",
         "super learning"
+      ]
+    },
+    {
+      "title": "Application of model-agnostic variable importance with pathway-level aggregation to assess the cross-cohort transportability of omics-derived prognostic signals in cervical cancer",
+      "authors": [
+        "S. Cyrille",
+        "B. Williamson",
+        "L. Lecompte",
+        "I. Biéche",
+        "N. Servant",
+        "X. Paolettí",
+        "A. Latouche"
+      ],
+      "abstract": "Abstract Reliable prognostic biomarkers remain scarce in cervical cancer, and the transportability of molecular prognostic signals across independent cohorts is rarely assessed formally. We applied an integrated analytical framework combining pathway-level aggregation, intrinsic model-agnostic variable importance measures (VIMs), and cross-cohort comparisons to evaluate omics-based prognostic signals in Bio-RAIDs (NCT02428842) and The Cancer Genome Atlas (TCGA)-cervical squamous cell carcinoma and endocervical adenocarcinoma (CESC). Somatic mutations, copy-number alterations, and gene-expression data were aggregated into DNA- and RNA-based pathways. Their incremental prognostic contribution to progression-free survival beyond clinicobiological factors including age, International Federation of Gynecology and Obstetrics (FIGO) stage, and human papillomavirus (HPV status, was quantified using VIMs based on the 24-month time-dependent area under the ROC curve (AUC). Nuisance functions were estimated through global survival stacking using a Super Learner ensemble. Cross-cohort consistency was assessed by jointly comparing pathway-specific VIM estimates, overall pathway rankings, and overlap among the 10 highest-ranked pathways. The analysis included 234 Bio-RAIDs and 228 TCGA-CESC patients. Clinicobiological models showed modest discrimination in both cohorts, with 24-month AUCs of 0.54 and 0.56, respectively. Pathway-level VIM estimates indicated limited incremental prognostic value (range, 0–0.197). Signals were generally stronger in Bio-RAIDs, where signaling and immune-related pathways were frequently prioritized, but were attenuated or absent in TCGA-CESC. Ranking concordance was weak for both DNA- and RNA-based pathways. Molecular pathways provided limited and cohort-dependent incremental prognostic information beyond clinicobiological factors. The most consistent finding across cohorts was the weak overall molecular contribution, whereas no individual pathway demonstrated convincing transportable prognostic importance. This application illustrates how model-agnostic VIMs can be used to formally evaluate the cross-cohort consistency of prognostic signals in high-dimensional, right-censored data.",
+      "year": 2026,
+      "publication_date": "2026-11-01",
+      "paper_id": "37b9dd4a9c747cca873835a8246aa836b5b6b7fd",
+      "url": "https://www.semanticscholar.org/paper/37b9dd4a9c747cca873835a8246aa836b5b6b7fd",
+      "venue": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag689",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner"
       ]
     },
     {
@@ -3357,6 +3342,29 @@
       ]
     },
     {
+      "title": "Estimating Effects of Time-Varying Special Education Regimes Using Targeted Maximum Likelihood",
+      "authors": [
+        "B. Keller",
+        "Lindsey Liu",
+        "Ying-Qi Huan"
+      ],
+      "abstract": "Abstract: Longitudinal treatments are common in social science research but are often reduced to ever-versus-never exposure indicators that obscure their time-varying nature. This study shows how causal questions can be clarified by defining treatments through explicit intervention regimes rather than collapsed summaries. We introduce this framework by linking the longitudinal setting to single-time-point causal inference and extending it to time-varying exposures, sequential identification assumptions, and estimation using targeted maximum likelihood estimation (TMLE). We also address practical challenges, including missing data and positivity violations. Using data from the Early Childhood Longitudinal Study, Kindergarten Class of 1998–1999 (ECLS-K), we examine the effect of special education participation on 5th-grade mathematics achievement. Comparing static and dynamic regimes, we find meaningful differences: always-treated versus never-treated contrasts yield the largest negative estimates, while rule-based dynamic regimes produce substantially smaller effects. These results highlight the importance of well-defined interventions for interpreting longitudinal treatment effects.",
+      "year": 2026,
+      "publication_date": "2026-12-15",
+      "paper_id": "2f4be84273ebb6ca3bca86fe6a6f69ac56d32e2f",
+      "url": "https://www.semanticscholar.org/paper/2f4be84273ebb6ca3bca86fe6a6f69ac56d32e2f",
+      "venue": "Zeitschrift für Psychologie",
+      "doi": "10.1027/2151-2604/a000645",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "Estimating Heterogeneous Causal Effects of Maternal Healthcare on Child Nutritional Outcomes in Nepal: A Survey-Aware Analysis Using TMLE, Super Learner and BART",
       "authors": [
         "Nanda Kumar Tharu",
@@ -3449,16 +3457,16 @@
       ]
     },
     {
-      "title": "Estimating the effect of very low nicotine content cigarettes on abstinence by menthol status using novel statistical methods: A reanalysis of a randomized trial in an experimental marketplace with alternative nicotine systems.",
+      "title": "Estimating the effect of very low nicotine content cigarettes on abstinence by menthol status using novel statistical methods: A reanalysis of a randomized trial in an experimental marketplace with alternative nicotine systems",
       "authors": [
         "Jack M. Wolf",
-        "Rachel L. Denlinger-Apte",
+        "R. Denlinger-Apte",
         "Eric C. Donny",
-        "Dorothy K. Hatsukami",
-        "David M. Vock",
-        "Joseph S. Koopmeiners"
+        "D. Hatsukami",
+        "D. Vock",
+        "J. Koopmeiners"
       ],
-      "abstract": "INTRODUCTION Very low nicotine content (VLNC) cigarettes have been proposed to reduce cigarette consumption. However, previous studies were not adequately powered to analyze the effects of VLNC cigarettes on abstinence, especially within subpopulations (e.g., people who smoke (PWS) menthol cigarettes). Here, we developed and applied two statistical approaches to address these power limitations in analyses stratified by menthol status. METHODS Using data from a recent randomized trial of VLNC cigarettes available within an experimental marketplace with alternative nicotine delivery systems (ANDS), we estimated the treatment effect on abstinence stratified by menthol status. Two novel methods leveraged secondary endpoints (total nicotine equivalents, NNAL) to improve efficiency: the multiple endpoint multisource exchangeability model (ME-MEM) and the super learner structural equation model (SL-SEM). RESULTS Among 206 PWS menthol cigarettes, VLNC cigarettes were estimated to increase the probability of abstinence by 11.3 percentage points (95% credible interval: 4.7-19.6) using the ME-MEM and 18.4 percentage points using the SL-SEM (95% confidence interval: 7.7-27.0), increasing precision by 46% and 12%, respectively. For 232 PWS non-menthol cigarettes, the ME-MEM estimated an increase of 10.2 percentage points (95% credible interval: 2.3-17.3) and the SL-SEM estimated an increase of 8.1 percentage points (95% confidence interval: -1.0-13.2), increasing precision by 35% and 99%, respectively. CONCLUSIONS In the presence of ANDS, randomization to VLNC cigarettes increases the probability of abstinence for PWS menthol cigarettes and may increase the probability of abstinence for PWS non-menthol cigarettes. Methods that leverage secondary endpoints may improve precision when conventional methods are underpowered.",
+      "abstract": "Introduction: Very low nicotine content (VLNC) cigarettes have been proposed to reduce cigarette consumption. However, previous studies were not adequately powered to analyze the effects of VLNC cigarettes on abstinence, especially within subpopulations (e.g., people who smoke (PWS) menthol cigarettes). Here, we developed and applied two statistical approaches to address these power limitations in analyses stratified by menthol status. Methods: Using data from a recent randomized trial of VLNC cigarettes available within an experimental marketplace with alternative nicotine delivery systems (ANDS), we estimated the treatment effect on abstinence stratified by menthol status. Two novel methods leveraged secondary endpoints (total nicotine equivalents, NNAL) to improve efficiency: the multiple endpoint multisource exchangeability model (ME-MEM) and the super learner structural equation model (SL-SEM). Results: Among 206 PWS menthol cigarettes, VLNC cigarettes were estimated to increase the probability of abstinence by 11.3 percentage points (95% credible interval: 4.7–19.6) using the ME-MEM and 18.4 percentage points using the SL-SEM (95% confidence interval: 7.7–27.0), increasing precision by 46% and 12%, respectively. For 232 PWS non-menthol cigarettes, the ME-MEM estimated an increase of 10.2 percentage points (95% credible interval: 2.3–17.3) and the SL-SEM estimated an increase of 8.1 percentage points (95% confidence interval: −1.0–13.2), increasing precision by 35% and 99%, respectively. Conclusions: In the presence of ANDS, randomization to VLNC cigarettes increases the probability of abstinence for PWS menthol cigarettes and may increase the probability of abstinence for PWS non-menthol cigarettes. Methods that leverage secondary endpoints may improve precision when conventional methods are underpowered.",
       "year": 2026,
       "publication_date": "2026-09-04",
       "paper_id": "29d0b548b9c5fffecd17b8c10e4b9c84bbd38e69",
@@ -3696,6 +3704,29 @@
       ]
     },
     {
+      "title": "From Asymptotics to Small Samples in External Control Studies: The Role of Regularization",
+      "authors": [
+        "G. Bermann",
+        "Sophie Sun",
+        "R. Izem"
+      ],
+      "abstract": "External controls can address important evidence gaps for single-arm trials in small populations, including rare diseases and pediatric settings, where randomization is infeasible. In practice, these analyses require combining data from different sources and adjusting for confounding, which is challenging when sample sizes are limited and the number of candidate covariates is large. To help with variable selection, we investigated machine learning methods and regularizing learners and we compared the performance of these methods using simulations. Specifically, we compared debiased machine learning (DML), targeted maximum likelihood estimation (TMLE), augmented inverse probability weighting (AIPW), G-computation, PS weighting (PSW), and an oracle benchmark. The simulation scenarios varied the treatment effect, the sample size, and the covariate overlap between data sources. Across simulation scenarios, AIPW and G-computation generally achieved the lowest RMSE whereas TMLE tended to provide coverage closer to the nominal level. Performance of all methods deteriorated as overlap decreased, underscoring the need to prioritize clinically important confounders, diagnose support, and distinguish point-estimation accuracy from interval calibration.",
+      "year": 2026,
+      "publication_date": "2026-12-15",
+      "paper_id": "eea043a7a0edfa4925fc01c61f0ec4857cce9d0a",
+      "url": "https://www.semanticscholar.org/paper/eea043a7a0edfa4925fc01c61f0ec4857cce9d0a",
+      "venue": "Statistics in Biopharmaceutical Research",
+      "doi": "10.1080/19466315.2026.2779825",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "From prediction to intervention: Causal artificial intelligence as the missing link in precision therapeutics",
       "authors": [
         "Gedion Mengistu Dejen"
@@ -3917,14 +3948,14 @@
       ]
     },
     {
-      "title": "Highly Adaptive Empirical Risk Minimization with Principal Components",
+      "title": "Highly adaptive empirical risk minimization with principal components",
       "authors": [
-        "Carlos Garc'ia Meixide",
+        "Carlos García Meixide",
         "Mingxun Wang",
         "Alejandro Schuler",
-        "M. J. van der Laan"
+        "M. van der Laan"
       ],
-      "abstract": "The Highly Adaptive Lasso (HAL) delivers unprecedented guarantees in nonparametric minimum loss estimation under minimal smoothness assumptions, such as dimension-free minimax optimal rates. However, the practical use of HAL has been severely limited by its exponentially growing computationally prohibitive indicator basis expansion in moderate to high dimensions. Existing screening strategies drastically reduce this dimension but lack any theoretical justification. We introduce the Principal Component Highly Adaptive (PC-HA) family of estimators, which for the first time provide a principled and theoretically valid dimension reduction. We establish formal results on the score equations solved by these PC-HA estimators, allowing to transfer plug-in efficiency and pointwise asymptotic normality results from HAL to these PC-HA estimators, under comparable complexity control.",
+      "abstract": "With $n$ observations and $d$ covariates, the highly adaptive lasso (HAL) constrains the $\\ell_1$ norm of $n(2^d-1)$ indicator coefficients. We ask how many leading principal components preserve the convergence rate of least squares over a sectional variation ball. For bounded outcomes, a design density bounded above and away from zero, and regression functions with bounded section densities, a bound on the first discarded singular value ensures squared $L^2$ error $O_P(n^{-2/3}(\\log n)^{4(d-1)/3})$ for principal component ridge regression (PC-HAR) and a generalized lasso (PC-HAGL). In one dimension, $\\lceil n^{1/3}\\rceil$ components suffice. Principal component lasso (PC-HAL) attains $O_P(n^{-2/3}(\\log n)^2)$ when the regression function's derivative divided by the design density has bounded variation. A single jump can make PC-HAR inconsistent at radius $M/\\sqrt n$ even at full rank. We give conditions for efficient plug-in estimation of smooth functionals and pointwise asymptotic normality of principal component least squares in one dimension. In simulations with one or two covariates and 250-2000 observations, median speedups of PC-HAR and PC-HAL over HAL ranged from 29.5-fold to 167-fold (about 1.5 to 2.2 orders of magnitude). PC runtimes include basis construction and validation.",
       "year": 2026,
       "publication_date": "2026-03-18",
       "paper_id": "c015b4c7eaebc0ee2f6572755d1757cc0e6618fd",
@@ -4654,6 +4685,29 @@
       ]
     },
     {
+      "title": "MSR69 GALLBLADDER EVENTS FOLLOWING INITIATION OF GLP-1 RECEPTOR AGONISTS VERSUS LIFESTYLE INTERVENTION FOR OBESITY: A CLAIMS-BASED COMPARATIVE ANALYSIS USING TARGETED MAXIMUM LIKELIHOOD ESTIMATION",
+      "authors": [
+        "Ryan Ross",
+        "M. Jerry",
+        "K. Evans",
+        "R. Fowler",
+        "L. Palmer"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "c0e5727a7fe7d9420e791f51b5390a5cc9a2c474",
+      "url": "https://www.semanticscholar.org/paper/c0e5727a7fe7d9420e791f51b5390a5cc9a2c474",
+      "venue": "Value in Health",
+      "doi": "10.1016/j.jval.2026.09.2287",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
       "title": "Multi-Scale Reservoir-Based SSI Prediction Using a Hydrological Conceptual Model and Enhanced Super Learning with BiLSTM-Transformer Technique",
       "authors": [
         "Wen-Dar Guo",
@@ -4694,6 +4748,33 @@
       "source_queries": [
         "targeted maximum likelihood estimation",
         "tmle"
+      ]
+    },
+    {
+      "title": "Navigating Transgender Women to HIV Prevention: The Manas Por Manas Randomized Trial in Brazil",
+      "authors": [
+        "S. Lippman",
+        "José Luis Gomez",
+        "A. Mocello",
+        "G. Saggese",
+        "H. Leslie",
+        "K. Bassichetto",
+        "T. Neilands",
+        "M. A. de Sousa Mascena Veras",
+        "J. Sevelius"
+      ],
+      "abstract": "ABSTRACT Introduction Globally, transgender (“trans”) women experience high HIV incidence due to social and economic marginalization and intersectional stigma, the confluence of social systems of oppression that reinforce social inequalities and stigmas. HIV testing and pre‐exposure prophylaxis (PrEP) uptake among trans women are often significantly lower than other groups. We developed Manas por Manas, a gender‐affirming group empowerment and peer navigation intervention to address intersectional stigma and improve HIV prevention engagement among trans women in Brazil. Methods We assessed intervention efficacy among 392 participants not living with HIV who were randomly assigned to either intervention (198) or the wait‐list control (194) in São Paulo, Brazil, between November 2020 and June 2022. Primary outcomes include HIV testing (clinic‐based and self‐testing) and PrEP initiation; both measured over 12 months at 3‐month intervals through July 2023. We utilized generalized estimating equations to assess intervention impact using intention‐to‐treat (ITT) analysis and estimate per‐protocol (PP) effects. We explored impacts by sub‐groups among those reporting sex work, unstable housing and social support. We conducted sensitivity analyses using targeted maximum likelihood estimation. Results ITT analyses revealed no increases in HIV testing among intervention participants compared to wait‐list control (adjusted odds ratio [AOR] 0.91; 95%CI: 0.69−1.19). PrEP initiation was higher among intervention participants, though not statistically significant (AOR 1.61; 95%CI: 0.92−2.81, p = 0.096). PP results indicated that HIV testing was significantly higher among those who participated compared to those who did not (AOR 1.44; 95%CI: 1.04−1.98); PP results for PrEP initiation showed no impact. Sub‐group analyses demonstrated that participants reporting sex work had higher odds of PrEP initiation in the intervention arm as compared to control (AOR 2.26; 95%CI: 0.95−5.37). Sensitivity analyses supported the main findings for both outcomes. Conclusions Intervention effects were modest; however, findings indicate that gender‐affirming peer navigation can support HIV prevention among the most structurally vulnerable trans women. Intervention delivery was disrupted by the COVID‐19 pandemic, likely attenuating impacts by limiting in‐person engagement and access to HIV self‐testing kits. Tailoring interventions to address structural vulnerabilities may optimize benefits for this population. Trial Registration NCT03081559; Clinicaltrials.gov",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "360c8a8e7916543cd7070d8c994530707fe413fe",
+      "url": "https://www.semanticscholar.org/paper/360c8a8e7916543cd7070d8c994530707fe413fe",
+      "venue": "Journal of the International AIDS Society",
+      "doi": "10.1002/jia2.70232",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
       ]
     },
     {
@@ -5440,6 +5521,26 @@
       ]
     },
     {
+      "title": "Quickly approximating a learning algorithm while preserving its statistical rate",
+      "authors": [
+        "Salvador V. Balkus",
+        "N. Hejazi"
+      ],
+      "abstract": "In many statistical problems, especially in semi-parametric estimation for missing data and causal inference, estimators of nuisance parameters are required to converge in loss-based dissimilarity to the true underlying function at a\"fast\"rate. Non-parametric estimators possessing favorable convergence rates may be constructed using a tensor product model or some other form with an extremely large number of parameters. As such, they are often too computationally intensive to fit on modern datasets, even those with a moderate number of variables or observations. In this work, we describe a random approximation strategy that can reduce the time complexity of fitting such learning algorithms while preserving their desirable fast convergence rate guarantees. This strategy works by optimizing over a random subset of parameters asymptotically equivalent to the full set. We analyze finite-sample error bounds and identify asymptotically negligible parameter updates for a random sequence of risk minimizers over a growing subset of the parameters of a full model. As a case study of our approach, we develop RandomHAL, a fast approximation to the computationally demanding Highly Adaptive Lasso (HAL) estimator. We demonstrate its efficacy for statistical learning and causal inference problems through simulation experiments. The approximation methods we describe are relevant for adapting statistical learning procedures based on tensor products, such as tensor product splines, wavelets, and series regression, to datasets of the size commonly encountered in contemporary studies in the biomedical and health sciences.",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "paper_id": "e2bd2be4399e44eb48988e47c724cc69c9dda639",
+      "url": "https://www.semanticscholar.org/paper/e2bd2be4399e44eb48988e47c724cc69c9dda639",
+      "venue": null,
+      "doi": null,
+      "matched_keywords": [
+        "highly adaptive lasso"
+      ],
+      "source_queries": [
+        "highly adaptive lasso"
+      ]
+    },
+    {
       "title": "Rapid Sequence Induction Practices and Outcomes in Abdominal Surgery Patients: A Multicenter Observational Cohort Study.",
       "authors": [
         "Sivan G. Marcus",
@@ -5591,6 +5692,28 @@
       "source_queries": [
         "targeted maximum likelihood estimation",
         "tmle"
+      ]
+    },
+    {
+      "title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.",
+      "authors": [
+        "Nur Hani Hani Zainal",
+        "S. Noble",
+        "Joshua E. Curtiss"
+      ],
+      "abstract": "BACKGROUND Resting frontal alpha asymmetry has been posited as a depression risk marker for three decades, but large longitudinal evaluations among community-dwelling adults are scarce, and previous null findings rarely distinguished insufficient power from a true absence of an effect. METHOD Community-dwelling adults (N = 319) completed an electroencephalography (EEG) protocol at baseline. They completed the Center for Epidemiologic Studies-Depression scale (CESD) at baseline and after approximately 12 years (n = 178). Following preregistration, false discovery rate-corrected cluster-robust regressions, equivalence tests, Bayes factors, and sensitivity analyses evaluated logF4 - logF3 alpha-1 asymmetry and alpha peak frequency. Super Learner ensemble machine learning served as a benchmark. RESULTS Neither EEG index was linked with CES-D scores concurrently or prospectively (standardized coefficients -0.083 to 0.094, all ps ≥ 0.203). Bayes factor prioritized the covariate-only model in three of the four analyses (BF₀₁ = 3.11-3.97). Equivalence tests using the preregistered smallest effect size of interest (r = 0.10) were not significant; thus, the outcomes were categorized as inconclusive. Associations were not larger for the reverse-coded 4-item CES-D positive affect domain. The ensemble accounted for 18.9% of the 12-year variance with baseline CES-D and 0.4% without it; EEG contributed minimally beyond existing severity. LIMITATIONS Study limitations included a single EEG session, prospective dropout, absence of diagnostic-onset measurement, and a midlife-to-older-adult U.S.-based sample. CONCLUSIONS Resting frontal alpha asymmetry and alpha peak frequency did not independently predict 12-year depression severity beyond baseline depressive symptoms, and thus are not yet a scalable instrument for depression risk stratification.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "c55c1057c334fe1bd11fb319d5e9426ce5b4a779",
+      "url": "https://www.semanticscholar.org/paper/c55c1057c334fe1bd11fb319d5e9426ce5b4a779",
+      "venue": "Journal of Affective Disorders",
+      "doi": "10.1016/j.jad.2026.122894",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
       ]
     },
     {
@@ -5900,7 +6023,7 @@
         "Lin-Chiun Wang",
         "Manav Kumar",
         "A. Anzalone",
-        "Eric Hurwitz",
+        "Eric G. Hurwitz",
         "Ariana Budhihartanto",
         "R. C. Patel",
         "A. Hubbard",
@@ -6082,6 +6205,31 @@
       "source_queries": [
         "super learner",
         "super learning"
+      ]
+    },
+    {
+      "title": "Sustained digital exclusion and risk of incident frailty among middle-aged and older adults: A multicohort longitudinal study.",
+      "authors": [
+        "Xue Wang",
+        "H. Si",
+        "Jia-Qi Yu",
+        "Wendie Zhou",
+        "Min Li",
+        "He-Jing Chen",
+        "Cui-Li Wang"
+      ],
+      "abstract": "BACKGROUND Digital exclusion is increasingly recognised as part of the social environment of ageing, but its relevance to frailty under sustained exposure patterns remains unclear. OBJECTIVE We aimed to estimate counterfactual risks of incident frailty under sustained avoidance of digital exclusion versus sustained digital exclusion in multinational ageing cohorts. METHODS We used harmonised longitudinal data from the China Health and Retirement Longitudinal Study, the Health and Retirement Study, and the Survey of Health, Ageing and Retirement in Europe. Adults aged 50 years and older who were non-frail at baseline were eligible. Digital exclusion was assessed at each wave using cohort-specific measures of internet non-use, and incident frailty was defined using a 30-item frailty index. We emulated a target trial comparing sustained avoidance of digital exclusion with sustained digital exclusion. Longitudinal targeted maximum likelihood estimation was used to estimate counterfactual cumulative risks, risk differences, and risk ratios, accounting for time-varying covariates and censoring. Cohort-specific estimates were pooled using random-effects meta-analysis. Heterogeneity in estimated benefit was examined using causal forest analysis, and deficit-level temporal patterns were explored using item-specific and cross-lagged network analyses. RESULTS The analytical sample included 63,646 participants: 10,041 from the Chinese cohort, 10,922 from the United States cohort, and 42,683 from the European cohort. Estimated cumulative risks under sustained avoidance of digital exclusion versus sustained digital exclusion were 13.83% (95% confidence interval 10.70-16.96) versus 30.38% (29.39-31.36) in the Chinese cohort, 48.75% (46.35-51.14) versus 57.84% (55.72-59.96) in the United States cohort, and 20.26% (18.79-21.73) versus 27.02% (25.58-28.47) in the European cohort. Corresponding risk ratios were 0.46 (95% confidence interval 0.36-0.57), 0.84 (0.79-0.89), and 0.75 (0.69-0.82), respectively. Results were broadly consistent across sensitivity analyses. Causal forest analysis suggested larger predicted absolute risk reductions among older adults and those with baseline pre-frailty. Deficit-level analyses showed that digital exclusion was associated with incident cognitive, functional, mood, and mobility deficits; cross-lagged networks showed the most consistent temporal link from cognitive deficit to subsequent digital exclusion. CONCLUSION Across three international ageing cohorts, sustained avoidance of digital exclusion was associated with lower estimated risk of incident frailty than sustained digital exclusion. These findings do not establish that promoting internet use prevents frailty but justify future real-world evaluations of clearly defined digital-support interventions.",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "6ba9c5eb12438045e6e47be65f90eca3b04b0772",
+      "url": "https://www.semanticscholar.org/paper/6ba9c5eb12438045e6e47be65f90eca3b04b0772",
+      "venue": "International Journal of Nursing Studies",
+      "doi": "10.1016/j.ijnurstu.2026.105782",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
       ]
     },
     {
@@ -6459,7 +6607,7 @@
       "title": "The Effect of Lifelong Learning Participation on Adaptive Problem-Solving Skills among Early-Career Adults: Application of a Super Learner-Based Propensity Score Matching",
       "authors": [
         "Hyekyung Jung",
-        "Minju Park",
+        "Min-Ju Park",
         "Su-Jin Lee"
       ],
       "abstract": "This study examines the causal effect of lifelong learning participation on the adaptive problem-solving skills (APS) of early-career adults aged 26-34. APS refers to higher-order cognitive and metacognitive abilities that help individuals explore, integrate, and use information to solve problems in unpredictable situations-an essential competency for early-career workers. Using OECD PIAAC Cycle 2 data and SuperLearner-based propensity score matching, the analysis controlled for key covariates to balance participant and non-participant groups. Among 1,105 early-career adults in the Korean sample, 171 had participated in lifelong learning in the past year, primarily through job-related and single-session training. Results showed no statistically significant short-term causal effect of participation on APS, nor differences across instructional types or training modes. These findings may reflect limited sample size, short participation duration, characteristics of the MZ generation, and the limited emphasis of current programs on APS development. Future research should incorporate detailed learning factors and support the design of programs that effectively enhance advanced cognitive and social skills for adaptive problem solvings.",
@@ -9124,7 +9272,7 @@
       "title": "Ensemble-learning approach improves fracture prediction using genomic and phenotypic data",
       "authors": [
         "Qing Wu",
-        "Jongyun Jung"
+        "Jong-Yun Jung"
       ],
       "abstract": "This study presents an innovative ensemble machine learning model integrating genomic and clinical data to enhance the prediction of major osteoporotic fractures in older men. The Super Learner (SL) model achieved superior performance (AUC = 0.76, accuracy = 95.6%, sensitivity = 94.5%, specificity = 96.1%) compared to individual models. Ensemble machine learning improves fracture prediction accuracy, demonstrating the potential for personalized osteoporosis management. Existing fracture risk models have limitations in their accuracy and in integrating genomic data. This study developed and validated an innovative ensemble machine learning (ML) model that combines multiple algorithms and integrates clinical, lifestyle, skeletal, and genomic data to enhance prediction for major osteoporotic fractures (MOF) in older men. This study analyzed data from 5130 participants in the Osteoporotic Fractures in Men cohort Study. The model incorporated 1103 individual genome-wide significant variants and conventional risk factors of MOF. The participants were randomly divided into training (80%) and testing (20%) sets. Seven ML algorithms were combined using the SL ensemble method with tenfold cross-validation MOF prediction. Model performance was evaluated on the testing set using the area under the curve (AUC), the area under the precision-recall curve, calibration, accuracy, sensitivity, specificity, negative predictive value (NPV), positive predictive value (PPV), and reclassification metrics. SL model performances were evaluated by comparison with baseline models and subgroup analyses by race. The SL model demonstrated the best performance with an AUC of 0.76, accuracy of 95.6%, sensitivity of 94.5%, specificity of 96.1%, NPV of 95.1%, and PPV of 94.7%. Among the individual ML, gradient boosting performed optimally. The SL model outperformed baseline models, and it also achieved accuracies of 93.1% for Whites and 91.6% for Minorities, outperforming single ML in subgroup analysis. The ensemble learning approach significantly improved fracture prediction accuracy and model performance compared to individual ML. Integrating genomic and phenotypic data via the SL approach represents a promising advancement for personalized osteoporosis management.",
       "year": 2025,
@@ -9331,7 +9479,7 @@
     {
       "title": "Estimating the longitudinal causal effect of insufficient sleep on depressive symptoms: Evidence from the CHARLS study.",
       "authors": [
-        "Yaning Feng",
+        "Ya-Ning Feng",
         "Zhiyuan Yang",
         "Xiao-Bo Lai",
         "Liangying Yin"
@@ -9768,7 +9916,7 @@
         "Seongil Jo",
         "Jaeoh Kim",
         "Jooyeon Lee",
-        "Jahyun Koo",
+        "Ja-Hyun Koo",
         "Byounghwak Lee",
         "Keunhong Jeong",
         "Donghyeon Yu"
@@ -10232,7 +10380,7 @@
         "Ku Muhd Na'im Khalif",
         "Apri Siswanto",
         "Ichsan A. Lukman",
-        "A. Kurniawan"
+        "Ahmad Kurniawan"
       ],
       "abstract": "Optimizing the Alkaline-Surfactant-Polymer (ASP) injection process remains a persistent challenge in Enhanced Oil Recovery (EOR), particularly in heterogeneous sandstone reservoirs where traditional reservoir simulators are constrained by high computational demands and limited flexibility. This study introduces a novel application of the Super Learner (SL) ensemble, a stacking-based machine learning algorithm integrating multiple base models (XGBoost, SVR, BRR, and Decision Tree), to systematically predict and optimize ASP injection parameters. Unlike previous approaches, our method blends high-fidelity CMOST simulation data with machine learning precision in which it enables real-time optimization with field-scale relevance. Using 500 simulation scenarios validated by laboratory input, the SL model achieved exceptional predictive performance (R² = 0.988, RMSE = 0.304), outperforming all individual learners. The optimal recovery factor (RF) of 79.49% was obtained with the finely tuned concentrations of surfactant (5483.29 ppm), polymer (2242.61 ppm), SO?²? (5610.15 ppm), CO?²? (7053.59 ppm), and Na? (9939.35 ppm). Remarkably, the SL approach could reduce optimization time from 10 hours (CMOST) to under 1 minute; this underscored its potential for real-time operational deployment. The novelty of this work lies in its integrated use of ensemble learning to capture the complex and non-linear interactions between ionic chemistry and oil mobilization behavior, offering a field-ready AI framework for rapid and adaptive EOR design. This approach paves the way for the intelligent optimization of ASP schemes by minimizing the reliance on computationally intensive simulations while ensuring chemical and economic efficiency in marginal or complex reservoirs.",
       "year": 2025,
@@ -12033,7 +12181,7 @@
       "title": "Using Policy Learning to Inform Health Insurance Targeting: A Case Study of Indonesia.",
       "authors": [
         "Vishalie Shah",
-        "Andrew M Jones",
+        "Andrew M. Jones",
         "I. Malenica",
         "Taufik Hidayat",
         "N. Kreif"
@@ -12089,7 +12237,7 @@
     {
       "title": "Volunteering and Cardiovascular Biomarkers: A Machine-Learning Causal Approach in Health and Retirement Study",
       "authors": [
-        "Seoyoun Kim",
+        "Seo-Youn Kim",
         "K. Shiba",
         "Cal J. Halvorsen"
       ],
@@ -13139,10 +13287,10 @@
       "authors": [
         "A. Elduma",
         "K. Holakouie-Naieni",
-        "Amir Almasi-Hashiani",
+        "A. Almasi-Hashiani",
         "A. Rahimi Foroushani",
         "Hamdan Mustafa Hamdan Ali",
-        "M. Adam",
+        "M. A. M. Adam",
         "A. El Sony",
         "M. Mansournia"
       ],
@@ -13646,8 +13794,8 @@
         "Hyun A. Jang",
         "Kyung-Hwa Choi",
         "Min-Cho Yong",
-        "Dahee Han",
-        "Y. Hong"
+        "Da-Hee Han",
+        "Young-Seoub Hong"
       ],
       "abstract": "This study aimed to develop an environmental risk score (ERS) of multiple pollutants (MP) causing kidney damage (KD) in Korean residents near abandoned metal mines or smelters and evaluate the association between ERS and KD by a history of occupational chemical exposure (OCE). Exposure to MP, consisting of nine metals, four polycyclic aromatic hydrocarbons, and four volatile organic compounds, was measured as urinary metabolites. The study participants were recruited from the Forensic Research via Omics Markers (FROM) study (n = 256). Beta-2-microglobulin (β2-MG), N-acetyl-β-D-glucosaminidase (NAG), and estimated glomerular filtration rate (eGFR) were used as biomarkers of KD. Bayesian kernel machine regression (BKMR) was selected as the optimal ERS model with the best performance and stability of the predicted effect size among the elastic net, adaptive elastic net, weighted quantile sum regression, BKMR, Bayesian additive regression tree, and super learner model. Variable importance was estimated to evaluate the effects of metabolites on KD. When stratified with the history of OCE after adjusting for several confounding factors, the risks for KD were higher in the OCE group than those in the non-OCE group; the odds ratio (OR; 95% CI) for ERS in non-OCE and OCE groups were 2.97 (2.19, 4.02) and 6.43 (2.85, 14.5) for β2-MG, 1.37 (1.01, 1.86) and 4.16 (1.85, 9.39) for NAG, and 4.57 (3.37, 6.19) and 6.44 (2.85, 14.5) for eGFR, respectively. We found that the ERS stratified history of OCE was the most suitable for evaluating the association between MP and KD, and the risks were higher in the OCE group than those in the non-OCE group.",
       "year": 2024,
@@ -15993,6 +16141,27 @@
         "super learning"
       ],
       "source_queries": [
+        "super learning"
+      ]
+    },
+    {
+      "title": "A Framework on Combining the Symptoms With Dissimilar Features to Predict Multiple Diseases Using Machine Learning Algorithms",
+      "authors": [
+        "S. Gantayat",
+        "Chaitanya Suru"
+      ],
+      "abstract": "Abstract Health plays a vital role in the well-being of individuals. However, due to busy schedules, people often neglect regular health checkups. Engaging in weekly or monthly health checkups is crucial for leading a longer and healthier life. Contemporary food habits, lifestyle choices, pollution, and other factors contribute to various health issues. Unfortunately, many individuals remain unaware of numerous diseases, unknowingly spreading them due to their negligence. A striking example is the COVID-19 pandemic, where people struggle to differentiate between COVID-19 symptoms and those of other illnesses. In such circumstances, technology emerges as a key player. Machine Learning, a field focused on computer algorithms that learn from past experiences, has gained widespread usage and proven to be highly effective in healthcare. This project aims to develop a model that leverages various Machine Learning Algorithms by training a combination of classifiers to create super learners and meta learners. A user-friendly Graphical User Interface (GUI) will be designed to collect symptoms from the user. By utilizing Machine Learning algorithms such as Support Vector Machines (SVM), decision trees, logistic regression, Naive Bayes, and boosting algorithms like AdaBoost and XGBoost, the model will predict the disease based on the symptoms provided by the user. This prediction will assist the user in identifying the potential illness they may be experiencing. As the saying goes, \"Prevention is better than cure,\" and this project emphasizes the significance of early disease detection. It provides a detailed explanation of how the model identifies diseases based on different symptoms using various algorithms. Armed with this information, individuals can promptly contact the appropriate healthcare professionals and take proactive steps to maintain their well-being and overall health.",
+      "year": 2023,
+      "publication_date": null,
+      "paper_id": "021755625255b206c959c27fb349fae762145954",
+      "url": "https://www.semanticscholar.org/paper/021755625255b206c959c27fb349fae762145954",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-3461899/v1",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
         "super learning"
       ]
     },
@@ -18429,6 +18598,25 @@
       ]
     },
     {
+      "title": "Review 1: \"Antibiotic Prescribing in Remote Versus Face-to-Face Consultations for Acute Respiratory Infections in English Primary Care: An Observational Study Using TMLE\"",
+      "authors": [
+        "Guan-Bo Wang"
+      ],
+      "abstract": "",
+      "year": 2023,
+      "publication_date": null,
+      "paper_id": "c35c52bb674053cfba57abe928487b7675cf2686",
+      "url": "https://www.semanticscholar.org/paper/c35c52bb674053cfba57abe928487b7675cf2686",
+      "venue": null,
+      "doi": "10.1162/2e3983f5.12751734",
+      "matched_keywords": [
+        "tmle"
+      ],
+      "source_queries": [
+        "tmle"
+      ]
+    },
+    {
       "title": "Schizophrenia and Bipolar Psychosis Classification with rsfMRI Functional Connectivity Feature Fusion technique using Super Learner",
       "authors": [
         "Srikireddy Dhanunjay Reddy",
@@ -18757,8 +18945,8 @@
         "A. Almasi-Hashiani",
         "A. Rahimi Foroushani",
         "Hamdan Mustafa Hamdan Ali",
-        "M. A. Adam",
-        "A. Elsony",
+        "M. A. M. Adam",
+        "A. El Sony",
         "Mohammad Ali Mansournia"
       ],
       "abstract": "Introduction This study used Targeted Maximum Likelihood Estimation (TMLE) as a double robust method to estimate the causal effect of previous tuberculosis treatment history on the occurrence of multidrug-resistant tuberculosis (MDR-TB). TMLE is a method to estimate the marginal statistical parameters in case-control study design. The aim of this study was to estimate the causal effect of the previous tuberculosis treatment on the occurrence of MDR-TB using TMLE in Sudan. Method A case-control study design combined with TMLE was used to estimate parameters. Cases were MDR-TB patients and controls were and patients who cured from tuberculosis. The history of previous TB treatment was considered the main exposure, and MDR-TB as an outcome. A designed questionnaire was used to collect a set of covariates including age, time to reach a health facility, number of times stopping treatment, gender, education level, and contact with MDR-TB cases. TMLE method was used to estimate the causal association of parameters. Statistical analysis was carried out with ltmle package in R-software. Result presented in graph and tables. Results A total number of 430 cases and 860 controls were included in this study. The estimated risk difference of the previous tuberculosis treatment was (0.189, 95% CI; 0.161, 0.218) with SE 0.014, and p-value (<0.001). In addition, the estimated risk ratio was (16.1, 95% CI; 12.932, 20.001) with SE = 0.014 and p-value (<0.001). Conclusion Our findings indicated that previous tuberculosis treatment history was determine as a risk factor for MDR-TB in Sudan. Also, TMLE method can be used to estimate the risk difference and the risk ratio in a case-control study design.",
@@ -23338,11 +23526,11 @@
     {
       "title": "Modified Lapidus vs Scarf Osteotomy Outcomes for Treatment of Hallux Valgus Deformity",
       "authors": [
-        "M. Reilly",
+        "Megan Reilly",
         "Matthew S. Conti",
         "Jonathan D. Day",
-        "A. MacMahon",
-        "Bopha Chrea",
+        "Aoife MacMahon",
+        "B. Chrea",
         "Kristin C. Caolo",
         "Nicholas Williams",
         "M. Drakos",
@@ -24658,11 +24846,11 @@
     {
       "title": "Correcting the Hallux Valgus Deformity: A Comparison Between Modified Lapidus Procedure and Scarf Osteotomy",
       "authors": [
-        "M. Reilly",
+        "Megan Reilly",
         "Jonathan D. Day",
-        "A. MacMahon",
+        "Aoife MacMahon",
         "Kristin C. Caolo",
-        "Bopha Chrea",
+        "B. Chrea",
         "Nicholas Williams",
         "M. Drakos",
         "Scott J. Ellis"
@@ -27180,7 +27368,7 @@
       "title": "Variable segmentation and ensemble classifiers for predicting dairy cow behaviour",
       "authors": [
         "Manod Williams",
-        "W. P. James",
+        "Wiliam P. James",
         "M. Rose"
       ],
       "abstract": "Automatically classifying cattle behaviour using high frequency data usually involves segmentation of data with fixed window sizes for feature extraction. Machine learning algorithms can then be used for supervised modelling of the most biologically important behaviours using these segments. In this work, variable segmentation was applied to GPS data gathered from 30 dairy cows at pasture. Using these segments, the performance of 13 machine learning algorithms (base learners) implemented in WEKA were compared using default parameters in classifying grazing, resting and walking. Two Stacking ensembles (WEKA implementation of Super Learner) were then derived. The first ensemble contained the best performing base learners. The second was an optimised version derived using a manual ensemble selection method. Both versions of the ensemble were evaluated on an independent test set derived from 10 cows. Overall, the variable segmentation strategy identified 90.2% of changepoints. On the training set, all base learners achieved classification accuracies and F-measures ≥0.90. Optimising the Stacking ensemble led to no further improvement in F-measure (full ensemble = 0.93; optimised ensemble = 0.92) on the test set. The ensembles performed well but base learners utilising boosting algorithms (e.g. simple logistic; logistic model trees) performed as well as the more computationally expensive ensembles. Variable segmentation and ensemble classifiers are promising strategies for classifying the behaviour of dairy cows. However, more work is needed to fully explore and evaluate the potential of ensembles because some base learners may perform equally if not better in some contexts.",
@@ -31611,7 +31799,7 @@
     {
       "title": "Super Learning : Praktik belajar Mengajar yang serba efektif dan mencerdaskan",
       "authors": [
-        "A. k"
+        "Agus Warseno Dan Ratih K"
       ],
       "abstract": "",
       "year": 2011,
