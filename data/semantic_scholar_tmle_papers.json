@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:21:14Z",
+  "generated_at": "2027-01-01T20:50:53Z",
   "source": "Semantic Scholar Graph API",
   "unauthenticated": false,
   "mode": "bulk",
@@ -18,49 +18,49 @@
   "query_stats": [
     {
       "keyword": "tmle",
-      "fetched_raw_count": 553,
+      "fetched_raw_count": 556,
       "pages_fetched": 1,
-      "estimated_total": 553,
+      "estimated_total": 556,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted maximum likelihood estimation",
-      "fetched_raw_count": 4403,
+      "fetched_raw_count": 4419,
       "pages_fetched": 5,
-      "estimated_total": 4402,
+      "estimated_total": 4419,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "targeted minimum loss based estimation",
-      "fetched_raw_count": 369,
+      "fetched_raw_count": 371,
       "pages_fetched": 1,
-      "estimated_total": 369,
+      "estimated_total": 371,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learner",
-      "fetched_raw_count": 1158,
+      "fetched_raw_count": 1169,
       "pages_fetched": 2,
-      "estimated_total": 1158,
+      "estimated_total": 1169,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "super learning",
-      "fetched_raw_count": 21089,
+      "fetched_raw_count": 21172,
       "pages_fetched": 22,
-      "estimated_total": 21089,
+      "estimated_total": 21172,
       "truncated": false,
       "truncation_reason": null
     },
     {
       "keyword": "highly adaptive lasso",
-      "fetched_raw_count": 268,
+      "fetched_raw_count": 270,
       "pages_fetched": 1,
-      "estimated_total": 268,
+      "estimated_total": 270,
       "truncated": false,
       "truncation_reason": null
     }
@@ -70,176 +70,168 @@
   "incomplete": false,
   "sort": "publicationDate:desc",
   "max_results_per_keyword": 0,
-  "fetched_paper_count": 1278,
+  "fetched_paper_count": 1291,
   "newly_appended_count": 12,
-  "updated_existing_count": 17,
+  "updated_existing_count": 9,
   "existing_blocked_removed": 0,
   "existing_duplicates_removed": 0,
   "newly_added_papers": [
     {
-      "title": "A super learner approach reveals shared and distinct serum metabolic signatures for the diagnosis of gastric and colorectal cancer",
+      "title": "Dentine-derived lead exposure biomarker at birth: an estimation of cord blood concentrations through micro-spatial weekly child dentine lead measures",
       "year": 2026,
       "authors": [
-        "Ming-Yi Yuan",
-        "Ren-Hao Hu",
-        "Yi-Xiong Hao",
-        "Wen-Qi Hong",
-        "Xiao-Hua Jiang",
-        "Shun Zhang"
+        "Marta Mainetti",
+        "Hachem Saddiki",
+        "Sandra India-Aldana",
+        "M. Tellez-Rojo",
+        "L. Torres-Olascoaga",
+        "Robert O. Wright",
+        "Manish Arora",
+        "E. Colicino"
       ],
-      "publication_date": "2026-12-19",
-      "doi": "10.1007/s12032-026-03607-w",
-      "paper_id": "9113ce322d31606438f0229657bcefa626f71d40"
+      "publication_date": "2026-10-01",
+      "doi": "10.1016/j.envadv.2026.100761",
+      "paper_id": "e66f40c2b3d7c1fedd9ce1ebc0eb6258993df6f7"
     },
     {
-      "title": "Adaptive Leakage-Aware Super Learning Framework for Explainable and Cost-Sensitive Banking Fraud Detection",
+      "title": "Emulating the trial that was never run: targeted learning for treatment strategies in routine health records",
       "year": 2026,
       "authors": [
-        "S. Abu Ghazalah",
-        "Esraa Hassan",
-        "Mahmoud Y. Shams",
-        "T. Abd-El-Hafeez",
-        "M. Alouane",
-        "M. Elsabagh"
+        "Victor Odhiambo Adero"
       ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1016/j.jer.2026.12.035",
-      "paper_id": "ca0884a4660887ac1796b842d4b0f25beb81308b"
+      "publication_date": null,
+      "doi": "10.5281/zenodo.25655796",
+      "paper_id": "ac73543eb1ced1caa12005209e26144a3fa8c3dc"
     },
     {
-      "title": "Application of model-agnostic variable importance with pathway-level aggregation to assess the cross-cohort transportability of omics-derived prognostic signals in cervical cancer",
+      "title": "HARMONI-Stack: Adaptive Stacking with Reliability-Weighted Feature Distillation and Bias-Aware Thresholding for Multi-Source Diabetes Detection",
       "year": 2026,
       "authors": [
-        "S. Cyrille",
-        "B. Williamson",
-        "L. Lecompte",
-        "I. Biéche",
-        "N. Servant",
-        "X. Paolettí",
-        "A. Latouche"
+        "Pratap M. S.",
+        "G. Arulkumaran"
       ],
-      "publication_date": "2026-11-01",
-      "doi": "10.1093/bib/bbag689",
-      "paper_id": "37b9dd4a9c747cca873835a8246aa836b5b6b7fd"
+      "publication_date": "2026-12-08",
+      "doi": "10.5815/ijem.2026.06.23",
+      "paper_id": "c555d1ad8bb764340285af8428ce8cf4ff47c80a"
     },
     {
-      "title": "Estimating Effects of Time-Varying Special Education Regimes Using Targeted Maximum Likelihood",
+      "title": "O244 Comparing logistic regression and targeted maximum likelihood estimation for predicting return-to-work in simulated occupational cohorts",
       "year": 2026,
       "authors": [
-        "B. Keller",
-        "Lindsey Liu",
-        "Ying-Qi Huan"
-      ],
-      "publication_date": "2026-12-15",
-      "doi": "10.1027/2151-2604/a000645",
-      "paper_id": "2f4be84273ebb6ca3bca86fe6a6f69ac56d32e2f"
-    },
-    {
-      "title": "From Asymptotics to Small Samples in External Control Studies: The Role of Regularization",
-      "year": 2026,
-      "authors": [
-        "G. Bermann",
-        "Sophie Sun",
-        "R. Izem"
-      ],
-      "publication_date": "2026-12-15",
-      "doi": "10.1080/19466315.2026.2779825",
-      "paper_id": "eea043a7a0edfa4925fc01c61f0ec4857cce9d0a"
-    },
-    {
-      "title": "MSR69 GALLBLADDER EVENTS FOLLOWING INITIATION OF GLP-1 RECEPTOR AGONISTS VERSUS LIFESTYLE INTERVENTION FOR OBESITY: A CLAIMS-BASED COMPARATIVE ANALYSIS USING TARGETED MAXIMUM LIKELIHOOD ESTIMATION",
-      "year": 2026,
-      "authors": [
-        "Ryan Ross",
-        "M. Jerry",
-        "K. Evans",
-        "R. Fowler",
-        "L. Palmer"
+        "A. Días",
+        "Hélio Rubens Carvalho-Nunes",
+        "J. Gómez-Salgado",
+        "C. Ruíz-Frutos",
+        "Melissa Sproesser-Alonso",
+        "João Marcos Bernardes",
+        "Juan Ramon Lacalle-Remigio"
       ],
       "publication_date": "2026-12-01",
-      "doi": "10.1016/j.jval.2026.09.2287",
-      "paper_id": "c0e5727a7fe7d9420e791f51b5390a5cc9a2c474"
+      "doi": "10.1136/oemed-2026-epicohabstracts.242",
+      "paper_id": "6679478a3d8ffcb5ab3e08309897578dfe53b24e"
     },
     {
-      "title": "Navigating Transgender Women to HIV Prevention: The Manas Por Manas Randomized Trial in Brazil",
+      "title": "Quantitative Assessment of Propensity Score Methods for Adjusting Baseline Confounding Factors in Treatment Effect Estimation: Benchmarking on Artificial and Real Data",
       "year": 2026,
       "authors": [
-        "S. Lippman",
-        "José Luis Gomez",
-        "A. Mocello",
-        "G. Saggese",
-        "H. Leslie",
-        "K. Bassichetto",
-        "T. Neilands",
-        "M. A. de Sousa Mascena Veras",
-        "J. Sevelius"
+        "S. Poletto",
+        "Sergio Gaiotti",
+        "Matteo Latino",
+        "S. Del Favero",
+        "A. Facchinetti",
+        "E. Tavazzi",
+        "Matthias Müllenborn",
+        "Enrico Longato",
+        "M. Vettoretti"
       ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1002/jia2.70232",
-      "paper_id": "360c8a8e7916543cd7070d8c994530707fe413fe"
+      "publication_date": null,
+      "doi": "10.21203/rs.3.rs-11565175/v1",
+      "paper_id": "f2623e27be255ba2bdae58017b169bb04faf9906"
     },
     {
-      "title": "Quickly approximating a learning algorithm while preserving its statistical rate",
+      "title": "When a Tertiary-Center EHR Cannot Support Its Own Protocol: Methodologic Lessons for Making Real-World Data Usable for Causal Inference",
       "year": 2026,
       "authors": [
-        "Salvador V. Balkus",
-        "N. Hejazi"
+        "A. Ayati",
+        "S. Azzam",
+        "V. Rudrapatna"
       ],
       "publication_date": "2026-12-22",
+      "doi": "10.64898/2026.12.21.26371123",
+      "paper_id": "def6776ea1292ca88e828ae53f6f3573d55c1b7f"
+    },
+    {
+      "title": "Методы искусственного интеллекта и машинного обучения в оценке медицинских технологий на данных реальной клинической практики",
+      "year": 2026,
+      "authors": [
+        "D. V. Nekhaichuk",
+        "A. Snitser"
+      ],
+      "publication_date": "2026-12-17",
+      "doi": "10.34925/eip.2026.192.7.214",
+      "paper_id": "3fcb9d37d68fa2dcf2060fa686ef3b258d14320d"
+    },
+    {
+      "title": "Enhanced Diagnosis and Classification of Type 1 and Type 2 Diabetes Mellitus with Super Learner",
+      "year": 2024,
+      "authors": [
+        "Nisha.A",
+        "G. Kavitha"
+      ],
+      "publication_date": null,
       "doi": null,
-      "paper_id": "e2bd2be4399e44eb48988e47c724cc69c9dda639"
+      "paper_id": "ad344dde27dccf966a8763f51153aa965784662e"
     },
     {
-      "title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.",
-      "year": 2026,
+      "title": "Symmetrical ‘Super Learning’: Enhancing learning using a bidirectional probabilistic outcome",
+      "year": 2024,
       "authors": [
-        "Nur Hani Hani Zainal",
-        "S. Noble",
-        "Joshua E. Curtiss"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1016/j.jad.2026.122894",
-      "paper_id": "c55c1057c334fe1bd11fb319d5e9426ce5b4a779"
-    },
-    {
-      "title": "Sustained digital exclusion and risk of incident frailty among middle-aged and older adults: A multicohort longitudinal study.",
-      "year": 2026,
-      "authors": [
-        "Xue Wang",
-        "H. Si",
-        "Jia-Qi Yu",
-        "Wendie Zhou",
-        "Min Li",
-        "He-Jing Chen",
-        "Cui-Li Wang"
-      ],
-      "publication_date": "2026-12-01",
-      "doi": "10.1016/j.ijnurstu.2026.105782",
-      "paper_id": "6ba9c5eb12438045e6e47be65f90eca3b04b0772"
-    },
-    {
-      "title": "A Framework on Combining the Symptoms With Dissimilar Features to Predict Multiple Diseases Using Machine Learning Algorithms",
-      "year": 2023,
-      "authors": [
-        "S. Gantayat",
-        "Chaitanya Suru"
+        "Santiago Castiello",
+        "Gabriella FitzGerald",
+        "G. Aisbitt",
+        "A. G. Baker",
+        "Robin A. Murphy"
       ],
       "publication_date": null,
-      "doi": "10.21203/rs.3.rs-3461899/v1",
-      "paper_id": "021755625255b206c959c27fb349fae762145954"
+      "doi": "10.31234/osf.io/7yu23",
+      "paper_id": "25f4e57dd7597aa48cfd9b45ed9b0fabe49b8737"
     },
     {
-      "title": "Review 1: \"Antibiotic Prescribing in Remote Versus Face-to-Face Consultations for Acute Respiratory Infections in English Primary Care: An Observational Study Using TMLE\"",
+      "title": "Off-pump coronary artery bypass graft surgery: Collaborative Targeted Maximum Likelihood Estimation",
       "year": 2023,
       "authors": [
-        "Guan-Bo Wang"
+        "M. Mansournia",
+        "H. Adineh",
+        "K. Hosseini",
+        "I. Zareban"
       ],
       "publication_date": null,
-      "doi": "10.1162/2e3983f5.12751734",
-      "paper_id": "c35c52bb674053cfba57abe928487b7675cf2686"
+      "doi": "10.21203/rs.3.rs-3337039/v1",
+      "paper_id": "fad8f4b8fefe442b6ba348153c67d3b334346431"
+    },
+    {
+      "title": "Software Effort Estimation using Base Ensembled Regression Techniques and Principal Components Regression as Super Learner",
+      "year": 2023,
+      "authors": [
+        "G. PriyaVarshiniA",
+        "K. A. Kumari"
+      ],
+      "publication_date": null,
+      "doi": "10.21203/rs.3.rs-2077635/v1",
+      "paper_id": "ff1c7637fc03467acd01307732d87fc68ad14bde"
+    },
+    {
+      "title": "Generalization of the causal effect of a given regimen in a network meta-analysis using AIPTW and TMLE",
+      "year": 2021,
+      "authors": [
+        "Haleh Aghamolaey"
+      ],
+      "publication_date": null,
+      "doi": "10.71781/4559",
+      "paper_id": "e8eabe54992f914541e908eaa5c0e3a8a4e41a2b"
     }
   ],
-  "paper_count": 1309,
+  "paper_count": 1321,
   "papers": [
     {
       "title": "AI-Enhanced Data-Driven Approach to Model the Mechanical Behavior of Sustainable Geopolymer Concrete",
@@ -970,7 +962,7 @@
         "M. Alouane",
         "M. Elsabagh"
       ],
-      "abstract": "",
+      "abstract": "This study proposes LAE-CSL-FS, a configurable banking fraud-detection framework integrating behavioral feature engineering, non-negative constrained ensemble learning, validation-based calibration, and cost-sensitive operating policies. Its methodological contribution lies in combining these components for multiple decision objectives rather than introducing new base classifiers. Explainability is supported through transparent ensemble weights and global feature-importance analysis using a separate Extra Trees diagnostic model. The proposed framework was evaluated using a publicly available synthetic banking fraud detection dataset comprising 10,000 labeled transactions, including 1,251 fraudulent cases (12.51%). A stratified training–validation–test protocol was employed to assess predictive discrimination, classification effectiveness, probability calibration, and cost-sensitive performance. Within the original score-inclusive benchmark comparison on the held-out synthetic test subset, the LAE-CSL-FS family achieved the best or tied-best results in 10 of 13 evaluation metrics. The Overall mode attained the highest composite score (0.8785), ROC-AUC (0.9803), and strongest calibration performance (Brier Score = 0.0344; LogLoss = 0.1165). The Ranking mode achieved the highest PR-AUC (0.8793), whereas the F1/MCC mode produced the highest accuracy (95.35%) and precision (82.04%). The Cost mode attained 99.20% fraud recall, the lowest average weighted business cost per transaction (0.1935), and the highest business-cost quality score (0.9226). Strict exclusion of the undocumented anomaly_score from the original synthetic benchmark yielded near-chance discrimination, indicating substantial predictive dependence. Conversely, an additional chronological evaluation on the independent ULB credit-card dataset, without the original anomaly_score, achieved ROC-AUC = 0.9830, PR-AUC = 0.7860, and F1-score = 0.8235 for a retrained score-free Overall adaptation. This independent evaluation provides evidence of the effectiveness and applicability of the transferable framework components without reliance on the original anomaly score, while motivating further validation across diverse operational settings.",
       "year": 2026,
       "publication_date": "2026-12-01",
       "paper_id": "ca0884a4660887ac1796b842d4b0f25beb81308b",
@@ -2653,6 +2645,32 @@
       ]
     },
     {
+      "title": "Dentine-derived lead exposure biomarker at birth: an estimation of cord blood concentrations through micro-spatial weekly child dentine lead measures",
+      "authors": [
+        "Marta Mainetti",
+        "Hachem Saddiki",
+        "Sandra India-Aldana",
+        "M. Tellez-Rojo",
+        "L. Torres-Olascoaga",
+        "Robert O. Wright",
+        "Manish Arora",
+        "E. Colicino"
+      ],
+      "abstract": "Background: Lead exposure is a public health concern, posing a severe threat to developing children even at low levels of toxicity. Laser-based analysis of deciduous teeth enables retrospective weekly exposure assessment, revealing historical exposure patterns linkable to lead-induced conditions later in life. However, current regulatory standards for lead exposure focus primarily on blood concentration, including cord blood levels. Objective: To predict cord blood lead concentrations at birth from weekly child dentine lead levels. Methods: We measured lead levels in dentine and cord blood of 258 children of the Programming Research in Obesity, Growth, Environment and Social Stress (PROGRESS) cohort. We predicted cord blood lead concentrations from the training dataset (80% of the data) employing several predictive algorithms, including XGBoost and the ensemble-algorithm Super Learner, and assessed their predictive performance in the validation dataset (20% of the data) using the Mean Squared Error (MSE) and the area under the Receiver-operating characteristic curve (AUC). We iterated the training-validation procedure 100 times to minimize overfitting. Results: Children had moderate cord blood lead concentrations (mean: 33.5 μg/L; SD: 25.6). XGBoost was selected as final predictive model (MSE: 0.55; AUC: 0.842). Predicted lead concentrations were significantly correlated with actual values (r=0.66). The most relevant timepoints for predicting cord blood lead concentration were 2-weeks before and after birth. Children with cord blood lead concentrations >35 μg/L were identified with 73% specificity and 80% sensitivity. Conclusions: We assessed perinatal lead exposure from dentine lead levels offering a novel retrospective tool for identifying children at-risk of developing lead-induced conditions.",
+      "year": 2026,
+      "publication_date": "2026-10-01",
+      "paper_id": "e66f40c2b3d7c1fedd9ce1ebc0eb6258993df6f7",
+      "url": "https://www.semanticscholar.org/paper/e66f40c2b3d7c1fedd9ce1ebc0eb6258993df6f7",
+      "venue": "Environmental Advances",
+      "doi": "10.1016/j.envadv.2026.100761",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner"
+      ]
+    },
+    {
       "title": "Depression and cognitive asymmetry trajectories in middle-aged and older adults: A multinational cohort study.",
       "authors": [
         "Yu-Hang Cai",
@@ -3115,6 +3133,25 @@
       ]
     },
     {
+      "title": "Emulating the trial that was never run: targeted learning for treatment strategies in routine health records",
+      "authors": [
+        "Victor Odhiambo Adero"
+      ],
+      "abstract": "How can a research team tell when unmeasured confounding is distorting a target trial emulation? This methods study compares five estimators across 1,000 simulated cohorts with known causal effects. In the baseline scenario, the 95% intervals from cross-fitted longitudinal targeted maximum likelihood estimation covered the true difference in 96.5% of cohorts. With hidden frailty, coverage fell to 76.5%. A negative-control outcome flagged 97 of the 200 cohorts with hidden frailty and 14 of the 200 baseline cohorts. The study uses synthetic records throughout and makes no clinical recommendations. The interactive analysis, source code and reproducible results accompany the paper. Interactive tools and replication fileshttps://aderovick.github.io/target-trial-emulation/",
+      "year": 2026,
+      "publication_date": null,
+      "paper_id": "ac73543eb1ced1caa12005209e26144a3fa8c3dc",
+      "url": "https://www.semanticscholar.org/paper/ac73543eb1ced1caa12005209e26144a3fa8c3dc",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25655796",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
       "title": "Enhanced cloud security via optimal fire hawks XOR and probabilistic super learning",
       "authors": [
         "Anupama Cg",
@@ -3292,13 +3329,13 @@
     {
       "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
       "authors": [
-        "Y. Yang",
-        "J. Head",
-        "S. Park",
+        "Jade Yangyupei Yang",
+        "Jennifer R. Head",
+        "Sung-Kyun Park",
         "A. Callear",
-        "M. Smith",
+        "Matt Smith",
         "E.-T. Godonou",
-        "E. Johnson",
+        "Emileigh Johnson",
         "A. Monto",
         "E. Martin"
       ],
@@ -3901,6 +3938,27 @@
       "source_queries": [
         "targeted maximum likelihood estimation",
         "tmle"
+      ]
+    },
+    {
+      "title": "HARMONI-Stack: Adaptive Stacking with Reliability-Weighted Feature Distillation and Bias-Aware Thresholding for Multi-Source Diabetes Detection",
+      "authors": [
+        "Pratap M. S.",
+        "G. Arulkumaran"
+      ],
+      "abstract": "Machine-learning models for diabetes detection are almost always developed on a single cohort, tuned to a single global decision threshold, and combined through ensembles whose member weights are fixed in advance. Such models report high in-sample accuracy but transfer poorly, because the cohort that trained them also defined their notion of a typical patient. This paper proposes HARMONI-Stack, a hybrid framework that learns from five heterogeneous diabetes sources simultaneously and treats the heterogeneity itself as a modelling signal rather than as noise to be removed. Five public cohorts — the PIMA Indian Diabetes Database, the BRFSS 2021 balanced (50/50) health-indicator set, the BRFSS 2021 three-class health-indicator set, the Diabetes 130-US-Hospitals readmission set, and an independent PIMA-schema replicate — comprising 406,816 raw records, are mapped onto a common 13-attribute canonical schema by a DataHarmonizer that performs schema mapping, unit and ordinal-code standardisation, and per-source reliability scoring. Missing cross-cohort attributes are recovered by multivariate chained-equation imputation, extreme values are clipped at five interquartile ranges to preserve clinical outliers, and class balance is restored inside each training fold to avoid leakage. A three-stage feature distillation pipeline — mutual-information and ANOVA filtering, recursive elimination with cross-validation, and a genetic algorithm with an explicit sparsity penalty — compresses 37 engineered attributes to 16 discriminative predictors at a best fitness of 0.8217. Four Bayesian-optimised base learners (Random Forest, XGBoost, LightGBM, RBF-SVM) generate out-of-fold probabilities that are fused by a Dynamic Weight Learning module in which each member weight is a temperature-scaled softmax of its AUC, recall and PR-AUC. Two meta-learners are then blended in proportion to their validation AUC, and a Bias-Aware Adjustment Layer calibrates a separate decision threshold for each age stratum. On a held-out test partition of 60,703 real patient records the adaptive stack attains AUC-ROC = 0.8222, recall = 0.7552, F1 = 0.5759 and a Brier score of 0.1433, with nested cross-validated AUC of 0.8223 (2-fold nested CV; fold range 0.8223–0.8224). A three-level hierarchical Super Learner with entropy- and disagreement-enriched meta-features reaches AUC = 0.8221, and SHAP attribution identifies the engineered metabolic-risk composite and the age-glucose ratio as the dominant predictors. An ablation in which feature distillation is driven to four attributes degrades AUC to 0.7727, quantifying the cost of over-compression. The framework shows that harmonised multi-source learning, performance-proportional ensemble weighting, subgroup-specific thresholding and post-hoc explanation can be combined into a single pipeline that is both clinically interpretable and stable across populations. Two limitations bound these results and are quantified in the paper. Glucose, diastolic pressure and insulin are directly measured for only 1,536 of 406,816 records, so for the remainder these attributes are reconstructed by chained-equation imputation; the reported discrimination should therefore be read as that attainable from lifestyle, anthropometric and comorbidity data with biochemistry inferred. Second, all five cohorts were visible during development, so 0.8222 is pooled-corpus performance rather than leave-one-cohort-out transfer, and external validation on a cohort with directly measured glycaemia remains outstanding.",
+      "year": 2026,
+      "publication_date": "2026-12-08",
+      "paper_id": "c555d1ad8bb764340285af8428ce8cf4ff47c80a",
+      "url": "https://www.semanticscholar.org/paper/c555d1ad8bb764340285af8428ce8cf4ff47c80a",
+      "venue": "International Journal of Engineering and Manufacturing",
+      "doi": "10.5815/ijem.2026.06.23",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
       ]
     },
     {
@@ -4800,6 +4858,31 @@
       ]
     },
     {
+      "title": "O244 Comparing logistic regression and targeted maximum likelihood estimation for predicting return-to-work in simulated occupational cohorts",
+      "authors": [
+        "A. Días",
+        "Hélio Rubens Carvalho-Nunes",
+        "J. Gómez-Salgado",
+        "C. Ruíz-Frutos",
+        "Melissa Sproesser-Alonso",
+        "João Marcos Bernardes",
+        "Juan Ramon Lacalle-Remigio"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "paper_id": "6679478a3d8ffcb5ab3e08309897578dfe53b24e",
+      "url": "https://www.semanticscholar.org/paper/6679478a3d8ffcb5ab3e08309897578dfe53b24e",
+      "venue": "Oral",
+      "doi": "10.1136/oemed-2026-epicohabstracts.242",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
       "title": "Occupational exposome and lung function decline over 20 years in a prospective cohort",
       "authors": [
         "Wen-Xin Wan",
@@ -5511,6 +5594,35 @@
       "url": "https://www.semanticscholar.org/paper/a731ab679752d805fe7b1ba57511a3fca64b361f",
       "venue": "medRxiv",
       "doi": "10.64898/2026.10.08.26365019",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
+      "title": "Quantitative Assessment of Propensity Score Methods for Adjusting Baseline Confounding Factors in Treatment Effect Estimation: Benchmarking on Artificial and Real Data",
+      "authors": [
+        "S. Poletto",
+        "Sergio Gaiotti",
+        "Matteo Latino",
+        "S. Del Favero",
+        "A. Facchinetti",
+        "E. Tavazzi",
+        "Matthias Müllenborn",
+        "Enrico Longato",
+        "M. Vettoretti"
+      ],
+      "abstract": "Background: Generating robust evidence from observational studies requires adequately addressing confounding factors to estimate the treatment effects accurately. Propensity score (PS) methods are widely used for this purpose. In this study, we systematically compare the statistical performance and computational efficiency of various static PS methods, where treatment is fixed at a single time point, and confounders are measured at baseline, to provide practical recommendations for observational research. Methods: We designed a dual-pathway evaluation framework, including an artificial benchmark based on artificial data with known ground truth generated by structural causal models (SCMs) and a benchmark based on real data collected in the randomised LEADER clinical trial with the introduction of varying degrees of imbalance between the treated and control groups. Within this framework, we compared different methods and their variants: propensity score matching (PSM); propensity score stratification (PSS) performed both by quintiles and by PS values; inverse probability weighting (IPW) performed with standard, stabilised and truncated weights; augmented inverse probability weighting (AIPW); and targeted maximum likelihood estimation (TMLE). Results: In the artificial benchmark, most methods remained unbiased, whereas truncated IPW exhibited a systematic positive bias. Conversely, in the benchmark on real data, standard IPW and doubly robust methods exhibited extreme weight instability and significant bias under severe sample imbalance. In these conditions, truncated IPW successfully mitigated weight variability and maintained stable treatment effect estimates. PSM struggled with treated-only sample expansion. In terms of uncertainty quantification, all estimators demonstrated well-calibrated analytic standard errors. From a computational standpoint, TMLE required significantly higher computational time, whereas traditional PS methods executed in fractions of a second. Conclusions: No single PS method consistently outperformed the others across all evaluation settings. The relative performance of the methods depended on the data structure and the degree of treatment–control imbalance. These findings provide practical guidance for selecting PS methods while accounting for estimation accuracy and computational efficiency.",
+      "year": 2026,
+      "publication_date": null,
+      "paper_id": "f2623e27be255ba2bdae58017b169bb04faf9906",
+      "url": "https://www.semanticscholar.org/paper/f2623e27be255ba2bdae58017b169bb04faf9906",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-11565175/v1",
       "matched_keywords": [
         "targeted maximum likelihood estimation",
         "tmle"
@@ -7137,6 +7249,30 @@
       ]
     },
     {
+      "title": "When a Tertiary-Center EHR Cannot Support Its Own Protocol: Methodologic Lessons for Making Real-World Data Usable for Causal Inference",
+      "authors": [
+        "A. Ayati",
+        "S. Azzam",
+        "V. Rudrapatna"
+      ],
+      "abstract": "Background. Recent years are seeing more studies applying advanced causal inference techniques to electronic health records (EHR) data, given their granularity and proximity to healthcare providers when compared to claims-based data alone. Coupled with doubly-robust, targeted-learning estimators such as targeted maximum-likelihood estimation (TMLE), super-learner nuisance models, and negative-control empirical calibration, EHR data are being explored for regulatory real-world evidence generation as well as more complex epidemiological studies, such as modeling disease-attributable risks. An understated assumption of this growing literature is that these methods are deployable on electronic health record (EHR) cohorts of typical academic-medical-center scale by leveraging the granular clinical data within EHRs that are often missing or incomplete in claims-based data. We tested this assumption. Methods. Under a pre-registered protocol, we attempted to estimate the cumulative-incidence risk difference for a composite of female-specific cancers (breast, ovarian, uterine, cervical) attributable to inflammatory bowel disease (IBD) at a single tertiary center (UCSF Clinical Data Warehouse). We ran the protocol-as-written cohort plus three progressively relaxed sensitivity cohorts (ranging from 143 to 899 matched pairs), with a colon-cancer positive control and a seven-outcome negative-control panel. Results. The primary estimand was statistically inestimable at single-center scale. As the cohort was adjusted under post-hoc sensitivity analyses, the binding constraint shifted - from outcome-event scarcity, to positivity violations, to continuous-covariate degeneracy - and the primary estimator fit only after the covariate panel was data-adaptively reduced. A controlled experiment cleanly separated two constraints: estimator existence (covariate-bound) and estimator power (event-bound). The positive control never recovered the well-established causal relationship between IBD and colorectal cancer with adequate power, and thus empirical calibration was infeasible. Conclusions. Although EHR data contain highly granular data that can help control many systematic biases like confounding and surveillance/detection bias, robust causal inference methods are data hungry and may not be useful with single center data. Nonetheless, we report a reusable methodology - an exposure-leakage covariate audit, feasibility and reconciliation gates, a failure-mode taxonomy, and a two-constraint diagnostic - and an infrastructure roadmap (multi-site federation, registry linkage, claims) that together may make real-world data genuinely usable for causal inference.",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "paper_id": "def6776ea1292ca88e828ae53f6f3573d55c1b7f",
+      "url": "https://www.semanticscholar.org/paper/def6776ea1292ca88e828ae53f6f3573d55c1b7f",
+      "venue": "medRxiv",
+      "doi": "10.64898/2026.12.21.26371123",
+      "matched_keywords": [
+        "tmle"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning",
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "When do missed prompts matter? A simulation and empirical sensitivity study of structured nonresponse in intensive longitudinal assessment.",
       "authors": [
         "Aleksandrs Karnick"
@@ -7266,6 +7402,26 @@
       "source_queries": [
         "super learner",
         "super learning"
+      ]
+    },
+    {
+      "title": "Методы искусственного интеллекта и машинного обучения в оценке медицинских технологий на данных реальной клинической практики",
+      "authors": [
+        "D. V. Nekhaichuk",
+        "A. Snitser"
+      ],
+      "abstract": "Рассмотрено применение методов искусственного интеллекта и машинного обучения не как объекта оценки медицинских технологий, а как методологического инструмента повышения доказательности исследований на данных реальной клинической практики. Цель работы – систематизировать классы методов машинного обучения, применимых на ключевых этапах оценки медицинских технологий: причинный вывод на наблюдательных данных, эмуляция целевого рандомизированного исследования, прогнозирование исходов и стратификация когорт пациентов, валидация и отчётность результатов. Методологическую основу составил типологический анализ восемнадцати верифицированных рецензируемых источников – двенадцати международных и шести российских. Показано, что двойноробастные оценщики с машинным обучением (таргетированная максимально правдоподобная оценка, двойное машинное обучение), оценивание склонности к назначению лечения гибкими алгоритмами и причинные леса позволяют преодолевать конфаундинг по показаниям и «проклятие размерности», свойственные электронным медицинским картам и регистрам. Установлено, что стандарты отчётности и оценки риска смещения (TRIPOD+AI, PROBAST, PROBAST+AI, чек-лист ISPOR PALISADE) формируют институциональную рамку приёмки доказательств, полученных с применением машинного обучения. Выявлен пробел отечественных рецензируемых работ по причинному машинному обучению на российских данных реальной клинической практики, что определяет научную новизну исследования. The article examines the application of artificial intelligence and machine learning methods not as an object of health technology assessment, but as a methodological tool for strengthening the evidentiary value of studies conducted on real-world data. The aim is to systematize the classes of machine learning methods applicable at the key stages of health technology assessment: causal inference from observational data, target trial emulation, prediction of outcomes and stratification of patient cohorts, validation and reporting. The methodological basis is a typological analysis of eighteen verified peer-reviewed sources – twelve international and six Russian. It is shown that doubly robust estimators with machine learning (targeted maximum likelihood estimation, double machine learning), propensity score estimation based on flexible algorithms, and causal forests make it possible to overcome confounding by indication and the curse of dimensionality inherent in electronic health records and registries. Reporting standards and risk-of-bias tools (TRIPOD+AI, PROBAST, PROBAST+AI, ISPOR PALISADE) form an institutional framework for the acceptance of machine learning evidence. A gap in domestic peer-reviewed studies on causal machine learning using Russian real-world data is revealed, which determines the scientific novelty of the work.",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "paper_id": "3fcb9d37d68fa2dcf2060fa686ef3b258d14320d",
+      "url": "https://www.semanticscholar.org/paper/3fcb9d37d68fa2dcf2060fa686ef3b258d14320d",
+      "venue": "Экономика и предпринимательство",
+      "doi": "10.34925/eip.2026.192.7.214",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
       ]
     },
     {
@@ -7487,7 +7643,7 @@
     {
       "title": "A BSMOTE-OOA-SuperLearner Hybrid Framework for Interpretable Prediction of Pillar Stability",
       "authors": [
-        "Weizhang Liang",
+        "Wei-Zhang Liang",
         "Yu Liu",
         "Pengpeng Lu",
         "Zheng Li"
@@ -9227,7 +9383,7 @@
     {
       "title": "Ensemble Super Learner Model for predicting strain at maximum stress and energy absorption capacity of UHPFRC",
       "authors": [
-        "Seunghye Lee",
+        "Seung-Hye Lee",
         "J. Abellán-García",
         "T. Vo",
         "Trung-Kien Nguyen"
@@ -12530,7 +12686,7 @@
     {
       "title": "A non-negative spike-and-slab lasso generalized linear stacking prediction modeling method for high-dimensional omics data",
       "authors": [
-        "Junjie Shen",
+        "Jun-Jie Shen",
         "Shuo Wang",
         "Yong-Fei Dong",
         "Hao Sun",
@@ -12554,7 +12710,7 @@
     {
       "title": "A novel non-negative Bayesian stacking modeling method for Cancer survival prediction using high-dimensional omics data",
       "authors": [
-        "Junjie Shen",
+        "Jun-Jie Shen",
         "Shuo Wang",
         "Hao Sun",
         "Jie Huang",
@@ -13762,6 +13918,27 @@
       ],
       "source_queries": [
         "super learner"
+      ]
+    },
+    {
+      "title": "Enhanced Diagnosis and Classification of Type 1 and Type 2 Diabetes Mellitus with Super Learner",
+      "authors": [
+        "Nisha.A",
+        "G. Kavitha"
+      ],
+      "abstract": "Diabetes Mellitus (DM) plays a huge part in expanding the related medical issues overall by going about as a Comorbid condition. Besides, it is an ever-evolving disease without serious outer side effects prompting a deadly effect on the human body whenever left inconspicuous or untreated. This study aims to assess the risk of diabetes occurring as a comorbid condition by relating an individual's lifestyle and ethnic background. A detailed analysis of the lockdown's impact on people's rapid lifestyle changes brought on by the epidemic provides clear insight into how persons with diabetes mellitus become powerless. The chance of someone developing diabetes is predicted using a collection of machine learning computations. The Pima Indian dataset and the Vanderbilt biostatistics diabetes dataset, which show the effects of Type 1 diabetes mellitus, are used to create the ML model. The suggested super learner model produces the most remarkable classification accuracy of 97% for T1DM and T2DM when compared to an ensemble of algorithms in identifying and categorising people as being susceptible to DM because of their ethnic heritage and way of life.",
+      "year": 2024,
+      "publication_date": null,
+      "paper_id": "ad344dde27dccf966a8763f51153aa965784662e",
+      "url": "https://www.semanticscholar.org/paper/ad344dde27dccf966a8763f51153aa965784662e",
+      "venue": "International Journal of Intelligent Systems and Applications in Engineering",
+      "doi": null,
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
       ]
     },
     {
@@ -15172,7 +15349,7 @@
         "Yu-jeong Song",
         "Ji-su Park",
         "M. Suh",
-        "Chansoo Kim"
+        "Chan-Soo Kim"
       ],
       "abstract": "Combined Cycle Power Plants (CCPPs) generate electrical power through gas turbines and use the exhaust heat from those turbines to power steam turbines, resulting in 50% more power output compared to traditional simple cycle power plants. Predicting the full-load electrical power output (PE) of a CCPP is crucial for efficient operation and sustainable development. Previous studies have used machine learning models, such as the Bagging and Boosting models to predict PE. In this study, we propose employing Super Learner (SL), an ensemble machine learning algorithm, to enhance the accuracy and robustness of predictions. SL utilizes cross-validation to estimate the performance of diverse machine learning models and generates an optimal weighted average based on their respective predictions. It may provide information on the relative contributions of each base learner to the overall prediction skill. For constructing the SL, we consider six individual and ensemble machine learning models as base learners and assess their performances compared to the SL. The dataset used in this study was collected over six years from an operational CCPP. It contains one output variable and four input variables: ambient temperature, atmospheric pressure, relative humidity, and vacuum. The results show that the Boosting algorithms significantly influence the performance of the SL in comparison to the other base learners. The SL outperforms the six individual and ensemble machine learning models used as base learners. It indicates that the SL improves the generalization performance of predictions by combining the predictions of various machine learning models.",
       "year": 2024,
@@ -15771,6 +15948,29 @@
       ],
       "source_queries": [
         "super learner",
+        "super learning"
+      ]
+    },
+    {
+      "title": "Symmetrical ‘Super Learning’: Enhancing learning using a bidirectional probabilistic outcome",
+      "authors": [
+        "Santiago Castiello",
+        "Gabriella FitzGerald",
+        "G. Aisbitt",
+        "A. G. Baker",
+        "Robin A. Murphy"
+      ],
+      "abstract": "In a learning scenario, with multiple positive or negative (excitatory or inhibitory) predictive cues of a single outcome, cues interfere with or enhance each other during the acquisition process (e.g., Baker et al., 1993). Previous experiments have primarily focussed on cues that signal the presence or absence of binary outcomes. This introduces a motivational and saliency asymmetry between excitatory and inhibitory learning. Here we asked whether learning about both generative (incremental positive outcome) and preventative (incremental negative outcome) causal cues show similar enhancement effects. In three experiments with humans using predictive learning tasks, participants (N = 133) were exposed probabilistic predictive cues for two opposite polarity events. Generative cues caused an increased outcome, while preventative cues decreased the outcome. Learning was assessed via explicit judgments of the relation between the cue and the outcome. We report evidence for symmetrical learning and enhanced learning for both generative and preventative cues. The results are discussed in relation to super learning, an effect derived from theories of competitive learning based on error correction, and from theories of contrasting probability estimates.",
+      "year": 2024,
+      "publication_date": null,
+      "paper_id": "25f4e57dd7597aa48cfd9b45ed9b0fabe49b8737",
+      "url": "https://www.semanticscholar.org/paper/25f4e57dd7597aa48cfd9b45ed9b0fabe49b8737",
+      "venue": null,
+      "doi": "10.31234/osf.io/7yu23",
+      "matched_keywords": [
+        "super learning"
+      ],
+      "source_queries": [
         "super learning"
       ]
     },
@@ -17915,6 +18115,28 @@
       ]
     },
     {
+      "title": "Off-pump coronary artery bypass graft surgery: Collaborative Targeted Maximum Likelihood Estimation",
+      "authors": [
+        "M. Mansournia",
+        "H. Adineh",
+        "K. Hosseini",
+        "I. Zareban"
+      ],
+      "abstract": "Abstract Background: There is some discrepancy about the superiority of the off-pump coronary artery bypass grafting surgery to the conventional cardiopulmonary bypass (on-pump). We aimed to estimate the ratio of mortality risk in the off-pump coronary bypass to the on-pump by a causal model known as Collaborative Targeted Maximum Likelihood Estimation. Study design and method: The data of the Tehran Heart Cohort study from 2007 to 2020 was used and analyzed. A collaborative targeted maximum likelihood estimation and targeted maximum likelihood estimation were used to estimate an adjusted risk ratio for the minimum sufficient set of confounders in a sequential approach. The results of these methods were compared to the traditional ones. Results: Among 24883 participants (73.6% male), 5566 patients died during 8.2, on average, years follow-up. The estimated relative risk (95% confidence intervals) by un-adjusted general linear model, propensity matching, targeted maximum likelihood estimation, and Collaborative Targeted Maximum Likelihood Estimation was 0.86 (0.78-0.95), 0.88(0.8-0.97), 0.88 (0.8-0.97), and 0.99 (0.98-1.01), respectively. Conclusion: Our analysis revealed that both techniques of surgery are safe and equally effective and there is no significant difference regarding mortality risk between the two techniques.",
+      "year": 2023,
+      "publication_date": null,
+      "paper_id": "fad8f4b8fefe442b6ba348153c67d3b334346431",
+      "url": "https://www.semanticscholar.org/paper/fad8f4b8fefe442b6ba348153c67d3b334346431",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-3337039/v1",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation"
+      ]
+    },
+    {
       "title": "Optimization of Lightweight Malware Detection Models for AIoT Devices",
       "authors": [
         "Felicia Lo",
@@ -18379,7 +18601,7 @@
         "Ji-su Park",
         "Yu-jeong Song",
         "M. Suh",
-        "Chansoo Kim"
+        "Chan-Soo Kim"
       ],
       "abstract": "",
       "year": 2023,
@@ -18692,6 +18914,27 @@
       "url": "https://www.semanticscholar.org/paper/42aecd492ce9d5373f81841ccf477d4c1a7be46e",
       "venue": "arXiv.org",
       "doi": "10.48550/arXiv.2308.04365",
+      "matched_keywords": [
+        "super learner"
+      ],
+      "source_queries": [
+        "super learner",
+        "super learning"
+      ]
+    },
+    {
+      "title": "Software Effort Estimation using Base Ensembled Regression Techniques and Principal Components Regression as Super Learner",
+      "authors": [
+        "G. PriyaVarshiniA",
+        "K. A. Kumari"
+      ],
+      "abstract": "With the increased expectation of faster and more modern software products for the digital market, providing accurate, qualitative, cost-effective and time-bound software is crucial. Effective Software Project planning and Estimations are vital steps for developing a software product. The most precise effort in person-months or person-hours is predicted by software effort estimate. Inaccurate Estimations of effort provided by several estimation techniques have led to complications in the implementation of project, budget and schedule. Regression methods were the most common statistical method used for predicting modelling. Ensemble approaches use multiple learning algorithms to provide a better predictive model than individual learners. Our proposed scheme is stacked ensemble technique that used Decision Tree, Principal Components Regression (PCR), Random Forest, NeurelNet, glmnet, XGBoost, Earth and Support Vector Machine as base ensembled regression techniques. PCR as a Super learner was shown to be the best technique for assessing effort after extensive testing with a variety of super learners. Estimators were evaluated using the Mean Absolute Error (MAE), the Root Mean Squared Error (RMSE), the Mean Squared Error (MSE), the percentage of close approximations within 25 Percent of the true values (PRED (25)), and the R-squared coefficients.",
+      "year": 2023,
+      "publication_date": null,
+      "paper_id": "ff1c7637fc03467acd01307732d87fc68ad14bde",
+      "url": "https://www.semanticscholar.org/paper/ff1c7637fc03467acd01307732d87fc68ad14bde",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-2077635/v1",
       "matched_keywords": [
         "super learner"
       ],
@@ -23240,6 +23483,27 @@
       ]
     },
     {
+      "title": "Generalization of the causal effect of a given regimen in a network meta-analysis using AIPTW and TMLE",
+      "authors": [
+        "Haleh Aghamolaey"
+      ],
+      "abstract": "Cette mémoire vise à développer une méthode de pondération par l’inverse de le probabilité de traitement (Augmented Inverse Probability of Treatment Weighting; AIPTW) et estimation par maximum de vraisemblance ciblée (Targeted Maximum Likelihood Estimation; TMLE) dans le contexte d'une méta-analyse en réseau avec données individuelles (Individual Patient Data Network Meta-Analysis; IPD-NMA) avec données observationnelles. Nous proposons également des méthodes pour estimer le score de propension généralisé (Generalized Propensity Score; GPS) pour finalement estimer l'effet causal d'une combinaison donnée de traitements (un régime) interprété à partir de d’une population globale. Cette recherche a été motivée par une mise à jour récente des données de patients atteints de la tuberculose multirésistante (Multidrug-Resistant Tuberculosis ; MDR-TB), une maladie infectieuse respiratoire causée par le bacillus mycobactérie avec un taux de mortalité élevé. Une compléxité notable de notre scénario est que toutes les régimes de traitements n'ont pas été observés dans toutes les études. L’inférence causale est définie comme l'étude de l'effet des traitements sur un résultat. Bien que les études cliniques randomisées sont l'étalon-or pour l'investigation des causes et effets, en raison de certaines limitations, leur utilisation n'est pas toujours faisable. Ainsi, l’analyse de données observationnelles est proposée. Donc, il est important de développer des méthodes qui nous permettent d'utiliser les informations provenant des données observationnelles. L'utilisation des informations provenant de plusieurs études individuelles nous permet d'évaluer les associations entre les traitements et les résultats qui sont spécifiques aux sous-populations. Aussi, une méta-analyse en réseau nous permet comparer plusieurs régimes au lieu de seulement deux. Nous estimons le taux de succès d’un régime donné à partir d'un ensemble d'études dans lesquelles le régime était disponible, puis le généralisons à l'ensemble de la population source. La théorie et les résultats d’une étude de simulation démontre que les méthodes développées sont doublement robustes. Cependant, TMLE démontre plus de robustesse, en particulier lorsqu’une méthode nouvellement proposée pour estimer le GPS est utilisée. Le résultat de l'application donne des estimations d’un taux de succès de traitement généralisé entre 50 à 61 % pour le régime {Pyrazinamide,Kanamycin,Ofloxacin,Ethionamide,Cyloserine} tandis que le taux observé de l’ensemble des données était de 59 %.",
+      "year": 2021,
+      "publication_date": null,
+      "paper_id": "e8eabe54992f914541e908eaa5c0e3a8a4e41a2b",
+      "url": "https://www.semanticscholar.org/paper/e8eabe54992f914541e908eaa5c0e3a8a4e41a2b",
+      "venue": null,
+      "doi": "10.71781/4559",
+      "matched_keywords": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ],
+      "source_queries": [
+        "targeted maximum likelihood estimation",
+        "tmle"
+      ]
+    },
+    {
       "title": "Grade estimation by a machine learning model using coordinate rotations",
       "authors": [
         "Gamze Erdogan Erten",
@@ -26782,7 +27046,7 @@
       "authors": [
         "Youmi Suk",
         "Jee-Seon Kim",
-        "Hyunseung Kang"
+        "Hyun-Seung Kang"
       ],
       "abstract": "There has been increasing interest in exploring heterogeneous treatment effects using machine learning (ML) methods such as causal forests, Bayesian additive regression trees, and targeted maximum likelihood estimation. However, there is little work on applying these methods to estimate treatment effects in latent classes defined by well-established finite mixture/latent class models. This article proposes a hybrid method, a combination of finite mixture modeling and ML methods from causal inference to discover effect heterogeneity in latent classes. Our simulation study reveals that hybrid ML methods produced more precise and accurate estimates of treatment effects in latent classes. We also use hybrid ML methods to estimate the differential effects of private lessons across latent classes from Trends in International Mathematics and Science Study data.",
       "year": 2019,
